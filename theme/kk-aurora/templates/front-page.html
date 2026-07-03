@@ -6,6 +6,123 @@
   <!-- wp:pattern {"slug":"kk-aurora/marquee-hero"} /-->
 
   <!-- wp:html -->
+  <style>
+    @media (max-width: 700px) {
+      html,
+      body.aurora-theme,
+      body.aurora-theme .wp-site-blocks,
+      .aurora-home-2026 {
+        max-width: 100%;
+        overflow-x: hidden;
+        width: 100%;
+      }
+
+      .aurora-header-shell,
+      .aurora-primary-nav,
+      .aurora-header-actions,
+      .aurora-hero-2026,
+      .aurora-hero-copy,
+      .aurora-feature-band,
+      .aurora-offer-band,
+      .aurora-featured-strip,
+      .aurora-stage-strip,
+      .aurora-testimonial-band,
+      .aurora-writing-band {
+        box-sizing: border-box;
+        max-width: 100%;
+        min-width: 0;
+      }
+
+      .aurora-header-shell {
+        grid-template-columns: minmax(0, 1fr) auto;
+        overflow: hidden;
+      }
+
+      .aurora-header-cta {
+        display: none;
+      }
+
+      .aurora-primary-nav {
+        max-width: calc(100vw - 2rem);
+      }
+
+      .aurora-hero-copy {
+        overflow: hidden;
+        padding-inline: 1rem;
+        width: 100%;
+      }
+
+      .aurora-hero-copy .aurora-kicker {
+        font-size: 0.72rem !important;
+        letter-spacing: 0.035em !important;
+        line-height: 1.35 !important;
+        max-width: 30ch !important;
+        overflow-wrap: anywhere !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+      }
+
+      .aurora-hero-copy h1,
+      body.aurora-theme #aurora-main #aurora-home-title {
+        font-size: clamp(2.05rem, 8.4vw, 2.45rem) !important;
+        line-height: 1.02 !important;
+        max-width: 9.8ch !important;
+        overflow-wrap: normal !important;
+        text-wrap: auto !important;
+        white-space: normal !important;
+      }
+
+      .aurora-hero-copy h1 span {
+        display: block;
+      }
+
+      .aurora-hero-dek,
+      .aurora-section-heading,
+      .aurora-section-heading h2,
+      .aurora-section-heading p {
+        max-width: 100%;
+        overflow-wrap: break-word;
+      }
+
+      .aurora-hero-dek,
+      .aurora-section-heading p {
+        font-size: 0.96rem !important;
+        line-height: 1.55 !important;
+        max-width: 34ch !important;
+        overflow-wrap: anywhere !important;
+        white-space: normal !important;
+      }
+
+      .aurora-section-heading h2,
+      .aurora-home-2026 .aurora-section-heading h2 {
+        font-size: clamp(1.95rem, 8vw, 2.35rem) !important;
+        line-height: 1.04 !important;
+        max-width: 11ch !important;
+        text-wrap: auto !important;
+        white-space: normal !important;
+      }
+
+      .aurora-proof-row a,
+      .aurora-action-row a,
+      .aurora-media-card,
+      .aurora-media-card a {
+        box-sizing: border-box;
+        max-width: 100%;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+
+      .aurora-hero-caption {
+        box-sizing: border-box;
+        flex-wrap: wrap;
+        font-size: 0.62rem !important;
+        max-width: calc(100vw - 2rem);
+        overflow: hidden;
+        right: auto;
+      }
+    }
+  </style>
+
   <section class="aurora-hero-2026" aria-labelledby="aurora-home-title">
     <figure class="aurora-hero-media" aria-label="Kris Krug speaking on stage at CreativeMornings Vancouver">
       <picture>
@@ -17,12 +134,12 @@
     <div class="aurora-hero-scrim" aria-hidden="true"></div>
     <div class="aurora-hero-copy" data-reveal>
       <p class="aurora-kicker">AI keynote speaker. Community builder. Technology-for-justice operator.</p>
-      <h1 id="aurora-home-title">Authored judgment in the age of generative everything.</h1>
-      <p class="aurora-hero-dek">Bridging art, AI, Indigenous wisdom, and justice through BC+AI's province-wide ecosystem, the monthly Vancouver AI community, and Futureproof Festival, the most honest AI conversation happening anywhere this year.</p>
+      <h1 id="aurora-home-title"><span>Authored</span> <span>judgment</span> <span>for generative</span> <span>everything.</span></h1>
+      <p class="aurora-hero-dek">Building the trust layer and the public room for responsible AI in British Columbia through BC + AI's year-round ecosystem and Futureproof Festival's flagship gathering.</p>
       <div class="aurora-proof-row" aria-label="Current proof">
-        <a href="https://bc-ai.ca/">Executive Director, BC+AI</a>
-        <a href="https://vancouver.ai/">Host &amp; Founder, Vancouver AI</a>
-        <a href="https://futureproof.website/">Lead Curator, Futureproof Festival</a>
+        <a href="https://bc-ai.ca/">Executive Director, BC + AI</a>
+        <a href="https://futureproof.website/">Founder / Lead Curator, Futureproof Festival</a>
+        <a href="/speaking/">AI keynote speaker</a>
         <a href="/work/">Culture, code, community</a>
       </div>
       <div class="aurora-action-row">
@@ -36,28 +153,11 @@
     </div>
   </section>
 
-  <section class="aurora-featured-strip" aria-labelledby="aurora-featured-title">
-    <div class="aurora-section-heading aurora-section-heading-compact">
-      <p class="aurora-kicker">Featured in</p>
-      <h2 id="aurora-featured-title">Proof without the logo soup.</h2>
-    </div>
-    <div class="aurora-logo-row aurora-logo-row-wide" aria-label="Media and publication logos">
-      <span>BBC</span>
-      <span>WIRED</span>
-      <span>Forbes</span>
-      <span>Reuters</span>
-      <span>Time</span>
-      <span>The Guardian</span>
-      <span>Fast Company</span>
-      <span>NPR</span>
-    </div>
-  </section>
-
   <section class="aurora-feature-band aurora-feature-band-dark" data-reveal>
     <div class="aurora-section-heading">
-      <p class="aurora-kicker">What I'm building now</p>
-      <h2>Living projects, not dusty credentials.</h2>
-      <p>These are the current rooms, portals, workshops, and communities where the AI conversation becomes something people can use.</p>
+      <p class="aurora-kicker">Where my energy is going now</p>
+      <h2>Two live builds: the ecosystem and the festival.</h2>
+      <p>BC + AI is the year-round trust layer. Futureproof is the flagship public room. Together, they are where the work turns from AI talk into community infrastructure people can use.</p>
     </div>
 
     <div class="aurora-work-grid aurora-current-work-grid" data-reveal-stagger>
@@ -67,54 +167,26 @@
           <span class="aurora-card-label">Ecosystem</span>
           <div>
             <h3>BC + AI Ecosystem</h3>
-            <p>Community infrastructure for a responsible, inclusive, place-rooted AI future in British Columbia, now connecting 2,000+ members.</p>
+            <p>The member-supported, province-wide community for responsible AI in British Columbia: public learning, local meetups, certification, policy conversations, and practical adoption rooted in trust.</p>
           </div>
         </a>
       </article>
 
-      <article class="aurora-media-card">
-        <a href="https://vancouver.ai/" aria-label="Explore Vancouver AI">
-          <img src="https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=720&amp;ssl=1" srcset="https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=480&amp;ssl=1 480w, https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=720&amp;ssl=1 720w, https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=1024&amp;ssl=1 1024w" sizes="(max-width: 760px) 100vw, (max-width: 1180px) 50vw, 25vw" alt="Vancouver AI monthly community meetup lineup" width="1024" height="1024" loading="lazy" decoding="async">
-          <span class="aurora-card-label">Community</span>
-          <div>
-            <h3>Vancouver AI</h3>
-            <p>The monthly room where Vancouver's artists, engineers, and builders actually meet. Indigenous-led, ceremony-opened, hundreds a month.</p>
-          </div>
-        </a>
-      </article>
-
-      <article class="aurora-media-card">
+      <article class="aurora-media-card aurora-media-card-large">
         <a href="https://futureproof.website/" aria-label="Explore Futureproof Festival">
           <img src="https://www.futureproof.website/media/launch/futureproof-salmon-starfield-share-20260527.jpg" alt="Futureproof Festival 2026 key art" width="1200" height="630" loading="lazy" decoding="async">
           <span class="aurora-card-label">Festival</span>
           <div>
             <h3>Futureproof Festival</h3>
-            <p>Three days of the most honest AI conversation anywhere. Talks, film, performance, and a hackathon at the Space Centre, Oct 28-30.</p>
+            <p>The October 28-30 flagship gathering where the ecosystem becomes visible: talks, film, demos, performance, ethics, sponsors, and public proof that AI culture can still be human.</p>
           </div>
         </a>
       </article>
+    </div>
 
-      <article class="aurora-media-card">
-        <a href="https://www.punkrockai.com/" aria-label="Explore Punk Rock AI">
-          <img src="https://i0.wp.com/www.punkrockai.com/public/photos/michelle-diamond/195.webp?w=1200&amp;ssl=1" alt="Kris Krug speaking at CreativeMornings Vancouver" width="1200" height="800" loading="lazy" decoding="async">
-          <span class="aurora-card-label">Keynote portal</span>
-          <div>
-            <h3>Punk Rock AI</h3>
-            <p>Make culture, not content. A creative rebellion with tools, prompts, and stage receipts.</p>
-          </div>
-        </a>
-      </article>
-
-      <article class="aurora-media-card">
-        <a href="https://www.bothhandsfull.com/" aria-label="Explore Both Hands Full">
-          <img src="https://www.bothhandsfull.com/opengraph-image?46af5f0ff830fe03" alt="Both Hands Full keynote portal graphic" width="1200" height="630" loading="lazy" decoding="async">
-          <span class="aurora-card-label">Talk world</span>
-          <div>
-            <h3>Both Hands Full</h3>
-            <p>Critique in one hand. Agency in the other. A portal for filmmakers in the age of synthetic everything.</p>
-          </div>
-        </a>
-      </article>
+    <div class="aurora-action-row">
+      <a class="aurora-button aurora-button-primary" href="https://bc-ai.ca/membership/">Join BC + AI</a>
+      <a class="aurora-button aurora-button-secondary" href="https://www.futureproof.website/program/">See the Futureproof program</a>
     </div>
   </section>
 
@@ -142,6 +214,77 @@
         <p>Community strategy, salons, partner rooms, and public-interest infrastructure for people trying to build with the future, not just talk about it.</p>
         <a class="aurora-inline-link" href="/work/">See current work</a>
       </article>
+    </div>
+  </section>
+
+  <section class="aurora-feature-band" data-reveal>
+    <div class="aurora-section-heading">
+      <p class="aurora-kicker">Related creative lab</p>
+      <h2>Portals, talks, and training that feed the work.</h2>
+      <p>These projects stay close to the main builds: they are how ideas get tested on stage, in workshops, in public notes, and with creative teams.</p>
+    </div>
+
+    <div class="aurora-work-grid" data-reveal-stagger>
+      <article class="aurora-media-card">
+        <a href="https://vancouver.ai/" aria-label="Explore Vancouver AI">
+          <img src="https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=720&amp;ssl=1" srcset="https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=480&amp;ssl=1 480w, https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=720&amp;ssl=1 720w, https://i0.wp.com/bc-ai.ca/wp-content/uploads/2026/06/june-meetup-30-full-lineup-hero-1024x1024.png?w=1024&amp;ssl=1 1024w" sizes="(max-width: 760px) 100vw, (max-width: 1180px) 50vw, 25vw" alt="Vancouver AI monthly community meetup lineup" width="1024" height="1024" loading="lazy" decoding="async">
+          <span class="aurora-card-label">BC + AI room</span>
+          <div>
+            <h3>Vancouver AI</h3>
+            <p>The monthly room inside the BC + AI ecosystem where artists, engineers, researchers, founders, and civic builders meet in person.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="aurora-media-card">
+        <a href="https://www.punkrockai.com/" aria-label="Explore Punk Rock AI">
+          <img src="https://i0.wp.com/www.punkrockai.com/public/photos/michelle-diamond/195.webp?w=1200&amp;ssl=1" alt="Kris Krug speaking at CreativeMornings Vancouver" width="1200" height="800" loading="lazy" decoding="async">
+          <span class="aurora-card-label">Keynote portal</span>
+          <div>
+            <h3>Punk Rock AI</h3>
+            <p>Make culture, not content. A creative rebellion with tools, prompts, and stage receipts.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="aurora-media-card">
+        <a href="https://www.bothhandsfull.com/" aria-label="Explore Both Hands Full">
+          <img src="https://www.bothhandsfull.com/opengraph-image?46af5f0ff830fe03" alt="Both Hands Full keynote portal graphic" width="1200" height="630" loading="lazy" decoding="async">
+          <span class="aurora-card-label">Talk world</span>
+          <div>
+            <h3>Both Hands Full</h3>
+            <p>Critique in one hand. Agency in the other. A portal for filmmakers in the age of synthetic everything.</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="aurora-media-card">
+        <a href="https://www.theupgrade.ai/" aria-label="Explore The Upgrade AI">
+          <img src="https://i0.wp.com/kriskrug.co/wp-content/uploads/2025/07/ai-courses-workshops-trainings.png?w=1200&amp;ssl=1" alt="The Upgrade AI courses workshops and trainings graphic" width="1200" height="630" loading="lazy" decoding="async">
+          <span class="aurora-card-label">Training</span>
+          <div>
+            <h3>The Upgrade AI</h3>
+            <p>Practical AI fluency for creative professionals and teams who need useful workflows without surrendering judgment or taste.</p>
+          </div>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section class="aurora-featured-strip" aria-labelledby="aurora-featured-title">
+    <div class="aurora-section-heading aurora-section-heading-compact">
+      <p class="aurora-kicker">Featured in</p>
+      <h2 id="aurora-featured-title">Proof without the logo soup.</h2>
+    </div>
+    <div class="aurora-logo-row aurora-logo-row-wide" aria-label="Media and publication logos">
+      <span>BBC</span>
+      <span>WIRED</span>
+      <span>Forbes</span>
+      <span>Reuters</span>
+      <span>Time</span>
+      <span>The Guardian</span>
+      <span>Fast Company</span>
+      <span>NPR</span>
     </div>
   </section>
 
