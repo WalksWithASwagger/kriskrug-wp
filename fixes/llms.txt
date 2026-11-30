@@ -26,6 +26,7 @@
 
 ## Notable writing
 
+- [Data centres, public compute and the public interest](https://kriskrug.co/data-centres-public-compute-and-the-public-interest/): Kris Krüg’s reading guide to data centres, public compute and public benefit in Vancouver and British Columbia.
 - [BC + AI Is Live](https://kriskrug.co/2025/05/18/bc-ai-is-live-and-were-building-the-future-we-actually-want/): Founding statement for the BC + AI Ecosystem Industry Association
 - [BC's AI Ecosystem: A Mycelial Network of Creation](https://kriskrug.co/2025/02/16/bcs-ai-ecosystem-a-mycelial-network-of-creation/): How a regional AI scene actually works
 - [A Creative Technologist's AI Age Manifesto](https://kriskrug.co/2025/03/30/a-creative-technologists-ai-age-manifesto/): Working principles for creative technology
