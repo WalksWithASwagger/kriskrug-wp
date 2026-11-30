@@ -1,0 +1,51 @@
+{
+  "issue": 1376,
+  "status": "draft WordPress body excerpts for review",
+  "reviewed_on": "2026-11-29",
+  "observed_source": "Published WordPress REST rendered bodies and signed-out page HTML",
+  "preview_method": "Apply the exact matching paragraph edits to the public HTML snapshots and inspect the resulting links, scope and attribution.",
+  "apply_preflight": "Before any approved WordPress edit, fetch the raw body for each listed slug and ID, privately snapshot it, verify the modified time and each unique match, and use the existing editor blocks. Confirm the metadata and media after applying.",
+  "targets": [
+    {
+      "endpoint": "pages",
+      "id": 13069,
+      "slug": "data-centres-public-compute-and-the-public-interest",
+      "canonical": "https://kriskrug.co/data-centres-public-compute-and-the-public-interest/",
+      "published_modified_gmt": "2026-11-24T18:12:13",
+      "field": "content",
+      "edits": [
+        {
+          "selector": "p.dc-hero__lede",
+          "published_text": "I’m Kris Krüg, founder of BC + AI. I want useful AI infrastructure here: clean, green, just compute that we can explain to the people who live beside it. My ask is assessment, disclosure and a public benefit people can point to, including access to the computing itself: GPU hours for students, researchers, nonprofits, startups and Indigenous-led projects. On November 18 I asked Vancouver council to pass Motion 10 on digital infrastructure. It passed unanimously.",
+          "replacement_html": "<p class=\"dc-hero__lede\">I’m <a href=\"https://kriskrug.co/about/\">Kris Krüg</a>, founder of BC + AI. I want useful AI infrastructure here: clean, green, just compute that we can explain to the people who live beside it. My ask is assessment, disclosure and a public benefit people can point to, including access to the computing itself: GPU hours for students, researchers, nonprofits, startups and Indigenous-led projects. The <a href=\"https://council.vancouver.ca/20261118/documents/cfsc20261118min.pdf\">adopted Vancouver motion on digital infrastructure</a> directs staff to study protections and options for public benefit.</p>"
+        },
+        {
+          "selector": "p.dc-hero__note",
+          "published_text": "This page collects where I’ve written it down. Pieces marked “start here” are the shortest route to my position.",
+          "replacement_html": "<p class=\"dc-hero__note\">This is my reading guide to data centres, public compute and public benefit in Vancouver and B.C. My <a href=\"https://kriskrug.co/2026/11/18/vancouver-ai-data-centres-public-benefit/\">November 18 Vancouver council remarks</a> have the speech and the meeting video. Reviewed November 29, 2026.</p>"
+        }
+      ]
+    },
+    {
+      "endpoint": "posts",
+      "id": 13028,
+      "slug": "vancouver-ai-data-centres-public-benefit",
+      "canonical": "https://kriskrug.co/2026/11/18/vancouver-ai-data-centres-public-benefit/",
+      "published_modified_gmt": "2026-11-24T17:07:57",
+      "field": "content",
+      "edits": [
+        {
+          "selector": "p",
+          "published_text": "The motion passed unanimously this afternoon. I’ll add the posted decision here when it is available, including the final wording of any amendments.",
+          "replacement_html": "<p>The <a href=\"https://council.vancouver.ca/20261118/documents/cfsc20261118min.pdf\">City’s November 18 minutes</a> record the committee’s unanimous vote on the amended motion and Council’s unanimous adoption that evening. The directions ask staff to study options for securing public benefit.</p>\n<p>I keep the rest of my writing on this in <a href=\"https://kriskrug.co/data-centres-public-compute-and-the-public-interest/\">Data centres, public compute and the public interest</a>, my reading guide to the Vancouver and B.C. debate.</p>"
+        },
+        {
+          "selector": "p.wp-block-paragraph",
+          "published_text": "Reading guide: Data centres, public compute and the public interest , where I’ve collected my data-centre and public-compute writing in one place.",
+          "published_href": "https://kriskrug.co/data-centres-public-compute-and-the-public-interest/",
+          "replacement_html": ""
+        }
+      ]
+    }
+  ]
+}
