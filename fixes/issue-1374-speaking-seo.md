@@ -7,22 +7,36 @@ The SEO title and description are separate from the WordPress page title.
 
 ## Editorial handoff
 
-- Content Desk reviews the Vancouver and worldwide positioning, the six
-  organizer answers and the metadata. Keep the visible H1 unless Content Desk
-  approves a change. Keep any approved FAQ edits in sync with `FAQPage`.
-- The issue names `content/people/kris-krug/bio-master.md` as the source for
-  two separate stage and press lists. It is outside this repository. Add
-  the lists after checking each credit and its exact role in that source.
-  The checked-in [PopTech ledger](../content/drafts/2026-07-26-futureproof-festival-announcement/network-receipts.md)
+- The positioning, organizer answers and metadata have had an editorial
+  pass against `VOICE-CANON.md`, the writing style guide and the anti-glossary.
+  Content Desk still needs to review the candidate. Keep the visible H1 and
+  keep approved FAQ edits in sync with `FAQPage`.
+- The stage and press lists use the canonical “Press list and stages” section
+  of the bio master at `content/people/kris-krug/bio-master.md`. The stage list
+  describes rooms and acknowledges photography roles. The [PopTech ledger](../content/drafts/2026-07-26-futureproof-festival-announcement/network-receipts.md)
   and [COP15 proof inventory](../content/drafts/2026-07-26-about-bio-payload/modules.md)
-  document photography roles. The draft links to existing recordings and
-  adds no new credits. Coordinate stage additions with [#1379](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1379).
+  document two of those roles. The FAQ points to the CreativeMornings and
+  LaSalle talks already on the page. Recent appearance evidence stays with
+  [#1379](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1379).
 - The [homepage](https://kriskrug.co/) and [About](https://kriskrug.co/about/)
   already link to Speaking in their body copy. Review booking wording in
-  those placements and any contextual blog links with Content Desk. Start
-  with the linked companion essay, [Your Taste Is Your Moat](https://kriskrug.co/2026/05/15/your-taste-is-your-moat/).
+  those placements with Content Desk. For a contextual link in
+  [Your Taste Is Your Moat](https://kriskrug.co/2026/05/15/your-taste-is-your-moat/),
+  propose “See my AI keynotes and workshops.” after the LaSalle recording
+  caption, linking to `/speaking/` and keeping the existing YouTube link.
+  Include that one-sentence change in editorial review before any live edit.
 
 ## Preview and release checks
+
+The December 1 disposable WordPress 7.0.9 preview used Aurora 1.7.4 and the
+tracked schema snippet. After administrator REST save, the raw body matched
+the candidate exactly. The fixture wrote the SEO fields through WordPress
+post meta and rendered one exact search title and description. The existing
+Person, breadcrumb and two video records matched the fixture baseline. The
+Person profile links and both video records also matched public page source.
+At 375 and 1440 px, Brave showed the separate credits, six matching FAQ
+answers, the booking link, both recordings and six talk cards without
+horizontal overflow.
 
 1. Use WordPress staging once the copy is approved. Re-read page `1887`,
    verify its slug and compare the current raw body with the base revision.
