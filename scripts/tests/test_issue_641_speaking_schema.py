@@ -1,13 +1,16 @@
 import json
 import re
 import subprocess
+import tempfile
 import textwrap
 import unittest
+from datetime import datetime
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_SOURCE = ROOT / "fixes/schema-snippets-deployed.php"
+TIMESTAMP_PATCH = ROOT / "fixes/issue-1370-speaking-video-upload-times.patch"
 MANIFEST = ROOT / "fixes/issue-641-speaking-video-schema-handoff-2026-08-27.json"
 HANDOFF = ROOT / "fixes/issue-641-speaking-video-schema-handoff-2026-08-27.md"
 PAYLOAD = ROOT / "content/drafts/2026-07-26-speaking-page/payload-body.html"
@@ -32,10 +35,14 @@ VIDEO_KEYS = {
     "embedUrl",
     "about",
 }
+VIDEO_UPLOAD_TIMES = {
+    "2026-07-08": "2026-07-08T11:36:38-07:00",
+    "2026-03-05": "2026-03-05T09:50:31-08:00",
+}
 
 
-def render_speaking_schema(page_id: int) -> dict:
-    schema_path = json.dumps(str(SCHEMA_SOURCE))
+def render_speaking_schema(page_id: int, source: Path = SCHEMA_SOURCE) -> dict:
+    schema_path = json.dumps(str(source))
     harness = textwrap.dedent(
         f"""
         <?php
@@ -103,6 +110,29 @@ class Issue641SpeakingSchemaTests(unittest.TestCase):
 
         self.assertEqual(2, len(records))
         self.assertEqual(self.manifest["proposed_video_objects"], records)
+
+    def test_candidate_emits_verified_upload_times_and_preserves_video_records(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            candidate = Path(temporary) / SCHEMA_SOURCE.name
+            subprocess.run(
+                ["patch", "-s", "-F", "0", "-o", str(candidate), str(SCHEMA_SOURCE), str(TIMESTAMP_PATCH)],
+                capture_output=True,
+                check=True,
+            )
+            records = json_ld_blocks(render_speaking_schema(1887, candidate)["output"])
+
+        expected = [
+            {**record, "uploadDate": VIDEO_UPLOAD_TIMES[record["uploadDate"]]}
+            for record in self.manifest["proposed_video_objects"]
+        ]
+        self.assertEqual(expected, records)
+        for record in records:
+            with self.subTest(video=record["@id"]):
+                self.assertRegex(
+                    record["uploadDate"],
+                    r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$",
+                )
+                self.assertIsNotNone(datetime.fromisoformat(record["uploadDate"]).utcoffset())
 
     def test_each_video_object_is_minimal_and_valid(self):
         records = json_ld_blocks(render_speaking_schema(1887)["output"])

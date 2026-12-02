@@ -1,0 +1,21 @@
+diff --git a/fixes/schema-snippets-deployed.php b/fixes/schema-snippets-deployed.php
+--- a/fixes/schema-snippets-deployed.php
++++ b/fixes/schema-snippets-deployed.php
+@@ -310,7 +310,7 @@ function kk_schema_speaking_videos() {
+         'name'          => 'Kris Krüg: The perils and parallels of AI\'s future',
+         'description'   => 'Kris Krüg: The perils and parallels of AI\'s future. Official CreativeMornings HQ recording.',
+         'thumbnailUrl'  => 'https://i.ytimg.com/vi/hYT-hsml_ds/maxresdefault.jpg',
+-        'uploadDate'    => '2026-07-08',
++        'uploadDate'    => '2026-07-08T11:36:38-07:00',
+         'duration'      => 'PT52M55S',
+         'embedUrl'      => 'https://www.youtube-nocookie.com/embed/hYT-hsml_ds',
+         'about'         => array('@id' => $c['site_url'] . '/#person'),
+@@ -323,7 +323,7 @@ function kk_schema_speaking_videos() {
+         'name'          => 'Both Hands Full: What Creatives Actually Need to Know About AI',
+         'description'   => 'What creatives actually need to know about AI. Full keynote on Kris Krüg\'s channel.',
+         'thumbnailUrl'  => 'https://i.ytimg.com/vi/-c7mgY2aSgM/maxresdefault.jpg',
+-        'uploadDate'    => '2026-03-05',
++        'uploadDate'    => '2026-03-05T09:50:31-08:00',
+         'duration'      => 'PT1H19M34S',
+         'embedUrl'      => 'https://www.youtube-nocookie.com/embed/-c7mgY2aSgM?start=11',
+         'about'         => array('@id' => $c['site_url'] . '/#person'),
