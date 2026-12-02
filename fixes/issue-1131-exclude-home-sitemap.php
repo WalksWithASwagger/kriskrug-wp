@@ -71,6 +71,10 @@ function kk_1131_exclude_home_from_page_sitemap( $args, $post_type ) {
 		return $args;
 	}
 
+	if ( 'page' === get_option( 'show_on_front' ) && (int) get_option( 'page_on_front' ) === (int) $page->ID ) {
+		return $args;
+	}
+
 	$excluded = isset( $args['post__not_in'] ) && is_array( $args['post__not_in'] )
 		? $args['post__not_in']
 		: array();

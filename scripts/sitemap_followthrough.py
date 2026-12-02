@@ -384,13 +384,13 @@ def run_public_checks(base: str, *, cache_bust: str, full_crawl: bool, concurren
 
     robots = fetch(_abs(base, "/robots.txt"))
     sitemap_decls = sitemap_lines_from_robots(robots["body"])
+    expected_location = _abs(base, "/wp-sitemap.xml")
     if robots["status"] != 200:
         failures.append(f"robots.txt HTTP {robots['status']}")
-    if sitemap_decls != [f"{base.rstrip('/')}/sitemap.xml"]:
+    if sitemap_decls != [expected_location]:
         failures.append(f"robots.txt Sitemap lines {sitemap_decls!r}")
 
     handoff = fetch(_abs(base, "/sitemap.xml"), follow=False)
-    expected_location = f"{base.rstrip('/')}/wp-sitemap.xml"
     if handoff["status"] != 301 or handoff["location"] != expected_location:
         failures.append(
             f"/sitemap.xml expected 301 to {expected_location}, "
@@ -429,6 +429,8 @@ def run_public_checks(base: str, *, cache_bust: str, full_crawl: bool, concurren
             failures.append(f"{child_url} cache-busted body differs")
         if kind not in {"posts", "pages"}:
             failures.append(f"unexpected child kind {kind}: {child_url}")
+        if any(url.rstrip("/") == _abs(base, "/home") for url in locs):
+            failures.append(f"{child_url} still lists the /home/ redirect")
         total_urls += len(locs)
         retained.extend(locs)
         child_rows.append(
