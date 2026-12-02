@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Gate mechanically decidable voice rules in payload and Aurora copy (#747).
 
-The default scan covers publishable draft payloads plus user-visible Aurora
-templates, parts, patterns, and the theme-owned document-title source in
+The default scan covers publishable draft and source-pack payloads plus
+user-visible Aurora templates, parts, patterns, and the document-title source in
 ``theme/kk-aurora/functions.php`` (#756). Comments are excluded.
 
 Waivers in ``.voice-waivers.json`` are pinned to an exact file SHA-256. A file
@@ -24,6 +24,10 @@ WAIVER_PATH = REPO_ROOT / ".voice-waivers.json"
 EM_DASH = "\u2014"
 PAYLOAD_ROOT = Path("content/drafts")
 PAYLOAD_NAMES = {"post.md", "post.html", "post-body.html", "copy.md"}
+SOURCE_PACK_PAYLOADS = (
+    "content/source-packs/*/wp-payloads/*.html",
+    "content/source-packs/*/wp-payloads/topic-hubs/*.html",
+)
 THEME_FILES = (Path("theme/kk-aurora/functions.php"),)
 THEME_DIRS = tuple(
     Path("theme/kk-aurora") / name for name in ("templates", "parts", "patterns")
@@ -71,6 +75,12 @@ def default_targets() -> list[Path]:
         for path in (REPO_ROOT / PAYLOAD_ROOT).rglob("*")
         if path.name in PAYLOAD_NAMES
     ]
+    targets.extend(
+        path.relative_to(REPO_ROOT)
+        for pattern in SOURCE_PACK_PAYLOADS
+        for path in REPO_ROOT.glob(pattern)
+        if path.is_file()
+    )
     targets.extend(path for path in THEME_FILES if (REPO_ROOT / path).is_file())
     for directory in THEME_DIRS:
         targets.extend(

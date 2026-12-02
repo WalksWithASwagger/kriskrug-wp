@@ -170,6 +170,78 @@
       ],
       "issue": "#603",
       "reason": "Snapshot of an existing WordPress draft, pulled down verbatim. Editing it here would desync it from the live draft it mirrors."
+    },
+    {
+      "path": "content/source-packs/content-architecture-2026/wp-payloads/testimonials.html",
+      "sha256": "c2b125414a9ee243a6fa39f3a2b413162589a82e3a022b265bce788472ec2426",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Preserves punctuation in existing attributed testimonials."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/about.html",
+      "sha256": "aa025842f9ec7ebb2b576f1e3dd6a558174ecf55e89d4443f0046a7c4611dcad",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Grandfathered copy in the legacy About payload."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/homepage-hero.html",
+      "sha256": "40548ef8d4695459e02fbe76785fdd62430554cd147c2cd7b559c7950e6d0155",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Grandfathered homepage proposal retained with the May source pack."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/photography.html",
+      "sha256": "e0558235fd6585869e0972a2f21543fec2ddb7bbe8199b19f0e4f6efb22d3e71",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Preserves the canonical Photography payload while bringing it under the gate."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/publications-legacy-biv-card-fragment.html",
+      "sha256": "1dd28d17bd3c38eb2e9e2743574614a5dab1335933f80999b0fa0e27a177b31e",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Preserves the archived BIV card fragment cited in the July surgical patch record."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/responsible-ai-professional.html",
+      "sha256": "97c298f9957af6b766526ba940f20d6e2e9b2c6ba660c78e742c9e33cb0f98b4",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Grandfathered copy and quotations in the legacy Responsible AI Professional payload."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/speaking.html",
+      "sha256": "659af626b8bd21e6e7c311afa566a74d87eb765b6ef26d14915ff50db8ad3e58",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Preserves the recording title in the legacy Speaking payload."
+    },
+    {
+      "path": "content/source-packs/keynotes-2026/wp-payloads/work.html",
+      "sha256": "c4423e6cf0f7d4af8275081a44fba001b7e48a8ba93a3047fbdb8c235dfb0aa7",
+      "rules": [
+        "em-dash"
+      ],
+      "issue": "#1392",
+      "reason": "Grandfathered copy in the legacy Work payload."
     }
   ]
 }

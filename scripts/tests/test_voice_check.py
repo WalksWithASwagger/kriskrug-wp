@@ -197,6 +197,30 @@ class RepoBaselineTests(unittest.TestCase):
             Path("theme/kk-aurora/functions.php"), voice_check.default_targets()
         )
 
+    def test_source_pack_payloads_are_scanned_by_default(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            pack = Path("content/source-packs/fixture")
+            payloads = pack / "wp-payloads"
+            for path in (
+                payloads / "speaking.html",
+                payloads / "topic-hubs/ai-events.html",
+                payloads / "voice-audit/example.html",
+                payloads / "page-map.json",
+                pack / "verification/before.html",
+            ):
+                file = root / path
+                file.parent.mkdir(parents=True, exist_ok=True)
+                file.write_text(f"Copy {EM_DASH} example", encoding="utf-8")
+
+            with mock.patch.object(voice_check, "REPO_ROOT", root):
+                code, out = run([], waivers=[])
+
+        self.assertEqual(code, 1, out)
+        self.assertIn("speaking.html:1:", out)
+        self.assertIn("topic-hubs/ai-events.html:1:", out)
+        self.assertIn("2 file(s) scanned, 2 violation(s)", out)
+
     def test_repo_is_green_under_the_gate(self):
         """#747 acceptance: `make voice-check` passes on main with the baseline."""
         code, out = run([])
