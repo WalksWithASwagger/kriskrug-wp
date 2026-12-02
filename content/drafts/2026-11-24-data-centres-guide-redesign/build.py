@@ -178,11 +178,21 @@ hero_text = "\n".join(
         heading(2, "dc-hero__title", "Data centres, public compute and the public interest"),
         para(
             "dc-hero__lede",
-            "I'm Kris Krüg, founder of BC + AI. I want useful AI infrastructure here: clean, green, just compute that we can explain to the people who live beside it. My ask is assessment, disclosure and a public benefit people can point to, including access to the computing itself: GPU hours for students, researchers, nonprofits, startups and Indigenous-led projects. On November 18 I asked Vancouver council to pass Motion 10 on digital infrastructure. It passed unanimously.",
+            'I’m <a href="https://kriskrug.co/about/">Kris Krüg</a>, founder of BC + AI. '
+            "I want useful AI infrastructure here: clean, green, just compute that we can explain "
+            "to the people who live beside it. My ask is assessment, disclosure and a public benefit "
+            "people can point to, including access to the computing itself: GPU hours for students, "
+            "researchers, nonprofits, startups and Indigenous-led projects. "
+            'The <a href="https://council.vancouver.ca/20261118/documents/cfsc20261118min.pdf">'
+            "adopted Vancouver motion on digital infrastructure</a> directs staff to study protections "
+            "and options for public benefit.",
         ),
         para(
             "dc-hero__note",
-            'This page collects where I\'ve written it down. Pieces marked "start here" are the shortest route to my position.',
+            "This is my reading guide to data centres, public compute and public benefit in Vancouver and B.C. "
+            'My <a href="https://kriskrug.co/2026/11/18/vancouver-ai-data-centres-public-benefit/">'
+            "November 18 Vancouver council remarks</a> have the speech and the meeting video. "
+            "Reviewed November 29, 2026.",
         ),
     ]
 )

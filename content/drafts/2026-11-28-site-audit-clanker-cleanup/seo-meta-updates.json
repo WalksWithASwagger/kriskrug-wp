@@ -17,9 +17,9 @@
       "id": 2672,
       "slug": "work",
       "url": "https://kriskrug.co/work/",
-      "reason": "Fix canonical spellings (BC + AI, Ethọ́s Lab) in page meta description.",
+      "reason": "Use BC + AI and the plain-text Ethos Lab spelling supported by WordPress storage.",
       "meta": {
-        "advanced_seo_description": "Selected work from Kris Krüg: Futureproof Festival of AI, Vancouver AI Meetup, BC + AI, Ethọ́s Lab Block Party, films, and experimental AI builds."
+        "advanced_seo_description": "Selected work from Kris Krüg: Futureproof Festival of AI, Vancouver AI Meetup, BC + AI, Ethos Lab Block Party, films, and experimental AI builds."
       }
     },
     {
