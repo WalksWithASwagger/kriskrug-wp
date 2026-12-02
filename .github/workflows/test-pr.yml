@@ -80,6 +80,7 @@ jobs:
             const hasVoice = names.some((name) =>
               ['.voice-waivers.json', 'Makefile', 'scripts/voice_check.py', '.github/workflows/test-pr.yml'].includes(name) ||
               /^content\/drafts\/.+\/(?:post\.md|post\.html|post-body\.html|copy\.md)$/.test(name) ||
+              /^content\/source-packs\/[^/]+\/wp-payloads\/(?:topic-hubs\/)?[^/]+\.html$/.test(name) ||
               name === 'theme/kk-aurora/functions.php' ||
               /^theme\/kk-aurora\/(?:templates|parts|patterns)\//.test(name)
             );
