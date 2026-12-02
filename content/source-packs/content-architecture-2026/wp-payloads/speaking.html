@@ -324,6 +324,8 @@ body.page-id-1887 #aurora-main .aurora-speaking-page .speaking-opening .speaking
 #aurora-main .aurora-speaking-page .speaking-organizer h3 { font-size: clamp(1.7rem, 3vw, 2.9rem); margin-bottom: 16px; }
 #aurora-main .aurora-speaking-page .speaking-organizer p + p { margin-top: 16px; }
 .aurora-speaking-page .speaking-organizer figcaption { font-size: .75rem; padding-top: 8px; }
+.aurora-speaking-page .speaking-faq { max-width: 70ch; }
+#aurora-main .aurora-speaking-page .speaking-faq h3 { margin-block: 1.25rem .35rem; font-size: 1.15rem; }
 @media (max-width: 600px) {
   .aurora-speaking-page .speaking-organizer { grid-template-columns: minmax(0, 1fr); }
   .aurora-speaking-page .speaking-organizer figure { width: min(220px, 70%); }
@@ -333,12 +335,12 @@ body.page-id-1887 #aurora-main .aurora-speaking-page .speaking-opening .speaking
   <section class="speaking-opening" aria-labelledby="speaking-title">
     <div class="speaking-wrap speaking-stage">
       <div class="speaking-intro">
-        <p class="speaking-label">Kris Krüg · Vancouver, BC</p>
+        <p class="speaking-label">Based in Vancouver, B.C. Speaks worldwide.</p>
         <h2 id="speaking-title">Both things are true.</h2>
         <p>AI has changed my creative practice. The questions about consent, power, and who gets paid are still right here. I bring both into the room.</p>
         <p>Keynotes and workshops for creative conferences, associations, and teams making decisions about AI.</p>
         <p class="speaking-actions">
-          <a class="speaking-book" href="/contact/#inquiries">Bring the talk to your room <span aria-hidden="true">&#x2197;</span></a>
+          <a class="speaking-book" href="/contact/#inquiries">Send a booking inquiry <span aria-hidden="true">&#x2197;</span></a>
           <a href="#signature-keynotes">Explore the talks <span aria-hidden="true">&#x2193;</span></a>
         </p>
       </div>
@@ -554,8 +556,79 @@ body.page-id-1887 #aurora-main .aurora-speaking-page .speaking-opening .speaking
       <a href="/events/">Event archive</a>
       <a href="/testimonials/">Testimonials</a>
     </p>
+    <p>For more of my work in Vancouver, see <a href="https://bc-ai.ca/">BC + AI</a> and <a href="https://www.futureproof.website/">Futureproof Festival</a>.</p>
+  </section>
+  <section class="speaking-wrap speaking-section" id="organizer-questions" aria-labelledby="speaking-faq-title">
+    <header class="speaking-section-head">
+      <h2 id="speaking-faq-title">Questions from event organizers</h2>
+    </header>
+    <div class="speaking-faq">
+      <h3>Where is Kris Krüg based?</h3>
+      <p>I’m based in Vancouver, British Columbia, Canada.</p>
+      <h3>Does Kris travel for keynotes?</h3>
+      <p>Yes. I speak worldwide and can join your event in person or online.</p>
+      <h3>What does Kris speak about?</h3>
+      <p>I talk about how AI changes creative work, from taste and authorship to consent and who gets paid. I also speak about how teams can use AI without handing over their judgment.</p>
+      <h3>Where has Kris spoken about AI?</h3>
+      <p>You can watch two full talks and see the programme for my November conference session in the <a href="#watch">recordings section</a>.</p>
+      <h3>How much does a keynote cost?</h3>
+      <p>My fee depends on the event. <a href="/contact/#inquiries">Send a booking inquiry</a> with what you’re planning.</p>
+      <h3>How do I book Kris?</h3>
+      <p><a href="/contact/#inquiries">Send a booking inquiry</a> with your audience, date, location or platform, and format. Tell me what you want people to leave able to do.</p>
+    </div>
   </section>
 </div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://kriskrug.co/speaking/#keynote-speaking",
+      "url": "https://kriskrug.co/speaking/",
+      "serviceType": "Keynote speaking",
+      "provider": {"@id": "https://kriskrug.co/#person"},
+      "areaServed": "Worldwide"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://kriskrug.co/speaking/#organizer-questions",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where is Kris Krüg based?",
+          "acceptedAnswer": {"@type": "Answer", "text": "I’m based in Vancouver, British Columbia, Canada."}
+        },
+        {
+          "@type": "Question",
+          "name": "Does Kris travel for keynotes?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. I speak worldwide and can join your event in person or online."}
+        },
+        {
+          "@type": "Question",
+          "name": "What does Kris speak about?",
+          "acceptedAnswer": {"@type": "Answer", "text": "I talk about how AI changes creative work, from taste and authorship to consent and who gets paid. I also speak about how teams can use AI without handing over their judgment."}
+        },
+        {
+          "@type": "Question",
+          "name": "Where has Kris spoken about AI?",
+          "acceptedAnswer": {"@type": "Answer", "text": "You can watch two full talks and see the programme for my November conference session in the recordings section."}
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a keynote cost?",
+          "acceptedAnswer": {"@type": "Answer", "text": "My fee depends on the event. Send a booking inquiry with what you’re planning."}
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book Kris?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Send a booking inquiry with your audience, date, location or platform, and format. Tell me what you want people to leave able to do."}
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>
 (() => {
   const page = document.querySelector('.aurora-speaking-page');
