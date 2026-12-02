@@ -92,7 +92,7 @@ I do not agree to feel ashamed.
 
 ## So I went to the protest
 
-This week I went to the [Vancouver AI data centre protest](https://kriskrug.co/2026/05/23/you-cant-drink-data/).
+In May 2026 I went to the [Vancouver AI data centre protest](https://kriskrug.co/2026/05/23/you-cant-drink-data/).
 
 And a bunch of people did the thing.
 
