@@ -287,6 +287,9 @@ voice-similarity scorer, and it never needs network or credentials.
   The glob is narrow on purpose. Voice-audit reports, dash ledgers, and
   remediation READMEs in the same tree legitimately *discuss* em dashes and are
   out of scope by construction.
+- **Source-pack page copy** in `content/source-packs/*/wp-payloads/*.html`
+  and `content/source-packs/*/wp-payloads/topic-hubs/*.html` (#1392).
+  These HTML files supply WordPress page replacements.
 - **Theme chrome**: `theme/kk-aurora/{templates,parts,patterns}` plus
   `theme/kk-aurora/functions.php`. HTML, CSS, and PHP comments are blanked
   before matching because a dash in a comment never reaches a reader. The root
