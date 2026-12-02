@@ -13,6 +13,7 @@ import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 from unittest import mock
+from urllib.parse import quote, urlencode
 
 SCRIPTS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRIPTS))
@@ -86,9 +87,48 @@ class RefusedWriteTests(unittest.TestCase):
         self.assert_refused(
             "POST",
             None,
-            "params.alt_text",
+            "query.alt_text",
             "U+1ECD LATIN SMALL LETTER O WITH DOT BELOW",
             params={"alt_text": ETHOS},
+        )
+
+    def test_nested_json_key_is_checked(self):
+        self.assert_refused(
+            "PATCH",
+            {"meta": {"cards": [{f"label{ARROW}": "valid value"}]}},
+            "payload.meta.cards[0] key",
+            "U+2192 RIGHTWARDS ARROW",
+        )
+
+    def test_existing_query_is_checked_before_login(self):
+        client = WPClient("https://example.test", "u", "p", auth_mode="login")
+        path = f"pages/2250?title={quote(ARROW)}&title=valid"
+        with mock.patch("urllib.request.build_opener") as build_opener:
+            with self.assertRaisesRegex(UnstorableText, r"query\.title .* U\+2192"):
+                client.post(path)
+        build_opener.assert_not_called()
+        self.urlopen.assert_not_called()
+
+    def test_serialized_values_are_checked(self):
+        value = mock.MagicMock()
+        value.__str__.return_value = ARROW
+        for param in (ARROW.encode(), value):
+            with self.subTest(param_type=type(param)):
+                self.assert_refused(
+                    "PUT",
+                    None,
+                    "query.title",
+                    "U+2192 RIGHTWARDS ARROW",
+                    params={"title": param},
+                )
+
+    def test_encoded_query_key_is_checked(self):
+        self.assert_refused(
+            "POST",
+            None,
+            "query parameter name",
+            "U+2192 RIGHTWARDS ARROW",
+            params={ARROW.encode(): "valid value"},
         )
 
     def test_post_helper_is_refused(self):
@@ -136,6 +176,19 @@ class StorableWriteTests(unittest.TestCase):
         ) as urlopen:
             self.assertEqual(client.get("posts", params={"search": ETHOS}), [])
         urlopen.assert_called_once()
+
+    def test_query_encoding_and_delete_behavior_are_unchanged(self):
+        client = WPClient("https://example.test", "u", "p")
+        params = {"title": CP1252_TEXT.encode(), "index": 1, "empty": ""}
+        with mock.patch(
+            "urllib.request.urlopen", return_value=_fake_response("{}")
+        ) as urlopen:
+            client.post("pages/2250?context=edit", params=params)
+            client.request("DELETE", "pages/2250", params={"title": ARROW})
+
+        write, delete = [call.args[0] for call in urlopen.call_args_list]
+        self.assertEqual(write.full_url, f"{PAGE_URL}?context=edit&{urlencode(params)}")
+        self.assertEqual(delete.full_url, f"{PAGE_URL}?{urlencode({'title': ARROW})}")
 
 
 class EventsDeployTests(unittest.TestCase):
