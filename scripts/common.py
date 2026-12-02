@@ -23,7 +23,7 @@ from email.message import Message
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import parse_qsl, urlencode, urlsplit
 
 try:  # optional; falls back to the simple parser when absent
     from dotenv import dotenv_values
@@ -233,19 +233,23 @@ SAFE_METHODS = frozenset({"GET", "HEAD", "OPTIONS"})
 STORING_METHODS = frozenset({"POST", "PUT", "PATCH"})
 
 
-def _refuse_unstorable(request: str, payload: Any, params: dict | None) -> None:
+def _refuse_unstorable(method: str, url: str, payload: Any) -> None:
     """Raise UnstorableText if a write holds text kriskrug.co would store as "?".
 
     The database is cp1252 (#1225). This refuses rather than sending numeric
     references, because the deploy tools compare their readback with the
     payload file exactly.
     """
+    target = urlsplit(url)
     try:
         assert_storable(payload)
-        assert_storable(params, "params")
+        for name, value in parse_qsl(target.query, keep_blank_values=True):
+            assert_storable(name, "query parameter name")
+            assert_storable(value, f"query.{name}")
     except UnstorableText as exc:
+        endpoint = target._replace(query="", fragment="").geturl()
         raise UnstorableText(
-            f"WPClient refused to send {request}: {exc}. Fix the source text; see "
+            f"WPClient refused to send {method} {endpoint}: {exc}. Fix the source text; see "
             "'Characters outside cp1252' in scripts/notion-to-wp/README.md."
         ) from None
 
@@ -369,13 +373,13 @@ class WPClient:
         deliberately no replay opt-in here: a caller that needs one must own
         its own idempotency/identity check around a fresh request.
 
-        A POST, PUT or PATCH whose body or params hold text the cp1252
+        A POST, PUT or PATCH whose body or query holds text the cp1252
         database cannot store raises UnstorableText before anything is sent,
         the cookie login included (#1225).
         """
         url = self._url(path, params)
         if method.upper() in STORING_METHODS:
-            _refuse_unstorable(f"{method.upper()} {url}", payload, params)
+            _refuse_unstorable(method.upper(), url, payload)
         data = json.dumps(payload).encode() if payload is not None else None
         headers = (
             {"X-WP-Nonce": self._ensure_cookie_auth()}
