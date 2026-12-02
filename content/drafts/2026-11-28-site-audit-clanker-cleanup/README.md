@@ -1,6 +1,6 @@
 # Track A Clanker & Canonical Cleanup Packet (2026-11-28)
 
-**Status:** PREP ONLY. Repo payload updates and reviewed SEO metadata packet. No live WordPress writes have been run. Applying live requires separate explicit approval from Kris Krüg plus pre-write page snapshots.
+**Status:** PREP ONLY. Applying live requires separate explicit approval from Kris Krüg and pre-write snapshots of the pages and homepage description option.
 
 ## Scope
 
@@ -34,9 +34,23 @@ field would be stored as literal text.
 ## Verification & Rollback Plan (for future live apply)
 
 1. Capture live `context=edit` snapshots for pages `2672`, `1208`, `12013`, `13069`, `2808`, `2666` into `backup/YYYYMMDD-HHMMSS/`.
+   In the same private directory, record whether
+   `advanced_seo_front_page_description` exists and save its exact value if
+   present, including an empty string. Use an authorized admin interface that
+   reads the stored option and distinguishes an empty value from a missing
+   option. Stop if the lookup fails or the interface cannot distinguish
+   those states. Capture the logged-out homepage description for comparison.
 2. Dry-run each payload diff against fresh live `content.raw` with slug/ID/status
    checks before any write. Build the apply delta against that snapshot using
    only the changes in the table. Stop if the candidate would overwrite
    unrelated live content, including the guide's citation changes.
-3. Apply only after explicit KK live-write approval, then verify both authenticated `context=edit` readback and logged-out public HTML.
-4. Rollback: restore the saved `content.raw` / `meta` JSON from the pre-write snapshot directory.
+3. Apply only after explicit KK live-write approval. Verify the page changes
+   through authenticated `context=edit` readback and logged-out public HTML.
+   Verify the homepage option through the authorized admin interface and
+   confirm the logged-out homepage renders the intended description.
+4. Restore the saved page `content.raw` and `meta` values if rollback is needed.
+   Restore the exact previous homepage option value if it existed, including
+   an empty string. If the snapshot shows it was absent, delete the option
+   created during apply. Use the same admin interface to confirm the option
+   matches the snapshot, then check the logged-out homepage description
+   against the pre-write readback.
