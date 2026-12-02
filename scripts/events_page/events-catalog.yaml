@@ -9,15 +9,15 @@ notes: 'SSOT for dated /events cards. meetup-editions.yaml (harvest #1–#31) is
   Do not POST to page 2250 until KK eyeball on out/events-2250.generated.html.'
 events:
 - id: 2026-12-02-atono-both-hands-full
-  title: 'Both Hands Full: Atono design workshop'
+  title: 'Atono: Both Hands Full and Paper to Pixels'
   date: '2026-12-02'
   end: '2026-12-02T12:00:00-08:00'
   bucket_hint: past
   kind: external
   role: Workshop lead
-  url: https://both-hands-studio.kriskrug.chatgpt.site/
+  url: https://kris-krug-design-workshop.vercel.app/
   image: {}
-  blurb: 'I brought Both Hands Full to Atono’s all-hands. The exercise starts with a Sharpie sketch for a tool you wish existed, then asks what survived the trip from paper to pixels.'
+  blurb: 'I brought Both Hands Full to Atono’s all-hands in Vancouver. In the Paper to Pixels studio, the brief was one person, one screen and one detail worth keeping when a sketch becomes a working prototype.'
   label: December 2 · FriendsQuarters · Vancouver
   tags:
   - Workshop
