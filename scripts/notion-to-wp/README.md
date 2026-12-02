@@ -292,8 +292,11 @@ resolution, the slug guard, SEO meta, and declared IDs.
   It returns the one post whose slug is exactly `slug`, or `None` when there is
   none. A failed lookup, two posts sharing the slug, or any hit whose slug is not
   exactly `slug` raise `SlugVerificationFailed`. WordPress normalizes the slug it
-  queries, so that last case means `slug` is not canonical. `slugify` folds Latin
-  accents to ASCII so the connector asks for the slug WordPress stores. It wraps
+  queries, so that last case means `slug` is not canonical. `slugify` generates a
+  candidate using explicit Latin folds, NFKD and removal of combining marks.
+  WordPress's [`remove_accents()`](https://developer.wordpress.org/reference/functions/remove_accents/)
+  folds letters such as ħ and ŧ that the local helper keeps. The lookup checks
+  the exact stored slug before any update. `find_existing_post_by_slug` wraps
   `wp_client.lookup_slug`, the single slug lookup that
   `WordPress.find_post_by_slug`, `create_local_wp_draft.assert_slug_available`
   and `scripts/marquee/wp_sync.py` also use.

@@ -31,10 +31,7 @@ def save(data: dict) -> None:
 
 
 def slugify(text: str) -> str:
-    """Accents are folded first, so the slug sent is the one WordPress stores.
-
-    "Krüg" becomes "krug", as in the Notion publisher's slugify (#1257).
-    """
+    """Generate a board slug with the same Latin fold as the Notion publisher."""
     text = re.sub(r"[^\w\s-]", "", fold_latin(text).lower())
     return re.sub(r"[\s_]+", "-", text).strip("-")[:60]
 
