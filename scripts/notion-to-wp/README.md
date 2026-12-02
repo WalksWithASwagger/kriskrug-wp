@@ -201,7 +201,7 @@ kriskrug.co's posts and postmeta tables use MySQL's `latin1`, which is really Wi
 - Any other raw character outside cp1252 left in a request body raises `UnstorableText` before the request is sent.
 - The connector, the local-draft quality gate and `prepare_review_draft.py` check every request a run will make (title, content, excerpt, alt text and term names as well as meta) before the first upload or term write, because media trash is off on this site and an orphaned upload is permanent. The connector exits 9 before any WordPress request when something cannot be sent. Its meta is always folded, so that now means the body, an alt text or a term name.
 
-`scripts/common.py`'s `WPClient`, which `deploy_events_page.py`, `content_architecture_deploy.py` and several one-off writers in `scripts/` use, does not encode. The deploy tools compare the readback with their payload file exactly, and a reference added on the way out would fail that comparison. A POST, PUT or PATCH whose body or query params hold a character outside cp1252 raises `UnstorableText` before anything is sent, naming the field and the character, for example `payload.content has raw characters outside cp1252 that WordPress would store as '?': U+2192 RIGHTWARDS ARROW`. Fix the payload source: write `&#8594;` in HTML, or a CSS or JavaScript escape inside `<style>` or `<script>`.
+`scripts/common.py`'s `WPClient`, which `deploy_events_page.py`, `content_architecture_deploy.py` and several one-off writers in `scripts/` use, does not encode. The deploy tools compare the readback with their payload file exactly, and a reference added on the way out would fail that comparison. Before sending a POST, PUT or PATCH, the client checks JSON object keys and text values as well as the decoded parameter names and values in the final URL query. Text outside cp1252 raises `UnstorableText` before authentication or transport. Fix the payload source: write `&#8594;` in HTML, or a CSS or JavaScript escape inside `<style>` or `<script>`.
 
 ## Category routing
 
@@ -292,8 +292,11 @@ resolution, the slug guard, SEO meta, and declared IDs.
   It returns the one post whose slug is exactly `slug`, or `None` when there is
   none. A failed lookup, two posts sharing the slug, or any hit whose slug is not
   exactly `slug` raise `SlugVerificationFailed`. WordPress normalizes the slug it
-  queries, so that last case means `slug` is not canonical. `slugify` folds Latin
-  accents to ASCII so the connector asks for the slug WordPress stores. It wraps
+  queries, so that last case means `slug` is not canonical. `slugify` generates a
+  candidate using explicit Latin folds, NFKD and removal of combining marks.
+  WordPress's [`remove_accents()`](https://developer.wordpress.org/reference/functions/remove_accents/)
+  folds letters such as ħ and ŧ that the local helper keeps. The lookup checks
+  the exact stored slug before any update. `find_existing_post_by_slug` wraps
   `wp_client.lookup_slug`, the single slug lookup that
   `WordPress.find_post_by_slug`, `create_local_wp_draft.assert_slug_available`
   and `scripts/marquee/wp_sync.py` also use.
