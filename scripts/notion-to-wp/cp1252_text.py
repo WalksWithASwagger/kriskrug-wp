@@ -173,6 +173,7 @@ def assert_storable(value, path: str = "payload") -> None:
             )
     elif isinstance(value, dict):
         for key, item in value.items():
+            assert_storable(key, f"{path} key")
             assert_storable(item, f"{path}.{key}")
     elif isinstance(value, (list, tuple)):
         for index, item in enumerate(value):
