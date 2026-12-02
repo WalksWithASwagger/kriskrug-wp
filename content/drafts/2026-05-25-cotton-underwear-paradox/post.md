@@ -25,7 +25,7 @@ related_links:
   - https://kriskrug.co/2026/05/16/make-culture-not-content/
   - https://kriskrug.co/2026/05/14/calling-us-all-in/
   - https://www.theguardian.com/media/2008/jun/19/digitalmedia.yahoo
-  - https://www.bchydro.com/news/press_centre/news_releases/2026/ai-data-centres.html
+  - https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html
   - https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/electricity/industrial-electricity-allocation-framework
   - https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-and-telus-advance-work-to-build-sovereign-ai-infrastructure.html
   - https://kriskrug.co/2026/05/23/you-cant-drink-data/
@@ -124,7 +124,7 @@ AI is not a ghost in the cloud. AI has a body.
 
 It has substations and cooling systems. It has land use and fibre routes. It has procurement contracts, labour conditions, rate structures, water impacts, diesel backups, heat-recovery promises, grid queues, carbon math, public subsidies, private upside, and political consequences.
 
-In BC, this is not abstract. [BC Hydro is already talking about AI data centres](https://www.bchydro.com/news/press_centre/news_releases/2026/ai-data-centres.html), the Province has an [Industrial Electricity Allocation Framework](https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/electricity/industrial-electricity-allocation-framework), and the federal government is advancing [large-scale sovereign AI infrastructure](https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-and-telus-advance-work-to-build-sovereign-ai-infrastructure.html) in British Columbia. The paperwork is not separate from the politics. It is where the politics live.
+BC Hydro [closed its 2026 power intake for AI and data-centre projects](https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html) and says it is reviewing applications under B.C.’s [Industrial Electricity Allocation Framework](https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/electricity/industrial-electricity-allocation-framework). In May, [Ottawa and TELUS said they were working on a proposed B.C. data-centre project](https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-and-telus-advance-work-to-build-sovereign-ai-infrastructure.html). The paperwork is where the politics live.
 
 On BC + AI, we made the same case in [BC + AI’s Platform for Canada’s AI Task Force](https://bc-ai.ca/news/bc-ai-s-platform-for-canada-s-ai-task-force/): community compute, climate accounting, and Indigenous data governance have to be design constraints, not garnish.
 
