@@ -102,10 +102,10 @@ def read_prop(page: dict, name: str, default=None):
 
 
 def slugify(s: str) -> str:
-    """Fold to the ASCII slug WordPress's sanitize_title() stores for Latin text.
+    """Generate a candidate slug with the shared Latin fold.
 
-    Without the fold, "Kris Krüg Live" became "kris-krüg-live", a slug WordPress
-    never stores, so the exact-match slug lookup could never find the post.
+    The fold makes "Kris Krüg Live" match WordPress's "kris-krug-live".
+    Verify a candidate against the exact slug stored in WordPress before writing.
     """
     s = fold_latin(s).lower().strip()
     s = re.sub(r"[^\w\s-]", "", s)

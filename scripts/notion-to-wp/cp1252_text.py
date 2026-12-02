@@ -26,8 +26,7 @@ from typing import Callable
 
 DB_CODEC = "cp1252"
 
-# Latin letters NFKD cannot split into base letter plus accent. WordPress's
-# remove_accents() folds them the same way.
+# Explicit folds for letters NFKD leaves intact.
 UNDECOMPOSABLE_LATIN = str.maketrans({
     "Ø": "O", "ø": "o", "Æ": "AE", "æ": "ae", "ß": "ss", "Đ": "D", "đ": "d",
     "Ð": "D", "ð": "d", "Ł": "L", "ł": "l", "Þ": "TH", "þ": "th", "Œ": "OE",
@@ -64,10 +63,10 @@ def is_storable(ch: str) -> bool:
 
 
 def fold_latin(text: str) -> str:
-    """Latin letters folded to their base letters, as WordPress's remove_accents() does.
+    """Apply explicit Latin folds, then NFKD and removal of combining marks.
 
-    "Krüg" becomes "Krug" and "Łódź" becomes "Lodz". Slugs go through this so
-    they match the slug WordPress stores (#1257).
+    "Krüg" becomes "Krug" and "Łódź" becomes "Lodz". WordPress's
+    remove_accents() also folds letters such as ħ and ŧ that this helper keeps.
     """
     text = unicodedata.normalize("NFKD", text.translate(UNDECOMPOSABLE_LATIN))
     return "".join(ch for ch in text if not unicodedata.combining(ch))
