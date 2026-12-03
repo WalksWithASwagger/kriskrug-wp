@@ -1,0 +1,50 @@
+{
+  "issue": 1372,
+  "observed_on": "2026-12-02",
+  "scope": "Post body only. Rendered excerpts for review. Capture and verify fresh authenticated content.raw before pasting or saving any WordPress block.",
+  "targets": [
+    {
+      "id": 7411,
+      "slug": "paddling-together-a-future-built-on-connection-creativity-and-community",
+      "canonical": "https://kriskrug.co/2024/11/19/paddling-together-a-future-built-on-connection-creativity-and-community/",
+      "modified_gmt": "2026-06-29T04:31:04",
+      "iframe_url": "https://lu.ma/embed/event/evt-dmqsvFFkFiq7zgw/simple",
+      "rich_results_before": "https://search.google.com/test/rich-results/result?id=mpm0MTfhNVV-8Evp_z05cw",
+      "detected_event": "Vancouver AI Community Meetup #11 - November 27",
+      "preserve_link": "https://lu.ma/VanAI-11",
+      "expected_iframe_previous_text": "Stay tuned for upcoming events",
+      "expected_iframe_following_text": "Ender believed in this work",
+      "edits": [
+        {
+          "action": "remove iframe-only block",
+          "observed_rendered_html": "<p class=\"wp-block-paragraph\"><iframe loading=\"lazy\" src=\"https://lu.ma/embed/event/evt-dmqsvFFkFiq7zgw/simple\" width=\"600\" height=\"450\" frameborder=\"0\" style=\"border: 1px solid #bfcbda88; border-radius: 4px;\" allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe></p>",
+          "replacement_rendered_html": ""
+        }
+      ]
+    },
+    {
+      "id": 7177,
+      "slug": "future-proof-inside-vancouvers-thriving-ai-ecosystem",
+      "canonical": "https://kriskrug.co/2024/10/10/future-proof-inside-vancouvers-thriving-ai-ecosystem/",
+      "modified_gmt": "2026-06-29T04:31:22",
+      "iframe_url": "https://lu.ma/embed/event/evt-tGU0Tyg76WQX3LY/simple",
+      "rich_results_before": "https://search.google.com/test/rich-results/result?id=z4g-wDAE7fJgzbRNMkeu7A",
+      "detected_event": "Test Event",
+      "preserve_link": "https://www.youtube.com/watch?v=yBN2GWjiwqo",
+      "expected_iframe_previous_text": "New venue partnership",
+      "expected_iframe_following_text": "But listen up, because this is important",
+      "edits": [
+        {
+          "action": "remove iframe-only block",
+          "observed_rendered_html": "<p class=\"wp-block-paragraph\"><iframe src=\"https://lu.ma/embed/event/evt-tGU0Tyg76WQX3LY/simple\" width=\"600\" height=\"650\" frameborder=\"0\" style=\"border: 1px solid #bfcbda88; border-radius: 4px;\" allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe></p>",
+          "replacement_rendered_html": ""
+        },
+        {
+          "action": "replace stale registration sentence within its paragraph",
+          "observed_rendered_html": "You can <strong><a href=\"https://lu.ma/letsgo\">register here</a></strong>.",
+          "replacement_rendered_html": "See the <strong><a href=\"https://bc-ai.ca/events/2024-10-31-vancouver-ai-community-meetup-10-october-30th\">meetup recap</a></strong>."
+        }
+      ]
+    }
+  ]
+}
