@@ -1,6 +1,6 @@
 # Canonical sitemap handoff for #1371
 
-Draft only. Keep the PR in draft. Production apply requires Kris's explicit
+Draft only. Keep the PR in draft and unmerged. Production apply requires Kris's explicit
 approval through [#1114](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1114)
 and the rollback steps below.
 
@@ -15,14 +15,23 @@ and the rollback steps below.
 - The [live robots file](https://kriskrug.co/robots.txt) declared
   `https://kriskrug.co/sitemap.xml`, the redirect alias. The
   [provider inventory](README.md#table-b-served-root-files) identifies the
-  physical file as the source. The draft preserves all other served directives.
-  The WordPress filter cannot change that file.
+  physical file as the source. The WordPress filter cannot change that file.
 - [#1131](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1131) closed
   with a [prepared sitemap filter](issue-1131-apply.md). The snippet inventory
   records it as prep only. A read-only inventory of live Code Snippets found
   neither the #1131 filter nor a matching #1025 home exclusion. This draft
   skips the exclusion if a future configuration chooses page 2315 as the
   actual static front page.
+
+## December 2 public baseline
+
+The draft's default public verifier found 1,001 posts and 48 pages across
+the two sitemap children. It reported two failures. The robots declaration
+still pointed to the redirect alias, and the page child still listed
+`/home/`. The default run checks the sitemap index, children and representative
+routes. The full retained-URL crawl remains a post-apply check. Capture
+fresh before-and-after child inventories because publishing can change the
+counts. Given stable content, only `/home/` should leave the inventory.
 
 ## Disposable WordPress verification
 
@@ -41,24 +50,34 @@ requires the live route, cache and full-crawl checks below.
 
 ## Prepare and verify
 
-Confirm page 2315, its redirect, and the WordPress front-page setting with
-read-only access. Take private snapshots of the existing snippets and physical
-robots file. Review the narrow sitemap filter and the change to the robots
-declaration against those snapshots. Keep the archived rules and current
-redirects in place.
-
-For an approved apply, use the existing [#1131 snippet steps](issue-1131-apply.md#sitemap-apply-human-gated-do-not-run-from-this-pr)
-and have the authorized operator patch the physical robots file. Verify the
-logged-out normal and cache-busted sitemap children. The page child must retain
-`/` and omit `/home/`. Confirm the 301 from `/home/` still works and the
-single robots declaration reaches the sitemap index directly.
-
-Run `python3 scripts/sitemap_followthrough.py --full-crawl` from this branch
-after the approved apply to verify every retained URL. Record any remaining
-redirect or non-200 separately.
+1. Confirm page 2315, its redirect and the WordPress front-page setting with
+   read-only access. Take private snapshots of the existing snippets and the
+   freshly read physical `robots.txt` from the Pagely document root. Confirm
+   the authorized operator and file path before starting.
+2. For the approved snippet apply, use the [#1131 snippet mechanics](issue-1131-apply.md#sitemap-apply-human-gated-do-not-run-from-this-pr)
+   to stage, diff, lint and activate the narrow filter. Follow this handoff
+   for the robots edit and cache decisions. Keep the archived rules and current
+   redirects in place.
+3. Have the authorized operator patch the fresh physical file in place. Use
+   `fixes/robots.txt` as a reference for the Sitemap line. Require exactly one
+   existing `Sitemap: https://kriskrug.co/sitemap.xml` line and change it to
+   `Sitemap: https://kriskrug.co/wp-sitemap.xml`. Compare the edited file against
+   the fresh snapshot before applying it. Require a diff of exactly that line,
+   preserving all other bytes, including comments and the original review date.
+   Stop if the live file changed after capture or the exact diff check fails.
+4. Read back the physical file and recheck the exact diff. Verify the logged-out
+   normal and cache-busted robots, sitemap index and children. The page child
+   must retain `/` and omit `/home/`. Confirm the 301 from `/home/` still works and
+   the single robots declaration reaches the sitemap index directly. If the
+   normal public URL still serves stale content, record the affected cache layer
+   and obtain separate approval before purging it.
+5. Run `python3 scripts/sitemap_followthrough.py --full-crawl` from this branch
+   after the approved apply to verify every retained URL. Record any remaining
+   redirect, non-200 or canonical mismatch separately.
 
 ## Rollback
 
-Deactivate the added snippet and restore the exact prior physical robots file.
-Use the approved cache procedure, then read back both files and the unchanged
-`/home/` redirect.
+Deactivate the added snippet and restore the exact prior physical robots file
+under the approved rollback plan. Check for intervening changes before
+restoring the file. Read back the snippet state, the robots file and the
+`/home/` redirect. Obtain separate cache approval if needed.
