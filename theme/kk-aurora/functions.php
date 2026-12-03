@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
 /**
  * Theme version for cache busting
  */
-define('KK_AURORA_VERSION', '1.7.4');
+define('KK_AURORA_VERSION', '1.7.5');
 
 require_once get_template_directory() . '/inc/seo-title.php';
 require_once get_template_directory() . '/inc/seo-meta-rest.php';
@@ -406,7 +406,7 @@ add_filter('body_class', __NAMESPACE__ . '\\body_classes');
 function preload_fonts(): void {
     ?>
     <link rel="preload" href="<?php echo esc_url(get_theme_file_uri('assets/fonts/SpaceGrotesk-Variable.woff2')); ?>" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="<?php echo esc_url(get_theme_file_uri('assets/fonts/DMSans-Variable.woff2')); ?>" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="<?php echo esc_url(get_theme_file_uri('assets/fonts/DMSans-Variable.woff2')); ?>" as="font" type="font/woff2" crossorigin<?php echo is_front_page() ? ' media="(min-width: 768px)"' : ''; ?>>
     <?php
 }
 add_action('wp_head', __NAMESPACE__ . '\\preload_fonts', 1);
