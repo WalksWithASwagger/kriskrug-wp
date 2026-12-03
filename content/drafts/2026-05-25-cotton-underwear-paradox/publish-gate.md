@@ -1,9 +1,13 @@
 # The Cotton Underwear Problem
 
-The December 2 review packet for #1378 proposes **Thursday, December 3, 2026,
-at 9:00 a.m. Vancouver time** (17:00 UTC), subject to Kris’s approval.
+Kris approved the reviewed edits and directed that photo credits were unnecessary.
+WordPress post `12081` is scheduled for **Thursday, December 3, 2026, at
+9:00 a.m. Vancouver time** (16:00 UTC). Authenticated readback confirmed the
+exact body, status Scheduled, and featured media `12098`. WordPress displays
+8:00 a.m. using its UTC−8 site offset. Vancouver uses UTC−7.
+[B.C. time change](https://news.gov.bc.ca/releases/2026AG0013-000209)
 
-The December 2 read-only queue check returned 0 scheduled posts, 75 draft
+The initial December 2 read-only queue check returned 0 scheduled posts, 75 draft
 posts and 5 draft pages. The BC + AI year-one article still has the fact
 and editorial decisions recorded in its [publish gate](../2026-11-12-bc-ai-year-one/publish-gate.md)
 and [#967 closeout](https://github.com/WalksWithASwagger/kriskrug-wp/issues/967).
@@ -41,7 +45,7 @@ identified this essay as the fourth piece in the protest series.
 
 The package identifies the four files as editorial crops of protest photographs
 already in WordPress. Their media records and URLs establish identity and
-availability. Reuse permission and final credit need Kris’s confirmation.
+availability. Kris approved retaining these crops and directed that credit lines were unnecessary.
 
 | Media ID | Image and existing alt-text subject |
 | --- | --- |
@@ -50,16 +54,16 @@ availability. Reuse permission and final credit need Kris’s confirmation.
 | `12100` | Software Engineers and SREs Against AI Data Centres in the City sign. |
 | `12101` | Stop Giving Billionaires More Money and Say No to AI Data Centres signs. |
 
-## Before scheduling
+## Scheduling and recovery
 
-- Kris confirms reuse and credit for the selected crops, reviews their full
-  alt text in the preview, and approves the exact edits and the proposed slot.
-- For a separately approved WordPress update, recheck the queue, post ID,
-  slug, status and source hash. Save the then-current body and scheduling
-  state privately. Apply the two verified replacements. If the slot has
-  passed, agree a new time and refresh the source checks.
-- After an approved apply, read back the saved body, featured image and UTC
-  schedule. Restore the private snapshot if a write misapplies.
+- The authenticated preflight confirmed the empty queue, exact draft ID,
+  slug and body. The private rollback contains the previous body, status
+  and date. The approved update changed the two paragraphs and scheduling
+  fields. The attachment IDs and alt text were preserved.
+- A separate authenticated GET confirmed the new body, status and UTC slot.
+  A public slug lookup returned zero posts before the scheduled time.
+- If an authorized rollback is needed, use the private pre-write snapshot
+  after verifying current post 12081 and its schedule.
 
 ## Pinned repo copy
 
