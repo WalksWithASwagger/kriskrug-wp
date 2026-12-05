@@ -16,6 +16,9 @@ final class WP_Post {
 
 $GLOBALS['aurora_smoke_filters'] = [];
 $GLOBALS['aurora_smoke_is_singular'] = true;
+$GLOBALS['aurora_smoke_is_home'] = false;
+$GLOBALS['aurora_smoke_is_front_page'] = false;
+$GLOBALS['aurora_smoke_is_paged'] = false;
 $GLOBALS['aurora_smoke_object'] = new WP_Post(5236);
 $GLOBALS['aurora_smoke_meta'] = [];
 
@@ -36,6 +39,18 @@ function add_filter(
 
 function is_singular(): bool {
     return $GLOBALS['aurora_smoke_is_singular'];
+}
+
+function is_home(): bool {
+    return $GLOBALS['aurora_smoke_is_home'];
+}
+
+function is_front_page(): bool {
+    return $GLOBALS['aurora_smoke_is_front_page'];
+}
+
+function is_paged(): bool {
+    return $GLOBALS['aurora_smoke_is_paged'];
 }
 
 function get_queried_object(): object|null {
@@ -128,6 +143,33 @@ expect_same(
     'Invalid object fallback',
     KK_Aurora\filter_pre_get_document_title('Invalid object fallback'),
     'Unexpected queried objects must remain unchanged.'
+);
+
+// The static posts page (Writing, page_for_posts) is not singular but should
+// still honour its approved title on its first page only.
+$GLOBALS['aurora_smoke_is_singular'] = false;
+$GLOBALS['aurora_smoke_is_home'] = true;
+$GLOBALS['aurora_smoke_object'] = new WP_Post(5236);
+$GLOBALS['aurora_smoke_meta']['jetpack_seo_html_title'] = "Writing on AI, Creativity and Community | Kris Kr\u{00FC}g";
+expect_same(
+    "Writing on AI, Creativity and Community | Kris Kr\u{00FC}g",
+    KK_Aurora\filter_pre_get_document_title('Blog fallback'),
+    'The first posts page must use its approved title.'
+);
+
+$GLOBALS['aurora_smoke_is_paged'] = true;
+expect_same(
+    'Blog page 2 fallback',
+    KK_Aurora\filter_pre_get_document_title('Blog page 2 fallback'),
+    'Paginated posts pages must keep their numbered fallback titles.'
+);
+
+$GLOBALS['aurora_smoke_is_paged'] = false;
+$GLOBALS['aurora_smoke_is_front_page'] = true;
+expect_same(
+    'Latest posts front fallback',
+    KK_Aurora\filter_pre_get_document_title('Latest posts front fallback'),
+    'A latest-posts front page must remain unchanged.'
 );
 
 echo "Aurora SEO title smoke passed.\n";
