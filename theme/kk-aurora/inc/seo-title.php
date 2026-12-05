@@ -25,10 +25,20 @@ function approved_document_title(mixed $value): string {
 }
 
 /**
+ * Whether the request is the first page of the static posts page (Writing).
+ *
+ * WordPress treats the page assigned as page_for_posts as an archive, so it is
+ * not singular, but its queried object is still that page.
+ */
+function is_first_posts_page(): bool {
+    return is_home() && !is_front_page() && !is_paged();
+}
+
+/**
  * Use the approved per-item search title without changing the public post title.
  */
 function filter_pre_get_document_title(string $title): string {
-    if (!is_singular()) {
+    if (!is_singular() && !is_first_posts_page()) {
         return $title;
     }
 
