@@ -1,0 +1,295 @@
+{
+  "generated_at": "2026-12-04",
+  "status": "PREP ONLY: do not apply live without explicit KK approval, fresh context=edit snapshots and a dry run",
+  "evidence": "Logged-out public HTML and public REST readback, 2026-12-04 (see README.md)",
+  "storage_rule": "Every replacement is a numeric character reference or plain cp1252 text, checked with scripts/notion-to-wp/cp1252_text.is_storable",
+  "items": [
+    {
+      "object": "wp_template",
+      "id": 12661,
+      "slug": "kk-aurora//front-page",
+      "url": "https://kriskrug.co/",
+      "priority": "P0",
+      "confidence": "certain",
+      "source_of_truth": "theme/kk-aurora/templates/front-page.html (the same 13 labels carry U+2192)",
+      "note": "Book a keynote already stores &#8594; and renders correctly. Only the 13 older labels lost the arrow.",
+      "replacements": [
+        {
+          "find": "Current work ?<",
+          "replace": "Current work &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "All speaking ?<",
+          "replace": "All speaking &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Photography ?<",
+          "replace": "Photography &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Full index ?<",
+          "replace": "Full index &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Full work index ?<",
+          "replace": "Full work index &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Join ?<",
+          "replace": "Join &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Enter ?<",
+          "replace": "Enter &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Watch ?<",
+          "replace": "Watch &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Visit ?<",
+          "replace": "Visit &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "Work with me ?<",
+          "replace": "Work with me &#8594;<",
+          "expected_count": 2
+        },
+        {
+          "find": "Full quote archive ?<",
+          "replace": "Full quote archive &#8594;<",
+          "expected_count": 1
+        },
+        {
+          "find": "See past stages ?<",
+          "replace": "See past stages &#8594;<",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "object": "page",
+      "id": 3899,
+      "slug": "reconciliation-indigenous-land-acknowledgement",
+      "url": "https://kriskrug.co/reconciliation-indigenous-land-acknowledgement/",
+      "priority": "P0",
+      "confidence": "spelling needs KK confirmation",
+      "source_of_truth": "Page revision history first; fallback is the orthography recorded in content/drafts/2026-07-26-land-acknowledgment/nation-links.md",
+      "live_text": "x?m??kw?y??m (Musqueam), Skwxwú7mesh (Squamish), and S?l?ílw?ta? (Tsleil-Waututh)",
+      "replacements": [
+        {
+          "find": "x?m??kw?y??m",
+          "replace": "x&#695;m&#601;&#952;k&#695;&#601;y&#787;&#601;m",
+          "display": "xʷməθkʷəy̓əm",
+          "expected_count": 1
+        },
+        {
+          "find": "Skwxwú7mesh",
+          "replace": "S&#7733;wx&#817;wú7mesh",
+          "display": "Sḵwx̱wú7mesh",
+          "expected_count": 1
+        },
+        {
+          "find": "S?l?ílw?ta?",
+          "replace": "s&#601;l&#787;ilw&#787;&#601;ta&#660;&#620;",
+          "display": "səl̓ilw̓ətaʔɬ",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "object": "post",
+      "id": 3084,
+      "url": "https://kriskrug.co/2023/09/05/trends-in-impact-communications-corporate-esg-with-dr-lisa-costa-robert-scales-and-melissa-orozco/",
+      "priority": "P1",
+      "confidence": "spelling needs KK confirmation",
+      "source_of_truth": "Post revision history first; fallback as for page 3899",
+      "replacements": [
+        {
+          "find": "x?m??k??y??m",
+          "replace": "x&#695;m&#601;&#952;k&#695;&#601;y&#787;&#601;m",
+          "display": "xʷməθkʷəy̓əm",
+          "expected_count": 1
+        },
+        {
+          "find": "S?wx?wú7mesh",
+          "replace": "S&#7733;wx&#817;wú7mesh",
+          "display": "Sḵwx̱wú7mesh",
+          "expected_count": 1
+        },
+        {
+          "find": "s?lilw?ta?",
+          "replace": "s&#601;l&#787;ilw&#787;&#601;ta&#660;&#620;",
+          "display": "səl̓ilw̓ətaʔɬ",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "object": "post",
+      "id": 4495,
+      "url": "https://kriskrug.co/2024/01/28/inside-the-innaugural-vancouver-ai-community-meetup/",
+      "priority": "P1",
+      "confidence": "certain (letters match the surviving characters)",
+      "replacements": [
+        {
+          "find": "S?wx?wú7mesh",
+          "replace": "S&#7733;wx&#817;wú7mesh",
+          "display": "Sḵwx̱wú7mesh",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "object": "post",
+      "id": 7781,
+      "url": "https://kriskrug.co/2024/12/28/system-check-vancouver-ai-community-meetups-december/",
+      "priority": "P1",
+      "confidence": "certain",
+      "replacements": [
+        {
+          "find": "M?ori",
+          "replace": "M&#257;ori",
+          "display": "Māori",
+          "expected_count": 3
+        }
+      ]
+    },
+    {
+      "object": "post",
+      "id": 11171,
+      "url": "https://kriskrug.co/2026/01/24/both-hands-full/",
+      "priority": "P1",
+      "confidence": "high (workflow chains)",
+      "replacements": [
+        {
+          "find": "Research ? Synthesis ? Briefing",
+          "replace": "Research &#8594; Synthesis &#8594; Briefing",
+          "expected_count": 1
+        },
+        {
+          "find": "Capture ? Transcribe ? Knowledge Base ? Retrieval",
+          "replace": "Capture &#8594; Transcribe &#8594; Knowledge Base &#8594; Retrieval",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "object": "post",
+      "id": 11700,
+      "url": "https://kriskrug.co/2026/05/04/punk-rock-ai/",
+      "priority": "P1",
+      "confidence": "high (lineage chain)",
+      "replacements": [
+        {
+          "find": "Dada ? Punks ? DJs ? Hip Hop ? AI",
+          "replace": "Dada &#8594; Punks &#8594; DJs &#8594; Hip Hop &#8594; AI",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "object": "post",
+      "id": 11358,
+      "url": "https://kriskrug.co/2026/02/20/spa-at-the-end-of-time/",
+      "priority": "P1",
+      "confidence": "high (non-breaking hyphens inside compound words)",
+      "note": "Replace with a plain hyphen, which the database stores as is.",
+      "replacements": [
+        {
+          "find": "multi?year",
+          "replace": "multi-year",
+          "expected_count": 1
+        },
+        {
+          "find": "techno?spiritualism",
+          "replace": "techno-spiritualism",
+          "expected_count": 1
+        },
+        {
+          "find": "late?19th?century",
+          "replace": "late-19th-century",
+          "expected_count": 1
+        },
+        {
+          "find": "non?human",
+          "replace": "non-human",
+          "expected_count": 1
+        },
+        {
+          "find": "cut?out",
+          "replace": "cut-out",
+          "expected_count": 1
+        },
+        {
+          "find": "low?rank",
+          "replace": "low-rank",
+          "expected_count": 1
+        },
+        {
+          "find": "post?embodied",
+          "replace": "post-embodied",
+          "expected_count": 2
+        },
+        {
+          "find": "anti?bullshit",
+          "replace": "anti-bullshit",
+          "expected_count": 1
+        }
+      ]
+    }
+  ],
+  "needs_revision_lookup": [
+    {
+      "id": 8947,
+      "url": "https://kriskrug.co/2025/04/13/web-summit-vancouver-2025-survival-guide/",
+      "live": "Visibility ? Legitimacy.",
+      "likely": "not-equal sign (U+2260)"
+    },
+    {
+      "id": 8786,
+      "url": "https://kriskrug.co/2025/03/30/a-creative-technologists-ai-age-manifesto/",
+      "live": "Technological Power ? Technological Progress",
+      "likely": "not-equal sign (U+2260)"
+    },
+    {
+      "id": 6896,
+      "url": "https://kriskrug.co/2024/09/05/ai-upgrade-for-creatives-professor-peter-and-the-the-pirate-king/",
+      "live": "My playbook ? Embrace / AI gym ? AI Upgrade Course",
+      "likely": "emoji"
+    },
+    {
+      "id": 6554,
+      "url": "https://kriskrug.co/2024/08/04/ai-meetup-mayhem-stickers-startups-and-squamish-songs/",
+      "live": "human and divine ? Fully improvised",
+      "likely": "emoji"
+    },
+    {
+      "id": 3082,
+      "url": "https://kriskrug.co/2023/09/06/exploring-the-world-of-ai-image-generation-with-artist-frank-yu/",
+      "live": "his prolific Instagram ? over the years",
+      "likely": "emoji"
+    },
+    {
+      "id": 2857,
+      "url": "https://kriskrug.co/2023/08/22/through-my-lens-new-projects-and-updates-from-kris-krug/",
+      "live": "coloring books ? Genius! / Think Tank ? Pure gold! / Geeks on a Plane ? Those were the days!",
+      "likely": "emoji"
+    },
+    {
+      "id": 2795,
+      "url": "https://kriskrug.co/2023/08/08/community-shout-outs-people-projects-to-check-out/",
+      "live": "same three lines as 2857",
+      "likely": "emoji"
+    }
+  ]
+}

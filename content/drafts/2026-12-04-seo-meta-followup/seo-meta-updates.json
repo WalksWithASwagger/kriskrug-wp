@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-12-04",
+  "status": "PREP ONLY: do not apply live without explicit KK approval and rollback snapshots",
+  "requires_aurora_version": "1.7.5 (live since 2026-12-03, registers both keys for pages)",
+  "companion": "content/drafts/2026-11-28-site-audit-clanker-cleanup/seo-meta-updates.json (#1368), apply together",
+  "plain_text_rule": "Plain cp1252 text only. Numeric references would show literally in these fields.",
+  "pages": [
+    {
+      "id": 2418,
+      "slug": "contact",
+      "url": "https://kriskrug.co/contact/",
+      "live": {
+        "title": "Contact Kris Krüg | Kris Krüg"
+      },
+      "reason": "The page title repeats the name. Lead with the booking intent the roadmap prioritizes.",
+      "meta": {
+        "jetpack_seo_html_title": "Book a Keynote or Get in Touch | Kris Krüg"
+      }
+    },
+    {
+      "id": 2316,
+      "slug": "blog",
+      "url": "https://kriskrug.co/blog/",
+      "live": {
+        "title": "Blog | Kris Krüg",
+        "description": "Read Kris Krüg's field notes on responsible AI, creative technology, community building, Indigenous tech, media, culture, practical workflows, and events."
+      },
+      "reason": "The navigation and H1 say Writing, the title says Blog. Drop the stock 'field notes' phrasing.",
+      "meta": {
+        "jetpack_seo_html_title": "Writing on AI, Creativity and Community | Kris Krüg",
+        "advanced_seo_description": "Essays by Kris Krüg on AI, creative work, community and the public interest. Named people, real builds, and what happens after the demo."
+      }
+    },
+    {
+      "id": 2672,
+      "slug": "work",
+      "url": "https://kriskrug.co/work/",
+      "live": {
+        "title": "Work | Kris Krüg"
+      },
+      "reason": "A two-word title wastes the search snippet. Pairs with the #1368 description change.",
+      "meta": {
+        "jetpack_seo_html_title": "Work: BC + AI, Futureproof and the Labs | Kris Krüg"
+      }
+    },
+    {
+      "id": 12013,
+      "slug": "photography",
+      "url": "https://kriskrug.co/photography/",
+      "live": {
+        "description": "Photography · 2004 - 2026 Two decades in the room, with a camera. I didn’t watch this century happen, I shot it. The TEDxOilSpill expedition into the Gulf after Deepwater Horizon."
+      },
+      "reason": "Auto-generated from the page body: run-on, 179 characters, cut off in results.",
+      "meta": {
+        "advanced_seo_description": "Two decades of photography by Kris Krüg: the Gulf after Deepwater Horizon, Midway Atoll, Olympic arenas and the front row at SXSW."
+      }
+    },
+    {
+      "id": 2250,
+      "slug": "events",
+      "url": "https://kriskrug.co/events/",
+      "live": {
+        "description": "Events I build, host & speak at I don’t just attend the AI conversation, I host the room. From a monthly Vancouver meetup to film-club screenings, weekly office hours, and keynote stages from São Pau…"
+      },
+      "reason": "Auto-generated run-on with a missing full stop, truncated at 200 characters.",
+      "meta": {
+        "advanced_seo_description": "Where to find Kris Krüg next: Vancouver AI meetups, BC + AI Film Club screenings, guest lectures and keynotes. Bring a demo, a question, or just yourself."
+      }
+    },
+    {
+      "id": 2409,
+      "slug": "testimonials",
+      "url": "https://kriskrug.co/testimonials/",
+      "live": {
+        "description": "“A search for “Flaming Lips” brought me to KK , his friends and one of the best ever photos of the band. KK’s photos have also acted as the portal for my children and my studies on degrees of separati…"
+      },
+      "reason": "Auto-generated from one 2000s photo-fan quote, truncated. The page now leads with speaking and teaching.",
+      "meta": {
+        "advanced_seo_description": "What organizers, students, cohort graduates and community members say after a keynote, workshop or course with Kris Krüg."
+      }
+    },
+    {
+      "id": 3948,
+      "slug": "the-kk-worldview",
+      "url": "https://kriskrug.co/the-kk-worldview/",
+      "live": {
+        "description": "We all see the world through our own lens-shaped by experiences, values and innate temperament. While perspectives differ, understanding how others view reality opens doors to cooperation, creativit…"
+      },
+      "reason": "Auto-generated, truncated, and the dash between lens and shaped collapsed into a hyphen.",
+      "meta": {
+        "advanced_seo_description": "Kris Krüg on society, community, technology and creativity: the values behind the work, offered as one perspective that is still evolving."
+      }
+    }
+  ]
+}
