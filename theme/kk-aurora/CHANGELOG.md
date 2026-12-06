@@ -20,8 +20,15 @@ When you cut a new release, add a line here and follow
 
 ---
 
+## 1.7.6
+**Deployed:** LIVE via SFTP on 2026-12-05 at 16:19 America/Vancouver (23:19 UTC) after KK approved the release and typed his go in the project thread. 67 files were staged from `origin/main` 8c3570c and atomically swapped; the 1.7.5 rollback seat is `kk-aurora.bak-1796512733`. Public `style.css` reads 1.7.6 and `make check-live-parity` passes. The cache-busted `/blog/` returns the approved title; the canonical `/blog/` still served the cached 1.7.5 page right after the release because no cache purge ran. Homepage arrows render as → with no `?`, and `/blog/page/2/` and the latest post return 200. The pixel gate did not run.
+Writing page title and homepage arrow storage (#1404):
+- `inc/seo-title.php` applies the approved `jetpack_seo_html_title` on the first page of the posts page (`/blog/`, page 2316), which is not singular and was skipped, so its stored title "Writing on AI, Creativity and Community | Kris Krüg" had no effect. Paged archives and a latest-posts front page keep the fallback. `tests/seo-title-smoke.php` covers the three cases.
+- `templates/front-page.html` stores its 14 arrows as `&#8594;`. The production database is latin1, so a raw arrow written by a template save became `?`. The saved `kk-aurora//front-page` template (12661) already had its arrows repaired in a KK-approved live write on 2026-12-04 (#1403), so this release needs no saved-template sync.
+- Release note: PHP, one template file and tests only; no CSS or JS changed. After the swap, purge caches and read back `/blog/` logged out for the new `<title>`.
+
 ## 1.7.5
-**Deployed:** Not yet; pending KK review, pixel gate, and verified SFTP release.
+**Deployed:** LIVE on 2026-12-03 together with the saved Home (12661) and Single (12415) templates (#1400). The active and preserved rollback theme directories (67 files each) passed post-switch checksums, and the public `style.css` reads 1.7.5. Package hash, template hashes and rollback instructions are recorded on #1400. 1.7.3 was the live theme before this release.
 Brand voice, keynote-first conversion, and runtime hygiene pass across the homepage, single-post template, footers, JS, and page SEO meta registration:
 - Rewrote homepage hero dek into first-person voice and pointed the hero primary CTA and Keynote service card straight to `/speaking/`.
 - Updated homepage Futureproof card copy to post-festival proceedings, updated Keynotes to 2027, replaced `Strategic intervention.` with `Bring me into the work.`, removed the leaked compliance sentence on `#what-people-say`, replaced anonymous `Audience feedback` with verified testimonial from Brittney Ashley (Creative Dynamics), and removed the duplicate `queryId: 16` recent-writing loop under `#newsletter`.
@@ -31,7 +38,7 @@ Brand voice, keynote-first conversion, and runtime hygiene pass across the homep
 - Production release note: snapshot and synchronize saved database templates `kk-aurora//front-page` and `kk-aurora//single` (wp_id 12415) alongside the theme swap, then regenerate Jetpack Boost critical CSS and purge caches.
 
 ## 1.7.4
-**Deployed:** Not yet; pending verified SFTP release.
+**Deployed:** Superseded (never live standalone; first reached production inside the 2026-12-03 1.7.5 release, #1400).
 Add one footer link after Worldview to the published Data Centres & Public Compute reading guide (#1361).
 
 ## 1.7.3

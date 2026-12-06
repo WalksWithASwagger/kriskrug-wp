@@ -42,6 +42,10 @@ Built for Full Site Editing with WCAG 2.1 AA accessibility.
 
 Deploy status for every version lives in `CHANGELOG.md`, the deploy ledger.
 
+= 1.7.6 =
+* seo (#1404): the Writing posts page (`/blog/`, first page only) uses its approved `jetpack_seo_html_title` in `inc/seo-title.php`, as singular pages already did. Paged archives and a latest-posts front page keep the fallback title. `tests/seo-title-smoke.php` covers all three cases.
+* fix (#1404): `templates/front-page.html` stores its 14 arrows as `&#8594;` so the latin1 production database cannot turn them into `?` when the template is saved.
+
 = 1.7.5 =
 * Brand voice, keynote-first conversion, and runtime hygiene pass: first-person hero and keynote-led CTAs on front-page, named Brittney Ashley testimonial, removal of duplicate recent-writing query loop, keynote + monthly letter closeout on single posts, `/ai-policy/` footer link, removal of duplicate scroll-reveal/blur logic in `micro-interactions.js`, and `page` SEO meta REST registration in `inc/seo-meta-rest.php`.
 
