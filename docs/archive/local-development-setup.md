@@ -619,7 +619,7 @@ setup-local: ## First-time local setup guide
 	@echo "4. Import to Local: Drag .wpress file into Local app"
 	@echo "5. Create symlinks to this repo for custom code"
 	@echo ""
-	@echo "See docs/local-development-setup.md for detailed instructions"
+	@echo "See docs/archive/local-development-setup.md for detailed instructions"
 
 check-local: ## Check if Local WordPress is running
 	@if curl -s -o /dev/null -w "%{http_code}" https://kk.local | grep -q "200\|301\|302"; then \

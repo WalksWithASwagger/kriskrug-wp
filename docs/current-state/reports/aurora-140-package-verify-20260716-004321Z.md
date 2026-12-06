@@ -44,6 +44,6 @@ Full matrix: `aurora-140-predeploy-public-baseline-20260716.md`.
 1. Public `style.css` → Version `1.3.40`
 2. Smoke `/`, `/blog/`, `/blog/page/2/`, `/about/`, `/speaking/`, one article (+ crawler UAs where practical)
 3. Home `og:title` present; Blog page-1/page-2 canonical + `og:url` agree
-4. Search-title sample from `docs/current-state/AURORA-SEO-TITLES-1.3.40-HANDOFF-2026-07-14.md`
+4. Search-title sample from `docs/current-state/archive/AURORA-SEO-TITLES-1.3.40-HANDOFF-2026-07-14.md`
 5. Commit a dated post-deploy report under `docs/current-state/reports/`
 6. Update #351 with evidence; close companions only when evidence supports
