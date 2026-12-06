@@ -75,10 +75,10 @@ Issue #385 explicitly: *Dependency: Dynamic read-only skills doctor must be merg
 |---|---|
 | `README.md` | Tree comment for `skills/` |
 | `docs/INDEX.md` | Link to `SKILL.md` |
-| `docs/architecture.md` | Path mention |
-| `docs/automation-guide.md` | Example `validate_wordpress.sh --fix` |
-| `docs/testing-results.md` | Historical command examples |
-| `docs/local-development-setup.md` | Tree comment for `skills/` |
+| `docs/archive/architecture.md` | Path mention |
+| `docs/archive/automation-guide.md` | Example `validate_wordpress.sh --fix` |
+| `docs/archive/testing-results.md` | Historical command examples |
+| `docs/archive/local-development-setup.md` | Tree comment for `skills/` |
 | `docs/current-state/REPO_STATE.md` | Skills table (banner may mark historical) |
 
 ### Dormant swarm (still hardcoded; update or leave intentionally stale)

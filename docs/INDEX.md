@@ -13,8 +13,8 @@ Start with the [November 12 roadmap](current-state/ROADMAP-2026-11-12.md), the d
 | File | What it covers |
 |---|---|
 | [`current-state/ROADMAP-2026-11-12.md`](current-state/ROADMAP-2026-11-12.md) | Current direction, priority themes, owners and completion gates through March 2027 |
-| [`current-state/ROADMAP-2026-11-11.md`](current-state/ROADMAP-2026-11-11.md) | Historical November 11 queue, superseded on 2026-11-12 |
-| [`current-state/WEEK-PLAN-2026-09-28.md`](current-state/WEEK-PLAN-2026-09-28.md) | Historical September 28–October 4 priorities and maintenance receipt |
+| [`current-state/archive/ROADMAP-2026-11-11.md`](current-state/archive/ROADMAP-2026-11-11.md) | Historical November 11 queue, superseded on 2026-11-12 |
+| [`current-state/archive/WEEK-PLAN-2026-09-28.md`](current-state/archive/WEEK-PLAN-2026-09-28.md) | Historical September 28–October 4 priorities and maintenance receipt |
 | [`current-state/README.md`](current-state/README.md) | Index; front door pointers |
 | [`current-state/CURRENT-STATE-2026-11-20.md`](current-state/CURRENT-STATE-2026-11-20.md) | Declared snapshot for drift checks; compare its dated values with `make status-readonly` |
 | [`current-state/WORK-PLAN-2026-09-09.md`](current-state/WORK-PLAN-2026-09-09.md) | Retained live-lane safety procedures; September queue is historical and #834 is complete |
@@ -82,20 +82,20 @@ These were written in the era-1 push (Jan–early May 2026) when the plan was "G
 
 | File | What it was for |
 |---|---|
-| [`architecture.md`](architecture.md) | Architecture of the dormant GitHub Actions agent swarm |
-| [`automation-guide.md`](automation-guide.md) | How to operate the dormant swarm |
-| [`FIRST-AGENT-SUCCESS.md`](FIRST-AGENT-SUCCESS.md) | Historical record of the first automated agent PR |
-| [`testing-results.md`](testing-results.md) | Era-1 test results and now-retired automation follow-ups |
-| [`vision.md`](vision.md) | Long-term vision (3–5 years) from era 1 |
-| [`roadmap.md`](roadmap.md) | Superseded by [`current-state/archive/ROADMAP.md`](current-state/archive/ROADMAP.md) |
-| [`cloudways-setup.md`](cloudways-setup.md) | Historical: retired Cloudways dev-server setup; do not revive (see `AGENTS.md` "Current versus historical") |
-| [`local-development-setup.md`](local-development-setup.md) | Local WordPress with Flywheel/Docker. Relevant if/when Track B needs local |
+| [`archive/architecture.md`](archive/architecture.md) | Architecture of the dormant GitHub Actions agent swarm |
+| [`archive/automation-guide.md`](archive/automation-guide.md) | How to operate the dormant swarm |
+| [`archive/FIRST-AGENT-SUCCESS.md`](archive/FIRST-AGENT-SUCCESS.md) | Historical record of the first automated agent PR |
+| [`archive/testing-results.md`](archive/testing-results.md) | Era-1 test results and now-retired automation follow-ups |
+| [`archive/vision.md`](archive/vision.md) | Long-term vision (3–5 years) from era 1 |
+| [`archive/roadmap.md`](archive/roadmap.md) | Superseded by [`current-state/archive/ROADMAP.md`](current-state/archive/ROADMAP.md) |
+| [`archive/cloudways-setup.md`](archive/cloudways-setup.md) | Historical: retired Cloudways dev-server setup; do not revive (see `AGENTS.md` "Current versus historical") |
+| [`archive/local-development-setup.md`](archive/local-development-setup.md) | Local WordPress with Flywheel/Docker. Relevant if/when Track B needs local |
 | [`../.claude/context/wordpress-setup.md`](../.claude/context/wordpress-setup.md) | Historical Cloudways note (details redacted); **not** the prod config |
 | [`../fixes/README-FIXES-BATCH-1.md`](../fixes/README-FIXES-BATCH-1.md) | Index of the original Batch 1 fixes |
 | [`../.claude/naming-conventions.md`](../.claude/naming-conventions.md) | Era-1 code naming guide written for the retired swarm |
 | [`../.claude/common-failures.md`](../.claude/common-failures.md) | Era-1 failure patterns, including retired swarm operations |
 
-Every file in this table opens with a `STATUS: Historical` banner pointing at its current replacement, if one exists. The swarm's agent definitions (`.github/agents/`), state records, config and its two disabled workflows were deleted on 2026-11-12 (#1220); git history keeps them.
+Every file in this table opens with a `STATUS: Historical` banner pointing at its current replacement, if one exists. The eight era-1 docs moved from `docs/` to [`archive/`](archive/) on 2026-12-06 with `git mv`. The swarm's agent definitions (`.github/agents/`), state records, config and its two disabled workflows were deleted on 2026-11-12 (#1220); git history keeps them.
 
 ---
 

@@ -495,7 +495,7 @@ The runner must **fail loudly** if `PLAYWRIGHT_BROWSERS_PATH` is unset or the Ch
 
 ### 4.7 Honest limits
 
-- This gates **rendered pixels on production**, which is the right gate given §1.6 (repo == live). It does **not** gate a staging build, because there is no staging environment (`docs/cloudways-setup.md` was never used). Every step therefore compares *post-deploy live* against *pre-deploy live* — meaning a regression is caught minutes after it ships, not before. That is the honest risk, and it is why every step's rollback is a pre-built zip (§5 R-1).
+- This gates **rendered pixels on production**, which is the right gate given §1.6 (repo == live). It does **not** gate a staging build, because there is no staging environment (`docs/archive/cloudways-setup.md` was never used). Every step therefore compares *post-deploy live* against *pre-deploy live* — meaning a regression is caught minutes after it ships, not before. That is the honest risk, and it is why every step's rollback is a pre-built zip (§5 R-1).
 - Screenshot comparison cannot see focus states, hover states, or keyboard behavior. #424's manual tab-through remains a required separate gate.
 - It cannot see the editor canvas. Step 4 adds a manual editor screenshot pair.
 

@@ -146,7 +146,7 @@ Issue #585 listed five keynotes payloads still carrying cyan/hot. Live pages hav
 
 Applying any of the five neon payloads to production would recreate the original bug. That is the only remaining **high-severity** #585 risk, and it is a repo foot-gun, not a live visual.
 
-`docs/current-state/AURORA-TEMPLATE-CONTENT-HANDOFF.md` still describes the dark `kk-overhaul` card look (`bg #030405`, accent `#00e5ff`). Historical / stale docs, not live HTML.
+`docs/current-state/archive/AURORA-TEMPLATE-CONTENT-HANDOFF.md` still describes the dark `kk-overhaul` card look (`bg #030405`, accent `#00e5ff`). Historical / stale docs, not live HTML.
 
 ---
 

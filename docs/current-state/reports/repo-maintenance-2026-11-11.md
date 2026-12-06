@@ -177,4 +177,4 @@ One hour on Canada Now: 10 minutes to confirm the verified source record,
 35 minutes to complete transcript/index and quote-bank gaps, then 15 minutes
 to check retrieval and citations. If those sources are unavailable, perform a
 bounded Events sweep and return one exact proposal or a dated no-change result.
-The [roadmap](../ROADMAP-2026-11-11.md) gives owners, sequence and completion gates.
+The [roadmap](../archive/ROADMAP-2026-11-11.md) gives owners, sequence and completion gates.

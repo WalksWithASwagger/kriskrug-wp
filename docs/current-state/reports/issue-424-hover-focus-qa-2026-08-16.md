@@ -26,7 +26,7 @@ Close #424 only if KK wants the board cleaned and is willing to file a smaller f
 
 ## Original items — still reproduce?
 
-Baseline: [`INTERACTION-STATES-GAP-INVENTORY.md`](../INTERACTION-STATES-GAP-INVENTORY.md) (live 1.4.3, 2026-07-25) plus the 2026-08-05 comment on #424.
+Baseline: [`INTERACTION-STATES-GAP-INVENTORY.md`](../archive/INTERACTION-STATES-GAP-INVENTORY.md) (live 1.4.3, 2026-07-25) plus the 2026-08-05 comment on #424.
 
 | Original item | 2026-07-25 | Live 1.6.5 | Still a #424 defect? |
 |---|---|---|---|

@@ -105,7 +105,7 @@ backup/2026-05-14/manifest.md
 
 A backup that's never been restored is a hope, not a backup. After the first archive lands:
 
-1. Spin up **Local by Flywheel** (or Docker) — see `docs/local-development-setup.md`.
+1. Spin up **Local by Flywheel** (or Docker) — see `docs/archive/local-development-setup.md`.
 2. Restore the archive into the local instance.
 3. Confirm: homepage renders, an arbitrary recent post renders, wp-admin opens, plugin settings are intact.
 4. Note the result in `backup/<date>/restore-notes.md`.

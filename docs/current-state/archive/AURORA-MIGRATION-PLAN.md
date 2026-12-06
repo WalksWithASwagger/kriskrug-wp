@@ -47,7 +47,7 @@ Staging-first gives us a safe surface to validate the migration without putting 
 
 ## Staging server: Cloudways dev (<legacy-host>)
 
-Per [`docs/cloudways-setup.md`](../../cloudways-setup.md):
+Per [`docs/archive/cloudways-setup.md`](../../archive/cloudways-setup.md):
 - Server IP: `<legacy-host>`
 - SSH user: `<legacy-ssh-user>` (per the setup doc)
 - Password OR SSH key auth (KK to confirm which is set up)

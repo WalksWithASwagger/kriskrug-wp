@@ -63,7 +63,7 @@ The control panel is not connected through this repository. Browser access, if n
 
 ### Cloudways development server
 
-The old Cloudways setup is historical and was not used as planned. Consult `docs/cloudways-setup.md` only if a future Track B staging task explicitly revives it.
+The old Cloudways setup is historical and was not used as planned. Consult `docs/archive/cloudways-setup.md` only if a future Track B staging task explicitly revives it.
 
 ## Capability matrix
 
