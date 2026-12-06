@@ -1,7 +1,14 @@
 # Character-loss repair packet (2026-12-04)
 
-**Status:** PREP ONLY. Applying any of this live needs Kris's explicit approval,
-fresh `context=edit` snapshots and a dry run against current `content.raw`.
+**Status:** APPLIED on 2026-12-04 with Kris's approval for template 12661 and
+posts 4495, 7781, 11171, 11700 and 11358. A logged-out re-read on 2026-12-06
+still matched. Still prep only: page 3899 and post 3084 wait on Kris to confirm
+a spelling, and the seven `needs_revision_lookup` posts cannot be recovered
+because the site keeps no revisions. See the
+[December 5 receipt](../../../docs/current-state/reports/site-audit-aurora-176-2026-12-05.md).
+
+Any further live write needs Kris's explicit approval, fresh `context=edit`
+snapshots and a dry run against current `content.raw`.
 
 ## What is wrong
 
@@ -74,7 +81,6 @@ Rollback: restore the saved `content.raw` (and the template body) from step 1.
 
 - 105 posts from 2004 to 2013 carry older double-encoding mojibake such as
   `â€™` and `Ã¼`. That is a separate, mechanical repair. It needs its own packet.
-- Theme sources still use a raw `→` in `templates/front-page.html`,
-  `parts/marquee-current.html` and `patterns/marquee-hero.php`. Switching them to
-  `&#8594;` would make the saved template and the theme file match byte for byte
-  after this repair. That is a Track B change for a separate PR.
+- Aurora 1.7.6 (#1404) stores the arrows in `templates/front-page.html` as
+  `&#8594;`. `parts/marquee-current.html` and `patterns/marquee-hero.php` still
+  carry one raw `→` each, which is a Track B change for a separate PR.
