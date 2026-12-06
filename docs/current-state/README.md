@@ -20,7 +20,11 @@ baseline. Earlier snapshots retain their original observations.
 6. [AGENT-RUNTIME-REFERENCE.md](AGENT-RUNTIME-REFERENCE.md), [environment schema](../../.env.schema) and [Varlock rollout](VARLOCK-ROLLOUT-2026-07-16.md): runtime, auth and validation.
 
 The November 20 public smoke observed WordPress 7.0.9. The live Aurora stylesheet
-and fetched `origin/main` both declared version 1.7.3.
+and fetched `origin/main` both declared version 1.7.3. Since then, Aurora 1.7.5
+went live on December 3 (#1400), and 1.7.6 went live on December 5. The
+[December 5 receipt](reports/site-audit-aurora-176-2026-12-05.md) records the
+December 4 audit, its live repairs and what still waits on Kris. Read the
+theme's `CHANGELOG.md` for the deploy ledger.
 Do not repeat completed page redesigns, #331's archive policy, the dependency
 security patches or the November 12 audit work listed in the roadmap.
 
@@ -31,6 +35,7 @@ not current promises. Re-run the owning check before relying on them.
 
 | Evidence | What it records |
 |---|---|
+| [December 4 audit and Aurora 1.7.6](reports/site-audit-aurora-176-2026-12-05.md) | Character-loss repairs and SEO meta on nine pages (Dec 4), the `/blog/` title fix released as 1.7.6 (Dec 5), open items for Kris |
 | [October 25 readiness](reports/site-readiness-20261025.md) | The earlier site readiness checkpoint |
 | [Schema #1089](reports/schema-1089-release-2026-10-25.md) | Person/Speaking schema saved and validated |
 | [Sitemap reconciliation](reports/sitemap-1130-reconciliation-2026-10-25.md) | Post/page-only sitemap and archive policy; #331 has since closed |

@@ -1,6 +1,6 @@
 # Track A Clanker & Canonical Cleanup Packet (2026-11-28)
 
-**Status:** PREP ONLY. Applying live requires separate explicit approval from Kris Krüg and pre-write snapshots of the pages and homepage description option.
+**Status:** PARTLY APPLIED. The page meta rows in `seo-meta-updates.json` (pages 2808, 2672 and 2666) went live on 2026-12-04 with Kris's approval; see the [December 5 receipt](../../../docs/current-state/reports/site-audit-aurora-176-2026-12-05.md). Still prep only: the page body fixes and the homepage description option (`advanced_seo_front_page_description`), which needs wp-admin. Any further live write requires separate explicit approval from Kris Krüg and pre-write snapshots.
 
 ## Scope
 
