@@ -17,7 +17,7 @@
 >
 > **What this file taught in July 2026 (do not copy):** it named
 > `gh pr merge <n> --squash --admin` as the daily drain. That is **not**
-> current policy. [`AGENTS.md`](../../AGENTS.md) requires
+> current policy. [`AGENTS.md`](../../../AGENTS.md) requires
 > `gh pr merge <n> --squash --delete-branch` with **no `--admin`** unless KK
 > explicitly asks to override a red or stale check. `main` now requires
 > **0 approving reviews**, `Test PR / summary` green, and the branch up to

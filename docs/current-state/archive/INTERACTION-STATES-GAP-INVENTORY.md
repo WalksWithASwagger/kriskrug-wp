@@ -1,7 +1,7 @@
 # Interaction states gap inventory — hover, focus, and keyboard (2026-07-25)
 
 **Issue:** [#424 — [QA] Site-wide hover, focus, and interactivity pass](https://github.com/WalksWithASwagger/kriskrug-wp/issues/424). This document delivers **only the first acceptance criterion**, the gap inventory.
-**Deliberately not done here:** the shared interaction styles. [`AURORA-STYLESHEET-REBUILD-PLAN.md`](AURORA-STYLESHEET-REBUILD-PLAN.md) §3.1 sequences #424's *implementation* behind step 4 (`04-primitives.css`), because the shared focus-ring and interactive-state layer #424 asks for **is** that primitives layer. Building it now means writing it twice. §3.1 says the audit half should start now; this is that half. See §10 for whether I still agree after doing the work.
+**Deliberately not done here:** the shared interaction styles. [`AURORA-STYLESHEET-REBUILD-PLAN.md`](../AURORA-STYLESHEET-REBUILD-PLAN.md) §3.1 sequences #424's *implementation* behind step 4 (`04-primitives.css`), because the shared focus-ring and interactive-state layer #424 asks for **is** that primitives layer. Building it now means writing it twice. §3.1 says the audit half should start now; this is that half. See §10 for whether I still agree after doing the work.
 **Lane:** Track B measurement only. **Zero `.css`, `.php`, `.html`, or `theme.json` changed.** One new read-only script was added under `scripts/`.
 **Measured against:** **live** `https://kriskrug.co`, logged out, 2026-07-25, Aurora **1.4.3**. Not the repo — see §1.2.
 
@@ -25,7 +25,7 @@ A grep for `:hover` cannot answer this issue. The five front-end sheets contain 
 
 ### 1.1 The probe
 
-New reusable script: [`scripts/interaction_state_probe.js`](../../scripts/interaction_state_probe.js).
+New reusable script: [`scripts/interaction_state_probe.js`](../../../scripts/interaction_state_probe.js).
 
 ```bash
 PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers \

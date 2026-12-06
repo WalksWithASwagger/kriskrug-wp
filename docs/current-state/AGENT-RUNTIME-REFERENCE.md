@@ -91,7 +91,7 @@ gh api repos/WalksWithASwagger/kriskrug-wp/actions/workflows --jq '[.workflows[]
 
 The November 20 Actions API readback lists four active workflows. Test PR and backlog-reconcile are defined in this repo. GitHub supplies Dependabot Updates and Dependency Graph.
 
-Kris retired Auto-Triage Issues and Marquee Weekly Scan on November 12 (#1220). Their YAML files were deleted. Historical swarm design records live in [architecture](../architecture.md) and the [automation guide](../automation-guide.md).
+Kris retired Auto-Triage Issues and Marquee Weekly Scan on November 12 (#1220). Their YAML files were deleted. Historical swarm design records live in [architecture](../archive/architecture.md) and the [automation guide](../archive/automation-guide.md).
 
 `practice-preview` is a local-only Make target. CI's `practice-browser` job
 runs `make practice-browser-test` (which runs `practice-test` first) and

@@ -551,11 +551,11 @@ Git repo (main branch) → Review → Deploy to Cloudways dev → Test → Deplo
 
 **Level 2: Guides** (for contributors)
 - CONTRIBUTING.md
-- docs/automation-guide.md
-- docs/cloudways-setup.md
+- docs/archive/automation-guide.md
+- docs/archive/cloudways-setup.md
 
 **Level 3: Technical** (for maintainers)
-- docs/architecture.md (this file)
+- docs/archive/architecture.md (this file)
 - .github/agents/*.md
 - .agents/skills/github-workflow-automation/
 

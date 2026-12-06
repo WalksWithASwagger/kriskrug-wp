@@ -1,6 +1,6 @@
 # Aurora Mobile / Responsive QA — Issue #127
 
-**STATUS: Superseded (2026-08-16).** Live pass is in [`reports/issue-127-mobile-qa-2026-08-16.md`](reports/issue-127-mobile-qa-2026-08-16.md). Original acceptance criteria passed on Aurora **1.6.5**. Do not treat this file as a pending device-QA checklist. Breakpoints, pill-nav, and “≤700px” notes below are pre-#479 / pre-Revive.
+**STATUS: Superseded (2026-08-16).** Live pass is in [`reports/issue-127-mobile-qa-2026-08-16.md`](../reports/issue-127-mobile-qa-2026-08-16.md). Original acceptance criteria passed on Aurora **1.6.5**. Do not treat this file as a pending device-QA checklist. Breakpoints, pill-nav, and “≤700px” notes below are pre-#479 / pre-Revive.
 
 **Historical test plan** (kept for the keyboard/overflow checklist shape). Scope was verification of the *current* horizontal-scroll nav contract (not a hamburger — see #28). Visual checks belong in device mode, not a plain window resize.
 

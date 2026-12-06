@@ -119,7 +119,7 @@ There are **two** public conversion destinations. Everything else is a link into
 
 | Source | Date | Quote / finding |
 |---|---|---|
-| #424 inventory [`INTERACTION-STATES-GAP-INVENTORY.md`](../INTERACTION-STATES-GAP-INVENTORY.md) | 2026-07-25 | Zero `<form>` / `<input>` / `<textarea>` / `<select>` / `<button>` on eight main-nav routes. Contact page: mailto + two link-buttons. Newsletter is an outbound Beehiiv link, not an embed. |
+| #424 inventory [`INTERACTION-STATES-GAP-INVENTORY.md`](../archive/INTERACTION-STATES-GAP-INVENTORY.md) | 2026-07-25 | Zero `<form>` / `<input>` / `<textarea>` / `<select>` / `<button>` on eight main-nav routes. Contact page: mailto + two link-buttons. Newsletter is an outbound Beehiiv link, not an embed. |
 | [`A11Y-WCAG-AUDIT-2026-08-02.md`](../A11Y-WCAG-AUDIT-2026-08-02.md) | 2026-08-02 | WCAG 3.3.x form criteria **not applicable**. `/contact/` is mailto; newsletter is off-site Beehiiv. |
 | [`security-headers-audit-2026-08-15.md`](security-headers-audit-2026-08-15.md) | 2026-08-15/16 | `/contact/` has no form (three `mailto:` links, zero `<form>` tags), so the classic clickjack-the-form target is absent. |
 | This probe | 2026-08-16 | Same three mailtos, same Beehiiv URLs, still zero forms. Page `modified` unchanged since 2026-07-24. |

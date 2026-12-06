@@ -37,7 +37,7 @@ Question: does anything we actually run need `xmlrpc.php`?
 | Jetpack Boost | Active in the 2026-08-03 list. Homepage 2026-09-08 still sends `x-jetpack-boost-cache`. REST namespaces `jetpack-boost/v1` and `jetpack-boost-ds` appear in the public index. | **No** for normal Boost cache/CSS work. Boost talks REST and local files, not this endpoint. |
 | Jetpack Protect | Active in the 2026-08-03 list. Public index still lists `jetpack-protect/v1`. | **Not proven.** Day-to-day scans use REST / WordPress.com APIs. A later reconnect *might* want a host allowlist rather than a public-open endpoint. |
 | Jetpack CRM | Active in the 2026-08-03 list. Public `zbscrm/v1` is present and was already `401` unauthenticated in the #709 audit. | **No.** Local CRM / authenticated REST. |
-| Repo / ops clients | [WP auth-client inventory](WP-AUTH-CLIENT-INVENTORY-2026-07-08.md) (#306): REST + application passwords. No XML-RPC caller. | **No.** |
+| Repo / ops clients | [WP auth-client inventory](archive/WP-AUTH-CLIENT-INVENTORY-2026-07-08.md) (#306): REST + application passwords. No XML-RPC caller. | **No.** |
 | WordPress mobile app / remote posting | No current session or documented workflow uses it. | **No** unless KK later chooses that client. |
 | Incoming pingbacks / trackbacks | No product requirement recorded. | **No.** |
 
