@@ -384,30 +384,34 @@ def run_public_checks(base: str, *, cache_bust: str, full_crawl: bool, concurren
 
     robots = fetch(_abs(base, "/robots.txt"))
     sitemap_decls = sitemap_lines_from_robots(robots["body"])
+    expected_location = _abs(base, "/wp-sitemap.xml")
     if robots["status"] != 200:
         failures.append(f"robots.txt HTTP {robots['status']}")
-    if sitemap_decls != [f"{base.rstrip('/')}/sitemap.xml"]:
+    if sitemap_decls != [expected_location]:
         failures.append(f"robots.txt Sitemap lines {sitemap_decls!r}")
 
     handoff = fetch(_abs(base, "/sitemap.xml"), follow=False)
-    expected_location = f"{base.rstrip('/')}/wp-sitemap.xml"
     if handoff["status"] != 301 or handoff["location"] != expected_location:
         failures.append(
             f"/sitemap.xml expected 301 to {expected_location}, "
             f"got {handoff['status']} {handoff['location']!r}"
         )
 
-    index = fetch(_abs(base, "/wp-sitemap.xml"), follow=True)
-    index_cb = fetch(_abs(base, f"/wp-sitemap.xml?cb={cache_bust}"), follow=True)
-    children = parse_locs(index["body"])
-    children_cb = parse_locs(index_cb["body"])
-    kinds = [classify_child(url) for url in children]
+    index_cb_url = f"{expected_location}?cb={cache_bust}"
+    index = fetch(expected_location, follow=False)
+    index_cb = fetch(index_cb_url, follow=False)
+    for url, result in ((expected_location, index), (index_cb_url, index_cb)):
+        if result["status"] != 200:
+            destination = f" -> {result['location']}" if result["location"] else ""
+            failures.append(f"{url} expected direct HTTP 200, got {result['status']}{destination}")
 
-    if index["status"] != 200:
-        failures.append(f"/wp-sitemap.xml HTTP {index['status']}")
-    if children != children_cb or index["sha256"] != index_cb["sha256"]:
+    children = parse_locs(index["body"]) if index["status"] == 200 else []
+    kinds = [classify_child(url) for url in children]
+    both_direct = index["status"] == index_cb["status"] == 200
+    cache_busted_match = both_direct and index["sha256"] == index_cb["sha256"]
+    if both_direct and (not cache_busted_match or children != parse_locs(index_cb["body"])):
         failures.append("normal vs cache-busted sitemap index differ")
-    if set(kinds) != {"posts", "pages"} or len(children) != 2:
+    if index["status"] == 200 and (set(kinds) != {"posts", "pages"} or len(children) != 2):
         failures.append(f"index children {children} (kinds={kinds})")
     for needle in FORBIDDEN_CHILD_NEEDLES:
         if any(needle in url for url in children):
@@ -429,6 +433,8 @@ def run_public_checks(base: str, *, cache_bust: str, full_crawl: bool, concurren
             failures.append(f"{child_url} cache-busted body differs")
         if kind not in {"posts", "pages"}:
             failures.append(f"unexpected child kind {kind}: {child_url}")
+        if any(url.rstrip("/") == _abs(base, "/home") for url in locs):
+            failures.append(f"{child_url} still lists the /home/ redirect")
         total_urls += len(locs)
         retained.extend(locs)
         child_rows.append(
@@ -528,7 +534,7 @@ def run_public_checks(base: str, *, cache_bust: str, full_crawl: bool, concurren
             "children": children,
             "kinds": kinds,
             "cache_busted_sha256": index_cb["sha256"],
-            "cache_busted_match": index["sha256"] == index_cb["sha256"],
+            "cache_busted_match": cache_busted_match,
         },
         "children": child_rows,
         "inventory": {
