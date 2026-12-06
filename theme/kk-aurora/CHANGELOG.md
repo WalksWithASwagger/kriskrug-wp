@@ -21,7 +21,7 @@ When you cut a new release, add a line here and follow
 ---
 
 ## 1.7.6
-**Deployed:** Not yet; pending KK approval of this Version and channel, and a verified release.
+**Deployed:** LIVE via SFTP on 2026-12-05 at 16:19 America/Vancouver (23:19 UTC) after KK approved the release and typed his go in the project thread. 67 files were staged from `origin/main` 8c3570c and atomically swapped; the 1.7.5 rollback seat is `kk-aurora.bak-1796512733`. Public `style.css` reads 1.7.6 and `make check-live-parity` passes. The cache-busted `/blog/` returns the approved title; the canonical `/blog/` still served the cached 1.7.5 page right after the release because no cache purge ran. Homepage arrows render as → with no `?`, and `/blog/page/2/` and the latest post return 200. The pixel gate did not run.
 Writing page title and homepage arrow storage (#1404):
 - `inc/seo-title.php` applies the approved `jetpack_seo_html_title` on the first page of the posts page (`/blog/`, page 2316), which is not singular and was skipped, so its stored title "Writing on AI, Creativity and Community | Kris Krüg" had no effect. Paged archives and a latest-posts front page keep the fallback. `tests/seo-title-smoke.php` covers the three cases.
 - `templates/front-page.html` stores its 14 arrows as `&#8594;`. The production database is latin1, so a raw arrow written by a template save became `?`. The saved `kk-aurora//front-page` template (12661) already had its arrows repaired in a KK-approved live write on 2026-12-04 (#1403), so this release needs no saved-template sync.
