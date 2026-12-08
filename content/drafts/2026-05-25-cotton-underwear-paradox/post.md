@@ -4,7 +4,7 @@ slug: cotton-underwear-paradox
 author: Kris Krüg
 date: 2026-05-25
 post_date: '2026-05-25'
-status: draft
+status: publish
 post_type: post
 author_wp_id: 1
 type: feature
@@ -20,24 +20,24 @@ tags:
   - both-hands-full
   - bc-ai
 related_links:
-  - https://bc-ai.ca/news/sovereign-ai-for-whom/
-  - https://kriskrug.co/2026/01/24/both-hands-full/
-  - https://kriskrug.co/2026/05/16/make-culture-not-content/
-  - https://kriskrug.co/2026/05/14/calling-us-all-in/
-  - https://www.theguardian.com/media/2008/jun/19/digitalmedia.yahoo
-  - https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html
-  - https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/electricity/industrial-electricity-allocation-framework
-  - https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-and-telus-advance-work-to-build-sovereign-ai-infrastructure.html
   - https://kriskrug.co/2026/05/23/you-cant-drink-data/
-  - https://kriskrug.co/2026/05/07/web-summit-vancouver-2026/
+  - https://kriskrug.co/2026/01/24/both-hands-full/
+  - https://www.youtube.com/watch?v=Rh577CMmf60
+  - https://en.wikipedia.org/wiki/Matt_Bors
+  - https://ldhi.library.cofc.edu/exhibits/show/liverpools-abercromby-square/britain-and-us-civil-war/impact-cotton-trade
+  - https://cornellpress.manifoldapp.org/projects/moral-commerce
+  - https://en.wikipedia.org/wiki/William_Fox_(pamphleteer)
+  - https://news.gov.bc.ca/releases/2026ECS0005-000095
+  - https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html
+  - https://news.gov.bc.ca/releases/2026ECS0014-000552
   - https://bc-ai.ca/news/bc-ai-s-platform-for-canada-s-ai-task-force/
-  - https://kriskrug.co/2025/05/18/bc-ai-is-live-and-were-building-the-future-we-actually-want/
+  - https://bc-ai.ca/news/sovereign-ai-for-whom/
 featured: true
 featured_media_id: 12098
-excerpt: You can use the thing and still fight for better conditions around the thing. The cotton underwear problem is not hypocrisy. It is the work.
+excerpt: Yes, I build with AI. Yes, I marched against AI data centres. The gotcha says I have to pick one. Here's why I won't, and where B.C.'s real fight over compute is happening right now.
 seo:
   meta_title: The Cotton Underwear Problem | Kris Krüg
-  meta_description: Kris Krüg on AI data centres, infrastructure, power, governance, and why using a system does not disqualify you from fighting to make it better.
+  meta_description: Kris Krüg on the hypocrisy gotcha, what abolitionists argued about cotton, and B.C.'s 800 MW fight over power for AI data centres.
 images:
   - file: images/01-vancouver-ai-data-centre-protest-editorial.jpg
     alt: Stylized editorial crop of Kris Krug and a Vancouver AI data centre protest crowd with Water Not Slop and UBI Before AI signs.
@@ -51,292 +51,115 @@ images:
   - file: images/04-public-benefit-not-private-extraction-editorial.jpg
     alt: Stylized editorial crop of protest signs reading Stop Giving Billionaires More Money and Say No to AI Data Centres.
     wp_media_id: 12101
-image_source: Styled editorial crops derived from existing kriskrug.co WordPress media from the Vancouver AI data centre protest; local copies included for draft traceability. No generated images used.
+  - reuse: true
+    alt: WATER THE SERVERS LAST, block-stack type with a watering can over a server rack
+    wp_media_id: 11918
+    note: AI-made sign from the May 23 march post; captioned as AI-made.
+  - reuse: true
+    alt: Kris Krüg, sunglasses and a press button, takes a selfie with a friend on the Granville Bridge mid-march
+    wp_media_id: 11964
+    note: Documentary photo from the May 23 march post.
+video:
+  - url: https://www.youtube.com/watch?v=Rh577CMmf60
+    title: "CRY WOLF: An Unethical Oil Story (DeSmog, 2012)"
+image_source: Styled editorial crops derived from existing kriskrug.co WordPress media from the Vancouver AI data centre protest (local copies included for draft traceability), plus two images reused from the May 23 march post. 11918 is an AI-made sign and its caption says so; every other image is documentary.
 ---
+![Stylized editorial crop of Kris Krüg and a Vancouver AI data centre protest crowd with Water Not Slop and UBI Before AI signs.](media:12098)
 
-![Stylized editorial crop of Kris Krug and a Vancouver AI data centre protest crowd with Water Not Slop and UBI Before AI signs.](images/01-vancouver-ai-data-centre-protest-editorial.jpg)
+On a Saturday in May I [marched down Granville Street](https://kriskrug.co/2026/05/23/you-cant-drink-data/) with about a thousand people chanting "Fuck AI," carrying a sign I'd made with AI. It said WATER THE SERVERS LAST.
 
-Let me tell you a story somebody told me a long time ago.
+![WATER THE SERVERS LAST, block-stack type with a watering can over a server rack](media:11918)
+*WATER THE SERVERS LAST. One of the signs I made with AI for the march.*
 
-Back when I was running around as a climate guy, people loved to point out that I was a hypocrite.
+I know the question that raises.
 
-I would be flying somewhere to stand in front of an oil project, phone in my pocket, laptop in my bag, and someone would always arrive with the same smug little argument polished up like a tiny courtroom gavel:
+*Kris, you're the AI guy. You build agents. You train models. How are you out here protesting AI data centres?*
 
-> “How can you protest extraction when you’re standing there with an iPhone, a laptop, and a boarding pass? You’re part of the problem, dude.”
+I've been fielding its older cousin since my climate years. Covering the BP spill in the Gulf of Mexico. Flying to UN climate summits. Making *Cry Wolf* with the DeSmog crew up in Fort McMurray. Phone in my pocket, laptop in my bag, boarding pass still warm. Somebody always found me to explain that I was part of the problem, dude.
 
-It’s a good line.
+https://www.youtube.com/watch?v=Rh577CMmf60
+*Cry Wolf: An Unethical Oil Story, which I made with the DeSmog crew in 2012.*
 
-It feels like checkmate.
+Same face every time. Half grin, half gavel, sure it had just said checkmate.
 
-It is not checkmate.
+Fair point about the boarding pass. Terrible conclusion.
 
-Eventually someone handed me the thing that broke the spell. They called it the cotton underwear paradox.
+## Mister Gotcha
 
-The shape of it goes like this: abolitionists lived inside economies tangled up with cotton, sugar, shipping, banks, insurance, land, law, empire, and violence. Much of that cotton economy was built on enslaved labour. Some abolitionists wore cotton. Some boycotted slave-grown goods. Some tried to build free-produce alternatives. Some failed to live cleanly inside an unclean system because, shockingly, history did not provide them with a morally sterile panic room.
+The cartoonist [Matt Bors](https://en.wikipedia.org/wiki/Matt_Bors) drew this guy perfectly in 2016. A peasant suggests society could be improved somewhat. Mister Gotcha pops out of a well: "Yet you participate in society! Curious!"
 
-That does not make the abolitionists frauds.
+The move works because it changes the subject. We were talking about who gets the power, and suddenly we're auditing my underwear drawer. Every minute spent on my purity is a minute nobody spends on the substation.
 
-It makes the world complicated.
+It also demands something nobody can deliver. You can't step outside a system to earn the right to criticize it. That's what makes it a system.
 
-The lesson is not that complicity does not matter. It matters enormously. The lesson is that “you touched the system, therefore you may never criticize the system” is a trap. It is a cheap trick dressed up as moral seriousness.
+## The cotton underwear
 
-Being part of a system and critiquing it, reforming it, resisting it, and holding it accountable are not mutually exclusive.
+Somewhere around COP15 in Copenhagen, give or take a summit, someone in the climate crowd I ran with handed me the thing that broke the spell. I honestly can't remember who, which feels about right for a piece of folk wisdom. They called it the cotton underwear paradox. The history underneath it is better than the slogan.
 
-They never were.
+When the American Civil War began, [about 80 per cent of Britain's raw cotton](https://ldhi.library.cofc.edu/exhibits/show/liverpools-abercromby-square/britain-and-us-civil-war/impact-cotton-trade) came from the U.S. South, grown and picked by enslaved people. It was in the shirts, the sheets and, yes, the underwear. Abolitionists knew it, and they [fought about it out loud](https://cornellpress.manifoldapp.org/projects/moral-commerce).
 
-The “you use it, so shut up” argument only works if you agree to feel ashamed.
+Some refused to buy it. Quakers had preached against slave-made goods since John Woolman in the 1700s. Benjamin Lundy opened a free-labour store in Baltimore in 1826. Black Philadelphians founded the Colored Free Produce Society in 1830, and in 1835 a Black abolitionist convention called free produce "the duty of every lover of freedom." In Britain, [William Fox's 1791 pamphlet](https://en.wikipedia.org/wiki/William_Fox_(pamphleteer)) against slave-grown sugar ran through 26 editions in under a year.
 
-I do not agree to feel ashamed.
+It was brave, and it was hard. Free-labour cotton cost more, and there wasn't enough of it. In 1831 a Pennsylvania free-produce committee went looking for American sugar untouched by slavery and found exactly one source: maple.
 
-<!--nextpage-->
+By the late 1830s, William Lloyd Garrison had given up on free produce as a strategy, to Angelina Grimké's dismay. Theodore Weld called abstinence a "collateral principle." Many kept defending the boycott anyway.
 
-## So I went to the protest
+Look at what they were arguing about. Tactics. Whether abstaining worked, whether it was a duty or a distraction. Garrison kept printing The Liberator until slavery was abolished in 1865.
 
-In May 2026 I went to the [Vancouver AI data centre protest](https://kriskrug.co/2026/05/23/you-cant-drink-data/).
+And slavery didn't end because enough people bought better underwear. It ended through the resistance of enslaved people, through petitions and parliaments, and in the United States through a war. The boycotters mattered. They made the supply chain visible and made complicity personal. The decisive fights were over law and power.
 
-And a bunch of people did the thing.
+Let me draw one hard line here. Slavery was the ownership of human beings. A data centre is a building with a power bill. They don't belong on the same scale, and I'm not putting them there. What I'm borrowing is the shape of the argument, because the shape is identical: you touched the system, so sit down.
 
-“Kris, you’re the AI guy. You build agents. You train models. You do rad AI shit all day. How are you out here protesting AI data centres?”
+## Where the power actually goes
 
-Same checkmate face.
+So let's talk about the substation.
 
-Same cotton underwear.
+![Stylized editorial crop of a Vancouver protest sign reading Clean Water Matters More Than Data Centres with city towers behind it.](media:12099)
 
-Here’s my answer, and it is the whole point of this piece:
+On January 30, B.C. [opened a competitive call](https://news.gov.bc.ca/releases/2026ECS0005-000095) for electricity for AI and data centres, with up to 400 megawatts on offer for the first two years. [Fifteen projects applied](https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html), asking BC Hydro for close to 800 MW between them. Someone is going to decide which half of that demand gets plugged in.
 
-I can live in this world. I can use tokens. I can build agents and train models and ship weird, beautiful AI projects.
+The province says bids are judged on price and on economic, community, data sovereignty, First Nations and environmental benefits. As I write this, BC Hydro still hasn't announced who gets the power.
 
-And I can still stand on a street corner and say: we are not going to do this the lazy hyperscaler way.
+That scoring sheet is the fight. "First Nations benefits" can mean a letter of support or it can mean ownership. "Community benefits" can mean a mural on the security fence or heat piped into the neighbourhood next door.
 
-We are not going to treat electricity as infinite, water as someone else’s problem, communities as background texture, Indigenous governance as a ceremonial paragraph, and public benefit as whatever remains after the deal is already done.
+If I deleted every AI account I have tomorrow, those 800 megawatts wouldn't notice. A few hundred people who understand the tech asking loud, specific questions about that scoring sheet? That they'd notice.
 
-I am not against compute.
+![Stylized editorial crop of a protest sign reading Software Engineers and SREs Against AI Data Centres in the City.](media:12100)
+*The people who build the racks, marching against the racks.*
 
-I am not against data centres.
+We already know a better deal is possible here, because BC Hydro just made one for wind. In May it [awarded contracts to four wind projects](https://news.gov.bc.ca/releases/2026ECS0014-000552), each 51 per cent owned by First Nations. Same utility, same grid, same year. So when somebody tells me ownership is too complicated for compute, I'm going to need them to walk me through what's different about a server.
 
-I am not against the infrastructure required to make AI useful, sovereign, secure, and available to Canadian researchers, companies, public institutions, artists, educators, and communities.
+The street corner keeps the table honest. The table is where the corner's anger becomes a clause in an actual document. I want people at both.
 
-I am against pretending that infrastructure is neutral.
+## What I'm asking for
 
-It is not.
+For this round, and the one expected in 2028:
 
-AI is not a ghost in the cloud. AI has a body.
+- Publish who applied and what each project promised, while there's still time to argue.
+- Publish the scores. If price beat everything else, say so.
+- Make "First Nations benefits" mean equity, on the wind model.
+- Report water, heat recovery and emissions every year, checked by someone independent.
+- Keep it off household hydro bills. If a data centre needs new generation, the data centre pays for it.
 
-It has substations and cooling systems. It has land use and fibre routes. It has procurement contracts, labour conditions, rate structures, water impacts, diesel backups, heat-recovery promises, grid queues, carbon math, public subsidies, private upside, and political consequences.
+BC + AI made the longer case in its [platform for Canada's AI Task Force](https://bc-ai.ca/news/bc-ai-s-platform-for-canada-s-ai-task-force/): community compute, climate accounting and Indigenous data governance as design constraints. I pushed the sovereignty question further in [Sovereign AI for Whom?](https://bc-ai.ca/news/sovereign-ai-for-whom/)
 
-BC Hydro [closed its 2026 power intake for AI and data-centre projects](https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html) and says it is reviewing applications under B.C.’s [Industrial Electricity Allocation Framework](https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy/electricity/industrial-electricity-allocation-framework). In May, [Ottawa and TELUS said they were working on a proposed B.C. data-centre project](https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-and-telus-advance-work-to-build-sovereign-ai-infrastructure.html). The paperwork is where the politics live.
+None of that requires me to quit using AI. All of it requires people who understand AI to stop apologizing for using it and start reading the fine print.
 
-On BC + AI, we made the same case in [BC + AI’s Platform for Canada’s AI Task Force](https://bc-ai.ca/news/bc-ai-s-platform-for-canada-s-ai-task-force/): community compute, climate accounting, and Indigenous data governance have to be design constraints, not garnish.
-
-![Stylized editorial crop of a Vancouver protest sign reading Clean Water Matters More Than Data Centres with city towers behind it.](images/02-clean-water-city-protest-editorial.jpg)
-
-AI is infrastructure now.
-
-And infrastructure is always a question of power.
-
-- Who gets it?
-- Who pays for it?
-- Who gets asked?
-- Who gets moved around?
-- Who gets the jobs?
-- Who gets the heat?
-- Who gets the press release?
-- Who gets the bill?
-
-Those are not anti-technology questions.
-
-Those are adult questions.
-
-<!--nextpage-->
-
-## The garment is not the crime
-
-Underwear is good, by the way.
-
-Let’s not lose our heads here.
-
-Humanity inventing underwear was, broadly speaking, a strong move. I am pro-underwear. Firmly. Institutionally. With receipts.
-
-The problem was never the garment.
-
-The problem was the system wrapped around its production.
-
-That is the distinction people keep refusing to make about AI.
-
-A useful thing can be produced through a harmful system. A transformative technology can arrive wearing the business model of extraction. A tool can be worth building while the default operating model around it deserves to be dragged into public, inspected under fluorescent lighting, and asked several rude questions.
-
-So no, AI is not “the problem” in some simple cartoon way.
-
-And no, hyperscaler infrastructure is not automatically liberation because someone put the word “sovereign” in the deck and rendered the building with tasteful trees.
-
-The question is not whether AI infrastructure should exist.
-
-The question is: under what terms, with whose consent, under whose governance, for whose benefit, with what safeguards, and at what cost?
-
-That is not hypocrisy.
-
-That is governance.
-
-This is the same question I was trying to sharpen in [Sovereign AI for Whom?](https://bc-ai.ca/news/sovereign-ai-for-whom/). The point is not to reject infrastructure. The point is to demand receipts before the slab gets poured.
-
-<!--nextpage-->
-
-## The tinsmith move
-
-There is a piece of internet folklore I keep coming back to.
-
-When Stewart Butterfield left Yahoo after Flickr had been absorbed into the corporate mothership, he did not write a normal resignation letter. He wrote something stranger: a dry, sideways, almost absurd letter about tinsmithing. It was funny. It was opaque. It took people a moment to realize there was a blade inside the pastry.
-
-[The story still circulates](https://www.theguardian.com/media/2008/jun/19/digitalmedia.yahoo) because the move was so precise.
-
-That is the energy I am interested in here.
-
-Say the true thing without burning down every bridge in sight.
-
-Land the punch.
-
-Keep the relationship.
-
-Stay welcome enough in the room that people still answer the phone, but honest enough outside the room that the phone call is worth having.
-
-Because here is the part nobody at the protest and nobody at the policy table always wants to hear from each other:
-
-We need both rooms.
-
-The street corner keeps the table honest.
-
-The table is where the street corner’s anger becomes a clause in an actual document.
-
-If you only ever stand outside, you may keep your purity and lose the policy.
-
-If you only ever sit inside, you may keep your access and lose your spine.
-
-The real work is harder.
-
-You have to be credible in both places.
-
-This is the [Both Hands Full](https://kriskrug.co/2026/01/24/both-hands-full/) posture in infrastructure form: carry the critique and the possibility at the same time, and refuse the lazy binary.
-
-![Stylized editorial crop of a protest sign reading Software Engineers and SREs Against AI Data Centres in the City.](images/03-engineers-against-data-centres-editorial.jpg)
-
-You have to understand the engineering and still care about the watershed.
-
-You have to read the procurement language and still hear the chants.
-
-You have to know what a megawatt is, what a GPU cluster is, what a district-energy system is, what a community-benefit agreement is, what Indigenous jurisdiction means, and why “trust us” is not a public consultation strategy.
-
-That is the job.
-
-Not vibes.
-
-Not purity.
-
-Not boosterism in a Patagonia vest.
-
-The job is responsible power.
-
-<!--nextpage-->
-
-## What I am actually against
-
-I am not against data centres.
-
-I am against the default.
-
-The default is a handful of giant companies deciding where the compute lives, who pays for the power, whose water cools the racks, whose neighbourhood absorbs the disruption, whose public systems get strained, and who gets handed the laminated talking points after the real decisions have already been made.
-
-The default is “move fast and externalize the cleanup.”
-
-The default treats British Columbia like an empty hard drive waiting for someone else’s roadmap.
-
-It is the same receipts-first posture I took in [Web Summit Vancouver 2026](https://kriskrug.co/2026/05/07/web-summit-vancouver-2026/): if public money, public power, or public trust are in the story, the math belongs in daylight.
-
-No thank you.
-
-![Stylized editorial crop of protest signs reading Stop Giving Billionaires More Money and Say No to AI Data Centres.](images/04-public-benefit-not-private-extraction-editorial.jpg)
-
-British Columbia is not a rack.
-
-It is a place.
-
-It is rivers and substations and neighbourhoods and Nations and workers and ratepayers and small businesses and climate targets and housing pressure and public trust.
-
-If AI infrastructure is going to be built here, it has to answer to here.
-
-Not just to capital markets.
-
-Not just to Ottawa.
-
-Not just to Silicon Valley.
-
-Not just to whatever executive had the cleanest slide deck that week.
-
-Here.
-
-<!--nextpage-->
-
-## What I am for
-
-I want the other version.
-
-I want compute that is accountable to the place it sits in.
-
-I want power deals that do not quietly land on household hydro bills while the upside gets privatized.
-
-I want Indigenous governance with real authority, not a land acknowledgement stapled to a project announcement like a decorative napkin.
-
-I want transparent grid planning, public reporting, and independent verification of energy, water, cooling, heat-recovery, and emissions claims.
-
-I want community-benefit agreements you can point to.
-
-I want local jobs that are real, not spreadsheet confetti.
-
-I want sovereign AI infrastructure that actually serves Canadian researchers, startups, public-interest projects, cultural workers, educators, health systems, climate work, and local companies, not just whoever can afford the premium lane.
-
-That is why the [BC + AI Ecosystem Industry Association](https://kriskrug.co/2025/05/18/bc-ai-is-live-and-were-building-the-future-we-actually-want/) exists: to make the local, public-interest version less theoretical.
-
-I want public benefit with a street address.
-
-I want consultation early enough to matter.
-
-I want communities to be treated as co-authors of the future, not host organisms for someone else’s valuation event.
-
-That version exists.
-
-It is harder.
-
-It is slower.
-
-It involves more meetings, more constraints, more accountability, more humility, and fewer billionaires declaring destiny from a stage with bad lighting.
-
-Good.
-
-The future should have to fill out some paperwork.
-
-<!--nextpage-->
+![Stylized editorial crop of protest signs reading Stop Giving Billionaires More Money and Say No to AI Data Centres.](media:12101)
 
 ## The better loom
 
-So yes, I will keep building AI.
+So yes, I'll keep building. I'll keep vibe coding before my coffee's cold. My friend Philippe Pasquier at SFU's Metacreation Lab trained a model on twenty years of my street photography: two thousand portraits, all mine, nothing scraped. That's what I mean by a better loom. Same technology, different terms.
 
-I will keep making agents and training models and helping people figure out what this technology can do when it is aimed at creativity, coordination, access, resilience, science, culture, and public benefit.
+And I'll keep showing up on Granville Street whenever the infrastructure under that future starts looking like the same old extraction machine with a fresh lanyard.
 
-That is the same muscle I keep working in [Make Culture, Not Content](https://kriskrug.co/2026/05/16/make-culture-not-content/) and [Calling Us All In](https://kriskrug.co/2026/05/14/calling-us-all-in/): build the thing, tell the truth, keep the humans in the loop.
+![Kris Krüg, sunglasses and a press button, takes a selfie with a friend on the Granville Bridge mid-march](media:11964)
+*On the Granville Bridge in May. The AI guy, not undercover.*
 
-And yes, I will keep showing up when the infrastructure underneath that future starts to look like the same old extraction machine wearing a new badge.
+The gotcha wants me to choose: builder or protester, user or critic, inside or out. The abolitionists argued over purity and tactics for decades without settling it, and I'm not about to settle my version in a blog post. I'm going to [keep doing both](https://kriskrug.co/2026/01/24/both-hands-full/).
 
-That is not a contradiction.
+For the record, I remain firmly pro-underwear.
 
-That is the work.
+I'll be over here in mine, building a better loom.
 
-You can believe in the tool and still reject the worst version of the system trying to own it.
-
-You can use the thing and still fight for better conditions around the thing.
-
-You can sit at the table and still show up on the corner.
-
-I will be over here in my cotton underwear, building a better loom.
-
-See you at the table.
-
-And on the corner.
+See you at the table. And on the corner.
