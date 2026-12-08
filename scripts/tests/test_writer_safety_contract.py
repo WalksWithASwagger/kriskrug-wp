@@ -16,13 +16,11 @@ import json
 import sys
 import tempfile
 import unittest
-from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import body_h1_migration as migration  # noqa: E402
 import content_architecture_deploy as cad  # noqa: E402
 import wp_post_ia_rollout as rollout  # noqa: E402
 
@@ -127,48 +125,6 @@ class WriterSafetyContractTests(unittest.TestCase):
         self.assertTrue(fake.write_after_snapshot)
         self.assertGreaterEqual(len(fake.posts), 1)
 
-    def test_body_h1_identity_mismatch_and_content_allowlist(self):
-        raw = "<h1>Example heading</h1><p>Body</p>"
-        target = {
-            "id": 42,
-            "endpoint": "posts",
-            "type": "post",
-            "slug": "example-post",
-            "status": "publish",
-            "modified_gmt": "2026-07-13T12:00:00",
-            "url": "https://kriskrug.co/2026/07/13/example-post/",
-            "raw_sha256": migration.sha256_text(raw),
-            "raw_length": len(raw),
-            "expected_after_sha256": migration.sha256_text(
-                migration.rewrite_h1(raw, content_format="classic", expected_count=1)
-            ),
-            "expected_after_length": len(
-                migration.rewrite_h1(raw, content_format="classic", expected_count=1)
-            ),
-            "body_h1_count": 1,
-            "format": "classic",
-            "heading_texts": ["Example heading"],
-        }
-        mismatched = {
-            "id": 42,
-            "type": "post",
-            "slug": "other-slug",
-            "status": "publish",
-            "modified_gmt": "2026-07-13T12:00:00",
-            "link": "https://kriskrug.co/2026/07/13/example-post/",
-            "content": {"raw": raw},
-        }
-        client = RecordingWP([mismatched])
-        with tempfile.TemporaryDirectory() as tmp:
-            with self.assertRaisesRegex(migration.MigrationError, "slug drift"):
-                migration.apply_target(
-                    client,
-                    target,
-                    confirmation=migration.confirmation_for(42),
-                    snapshot_dir=Path(tmp),
-                )
-        self.assertEqual([], client.posts)
-
     def test_content_architecture_restore_from_snapshot_after_failed_readback(self):
         page = {
             "id": 100,
@@ -215,56 +171,6 @@ class WriterSafetyContractTests(unittest.TestCase):
             cad.verify_target({"id": 7, "slug": "projects", "status": "publish"}, expected)
         with self.assertRaisesRegex(RuntimeError, "id:"):
             cad.verify_target({"id": 8, "slug": "work", "status": "publish"}, expected)
-
-    def test_body_h1_failed_readback_is_visible_and_leaves_snapshot(self):
-        raw = "<h1>Example heading</h1><p>Body</p>"
-        after = migration.rewrite_h1(raw, content_format="classic", expected_count=1)
-        target = {
-            "id": 42,
-            "endpoint": "posts",
-            "type": "post",
-            "slug": "example-post",
-            "status": "publish",
-            "modified_gmt": "2026-07-13T12:00:00",
-            "url": "https://kriskrug.co/2026/07/13/example-post/",
-            "raw_sha256": migration.sha256_text(raw),
-            "raw_length": len(raw),
-            "expected_after_sha256": migration.sha256_text(after),
-            "expected_after_length": len(after),
-            "body_h1_count": 1,
-            "format": "classic",
-            "heading_texts": ["Example heading"],
-        }
-        before_item = {
-            "id": 42,
-            "type": "post",
-            "slug": "example-post",
-            "status": "publish",
-            "modified_gmt": "2026-07-13T12:00:00",
-            "link": "https://kriskrug.co/2026/07/13/example-post/",
-            "content": {"raw": raw},
-        }
-        bad_readback = dict(before_item)
-        bad_readback["content"] = {"raw": "<h2>Not the reviewed patch</h2><p>Body</p>"}
-        bad_readback["modified_gmt"] = "2026-07-13T12:01:00"
-        client = RecordingWP([before_item, bad_readback])
-
-        with tempfile.TemporaryDirectory() as tmp:
-            with self.assertRaisesRegex(migration.MigrationError, "readback SHA-256"):
-                migration.apply_target(
-                    client,
-                    target,
-                    confirmation=migration.confirmation_for(42),
-                    snapshot_dir=Path(tmp),
-                    now=datetime(2026, 7, 14, 3, 0, tzinfo=timezone.utc),
-                )
-            snapshots = list(Path(tmp).glob("kriskrug-issue-353-42-*.json"))
-            self.assertEqual(1, len(snapshots))
-            saved = json.loads(snapshots[0].read_text(encoding="utf-8"))
-            self.assertEqual(raw, saved["content_raw"])
-
-        self.assertEqual(1, len(client.posts))
-        self.assertEqual({"content"}, set(client.posts[0][1]))
 
 
 if __name__ == "__main__":

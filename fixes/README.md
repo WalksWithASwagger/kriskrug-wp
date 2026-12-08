@@ -77,8 +77,6 @@ slot or body is unchanged today; current-provider claims also use rendered outpu
 | `issue-158-shopify-embed.php` | Shopify Buy Button wiring for a Shop page | **Not live** (draft) | none | 2026-08-15 | `/shop/` returns 404; no `kk-shop` or `BuyButton` in live markup. Placeholders unfilled |
 | `issue-39-schema-markup.php` | Original Person / Organization / Article schema | **Not live**, superseded by snippet 5 | none | 2026-08-15 | Live emits exactly one `Person` block and it has snippet 5's shape. `docs/current-state/archive/AGENT-SWARM-OPERATING-PLAN-2026-05-18.md` records #39 as superseded |
 | `issue-43-twitter-cards.php` | Twitter/X card tags | **Not live** | none | 2026-08-15 | Live Twitter tags come from Aurora; authenticated capture shows the overlapping OG bridge (snippet 12) inactive |
-| `issue-8-aria-labels.php` | ARIA labels + focus rings for icon controls | **Not live** (draft) | none | 2026-08-15 | No `kk-issue-8-icon-accessibility` style id in live markup. Corroborated by the 13-route style-id enumeration in `docs/current-state/AURORA-STYLESHEET-DECISION-2026-08-02.md` (zero unknown ids) |
-| `issue-9-search-accessibility.php` | Accessible search form markup | **Not live** (draft) | none | 2026-08-15 | No `kk-site-search-field-` in live markup |
 | `issue-1090-krug-signup-tag.js` | GTM Custom HTML tag that records a completed KRÜG newsletter signup on the Beehiiv `signedUp` event (consent-gated) | **Live as a GTM tag, not a Code Snippet** | GTM container `GTM-MGD93937`, published version 2 ("KRÜG completed signup — #1090") | deployed 2026-10-25 | [Release receipt](../docs/current-state/reports/krug-conversion-1090-2026-10-25.md); import file `issue-1090-krug-signup-gtm.json`, handoff `issue-1090-conversion-handoff-2026-09-30.md`. Runs on `vancouver.beehiiv.com`, not on kriskrug.co. #1090 stays open until organic delivery is observed. Rollback: pause the tag and publish a new version, or restore GTM version 1 (empty container) |
 | `issue-1090-success-event.js` | Contract helper that would fire a GA4 event on a verified first-party success signal | **Not live** (its header says so) | none | 2026-11-12 | Candidate from the [#1090 preflight](../docs/current-state/reports/issue-1090-conversion-preflight-2026-09-29.md). The deployed conversion path is the GTM tag above, not this file. Do not enqueue it on kriskrug.co |
 
@@ -122,14 +120,24 @@ what is live; they describe what *was* applied or proposed at the time.
   #345, #353, #355). The `.json` is the machine payload, the `.md` is the human
   handoff. Current Snippet 5 save packet: `issue-1089-schema-save-preflight-2026-09-29.md`
   plus `issue-1089-schema-save-preflight-2026-09-29.json` (#1104 / #1089).
-- `*.css` (`aurora-cream-pack-chrome.css`, `issue-5-color-contrast.css`,
-  `issue-9-button-hover-states.css`, `issue-10-cta-hover-states.css`). Historical
-  CSS proposals. The two that reached production as snippets (9 and 11) are
-  recorded **inactive**; see `docs/current-state/AURORA-STYLESHEET-DECISION-2026-08-02.md`
-  before reactivating anything here.
+- `aurora-cream-pack-chrome.css`. A historical CSS proposal. The two CSS
+  snippets that reached production (9 and 11) are recorded **inactive**; their
+  bodies are in the 2026-07-24 snippets capture under `backup/`. See
+  `docs/current-state/AURORA-STYLESHEET-DECISION-2026-08-02.md` before
+  reactivating either.
 - `gsc-404-redirection-import-2026-06.json`, a one-shot Redirection plugin import.
-- Loose narrative docs: `README-FIXES-BATCH-1.md`, `UPDATED-ABOUT-PAGE-COMPLETE.md`,
-  `owned-sites-network-rollout.md`, `llms-txt-template.md`.
+- Loose narrative docs: `owned-sites-network-rollout.md`, `llms-txt-template.md`.
+
+## Removed on 2026-12-08
+
+KK approved deleting fifteen January and May 2026 files that never went live
+or were superseded by the Aurora pages: the `issue-5`, `issue-9` and `issue-10`
+CSS proposals, the `issue-8` and `issue-9` accessibility PHP drafts and their
+notes, `README-FIXES-BATCH-1.md`, the `issue-12`, `issue-13-14-15`,
+`issue-22`, `issue-67` and `issue-68` page notes, and
+`UPDATED-ABOUT-PAGE-COMPLETE.md`. Recover any of them with
+`git show <commit>^:fixes/<file>`, where `<commit>` is the deletion commit
+(`git log --diff-filter=D -1 -- fixes/<file>` finds it).
 
 ## Open flags from the 2026-08-15 index pass
 

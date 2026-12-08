@@ -50,7 +50,7 @@ Issue #22 acceptance text lists Coast Salish, Squamish, Tsleil-Waututh. This pac
 
 ## Earlier repo note (historical)
 
-`fixes/issue-22-land-acknowledgment.md` suggested adding footer copy as if none existed. That note is outdated relative to current Aurora footer + Reconciliation page. Prefer this 2026-07-26 package.
+`fixes/issue-22-land-acknowledgment.md` (deleted 2026-12-08; in git history) suggested adding footer copy as if none existed. That note is outdated relative to current Aurora footer + Reconciliation page. Prefer this 2026-07-26 package.
 
 ## Gap vs #22 acceptance
 

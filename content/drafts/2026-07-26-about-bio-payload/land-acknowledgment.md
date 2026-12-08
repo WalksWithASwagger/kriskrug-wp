@@ -40,7 +40,7 @@ See `draft-snippets.md` section O6. Default recommendation for the first #290 wr
 
 ## Relationship to older About draft
 
-`fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` already had an "Indigenous Sovereignty First" values block with land language. That page model is historical relative to the 2026 content-architecture pack. Mine the intent; do not restore the whole values list or the old role stack.
+`fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` (deleted 2026-12-08; in git history) already had an "Indigenous Sovereignty First" values block with land language. That page model is historical relative to the 2026 content-architecture pack. Mine the intent; do not restore the whole values list or the old role stack.
 
 ## Acceptance mapping for #22 (About lane only)
 
