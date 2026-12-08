@@ -27,7 +27,7 @@ Evidence used:
 - `docs/kris-krug-roles-module.md` supports the `CTO, Indigenomics` role and the data sovereignty / digital self-determination frame.
 - `content/source-packs/keynotes-2026/verification/ABOUT-ROLE-SECTIONS-VERIFICATION-2026-05-20.md` records that the public Indigenomics post supports dashboard, sovereign data, and `$100B Indigenous economy` language.
 - `content/source-packs/keynotes-2026/verification/HOMEPAGE-HERO-VERIFICATION-2026-05-20.md` explicitly says the older issue text requested `$200B`, but the verified source-backed wording was `$100B`.
-- `fixes/issue-13-14-15-project-sections.md` contains draft issue-copy claiming `$200B+`, but this pass treated that as proposed copy, not evidence.
+- `fixes/issue-13-14-15-project-sections.md` (deleted 2026-12-08; in git history) contains draft issue-copy claiming `$200B+`, but this pass treated that as proposed copy, not evidence.
 
 KK review needed:
 

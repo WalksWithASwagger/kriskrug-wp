@@ -45,7 +45,7 @@ Site chrome (footer) already carries a short land line pointing at Musqueam, Squ
 | Additive About body modules (pilot beat, credential lines, optional story cards) | Changing WP title / H1 / slug |
 | Placement notes that respect the post-architecture pack structure | Restoring pre-2026-07 "Five rooms" / Beastie Boys / gallery About |
 | Checklist for body-only REST update | Live WP write in this PR |
-| Optional draft snippets for KK to approve | Wholesale replace with `fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` |
+| Optional draft snippets for KK to approve | Wholesale replace with `fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` (deleted 2026-12-08; in git history) |
 | Coordination with #418 layout base | Competing full `payload-body.html` that duplicates PR #504 CSS |
 | Flag short-bio pilot mention as a **separate** decision | Editing `theme/kk-aurora/templates/single.html` in this Track A commit |
 | Flag homepage hero / persona-guide mentions as optional later | Homepage pattern or docs voice-guide edits here |

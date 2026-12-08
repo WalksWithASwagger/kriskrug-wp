@@ -47,6 +47,8 @@ prove WordPress filters, public caches or post-deployment behavior.
 
 ## Prepare and check (no WordPress writes)
 
+> **Tools removed 2026-12-08.** #978 closed on 2026-09-08 and these patches are applied. `apply_north_house_journey.py`, `preview_north_house_journey.py`, their unit test and `north_house_journey_browser.cjs` were deleted with KK's approval. The commands below are a record; recover the scripts from git history before re-running anything.
+
 Use the existing Python environment. In a worktree, point `PYTHON` at the original
 checkout's venv rather than installing another copy. Resolve secrets from the
 root schema with Varlock; never inspect value files. Run from the checkout that
