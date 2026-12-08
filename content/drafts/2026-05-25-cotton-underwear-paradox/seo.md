@@ -2,14 +2,14 @@
 
 **Title tag:** The Cotton Underwear Problem | Kris Krüg
 
-**Meta description:** Kris Krüg on AI data centres, infrastructure, power, governance, and why using a system does not disqualify you from fighting to make it better.
+**Meta description:** Kris Krüg on the hypocrisy gotcha, what abolitionists argued about cotton, and B.C.'s 800 MW fight over power for AI data centres.
 
 **Focus keyphrase:** AI data centre governance
 
-**Secondary keywords:** cotton underwear paradox, AI infrastructure, sovereign AI Canada, data centre protest, hyperscaler extraction, public benefit, BC AI, responsible AI
+**Secondary keywords:** cotton underwear paradox, BC Hydro AI data centres, free produce movement, data centre power allocation, sovereign AI Canada, data centre protest, First Nations equity
 
-**Social share blurb:** You can use the thing and still fight for better conditions around the thing. That is not hypocrisy. That is the work.
+**Social share blurb:** Yes, I build with AI. Yes, I marched against AI data centres. The gotcha says I have to pick one. Here's why I won't.
 
-**Internal links:** You Can't Drink Data, Web Summit Vancouver 2026, Both Hands Full, Make Culture Not Content, Calling Us All In, BC + AI Ecosystem Industry Association Is Live.
+**Internal links:** You Can't Drink Data, Both Hands Full.
 
-**External links:** BC + AI Sovereign AI for Whom?, BC + AI Platform for Canada's AI Task Force, BC Hydro AI data-centres release, Province of BC Industrial Electricity Allocation Framework, Government of Canada/TELUS sovereign AI infrastructure release, Guardian Stewart Butterfield tinsmith context.
+**External links:** DeSmog's Cry Wolf (YouTube embed), Matt Bors, College of Charleston LDHI on British cotton imports, Holcomb's Moral Commerce, William Fox (pamphleteer), B.C. government release on the AI and data-centre power call, BC Hydro emerging industries page, B.C. government release on the May 2026 wind awards, BC + AI's platform for Canada's AI Task Force, BC + AI's Sovereign AI for Whom?
