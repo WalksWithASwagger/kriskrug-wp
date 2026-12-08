@@ -27,7 +27,7 @@ These strengthen the public About story without turning the page into a CV dump.
 | O4 | Galiano "island maker" / Feelmore Plants | #270 | Warm texture; not core to AI/speaker About job | Separate story module or archive post |
 | O5 | BitTorrent For Dummies authorship | #270 | **Gated:** confirm co-author vs contributor before any "author of" line | Off by default |
 | O6 | About-body land & values paragraph | #22 | Footer already sitewide; page-local only if KK wants About narrative ownership | See `land-acknowledgment.md` |
-| O7 | Expand photography origin from old long-form About | `fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` | Older draft is pre-architecture and purple-prose heavy; mine facts, do not restore wholesale | Optional sentence inside M1 |
+| O7 | Expand photography origin from old long-form About | `fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` (deleted 2026-12-08; in git history) | Older draft is pre-architecture and purple-prose heavy; mine facts, do not restore wholesale | Optional sentence inside M1 |
 
 ## Optional (not About body: archive / story series)
 

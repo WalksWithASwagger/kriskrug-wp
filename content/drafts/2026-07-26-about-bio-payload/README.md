@@ -23,7 +23,7 @@ Track A planning package only. Consolidates #269 (pilot school) and #270 (archiv
 
 - Issues: #290, #269, #270, related #22
 - Archive catalog: `docs/archive-content-mine.md`
-- Historical long-form About draft: `fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` (pre-architecture; do not restore wholesale)
+- Historical long-form About draft: `fixes/UPDATED-ABOUT-PAGE-COMPLETE.md` (deleted 2026-12-08; in git history) (pre-architecture; do not restore wholesale)
 - Live page: https://kriskrug.co/about/ (WP page ID `1208`, slug `about`)
 - Pilot source post: https://kriskrug.co/2013/09/14/pilot-school-flying-in-the-direction-of-my-dreams/
 

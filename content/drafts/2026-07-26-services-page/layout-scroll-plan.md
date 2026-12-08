@@ -85,7 +85,7 @@ Biggest cut. Loses a named fourth offer and most proof imagery.
 - Theme file CSS rewrite (#423)  
 - Changing the `/services/` → `/generative-ai-services/` redirect  
 - Beehiiv footer band  
-- Restoring pre-2026 mega services lists from `fixes/issue-67-services-page-expanded.md` unless KK asks
+- Restoring pre-2026 mega services lists from `fixes/issue-67-services-page-expanded.md` (deleted 2026-12-08; in git history) unless KK asks
 
 ## Implementation notes for apply-ready HTML (next session after KK picks)
 

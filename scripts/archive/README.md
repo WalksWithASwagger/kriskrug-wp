@@ -34,10 +34,6 @@ from the repo root after KK approved. Recover from git history if needed:
 - `scripts/notion-to-wp/sync_futureproof_polish_v2.py` and
   `verify_futureproof_polish_v2.py` — imported by
   `scripts/notion-to-wp/tests/test_sync_futureproof_polish_v2.py`.
-- `scripts/stage_both_hands_power_cord.py`,
-  `scripts/update_both_hands_power_cord.py`, and
-  `scripts/update_publications_media_link.py` — imported by
-  `scripts/tests/test_*.py` siblings. Moving them would break those imports.
 
 ## SEO backfill one-offs (archived 2026-11-12, #1226)
 
@@ -51,3 +47,33 @@ credentials straight from `scripts/notion-to-wp/.env`. Do not re-run them.
 The changed-file Ruff ratchet lints moved files, so the move also split their
 one-line imports and statements and dropped two unused imports. The rest of
 the AST is unchanged.
+
+## Deleted 2026-12-08 (KK approved)
+
+Ten spent one-shot writers and unreferenced helpers were deleted outright,
+with the tests that imported them. Each one's job is done, and the old
+`--restore` commands recorded under `backup/` would put July to September page
+versions back over later redesigns, so they are no longer safe rollback paths.
+The September stale-file scouts (now `docs/archive/audits/`) had listed most
+of them as "verify-with-human".
+
+- `og_snippet_deploy.py` (temporary OG snippet 12, now inactive) and its case in
+  `test_machine_local_defaults.py`
+- `body_h1_migration.py` (#353, closed 2026-07-24), its unit test and its two
+  cases in `test_writer_safety_contract.py`
+- `apply_north_house_journey.py`, `preview_north_house_journey.py` (#978,
+  closed 2026-09-08), `test_north_house_journey.py` and
+  `north_house_journey_browser.cjs`
+- `add_sky_smoked_back_work_card.py` (#1042, applied 2026-09-20) and its test
+- `stage_both_hands_power_cord.py`, `update_both_hands_power_cord.py`
+  (post 12656, August) and their tests
+- `update_publications_media_link.py` (page 1895, July) and its test
+- `update_wp_draft_categories.py` (no callers since July)
+- `category_coverage_audit.py` (no callers since June) and its test
+
+Kept: `deploy_publications_tearsheet.py`, which is still the documented deploy
+path for the Publications payload; `verify_wp_draft.py`, which a theme comment
+cites; and the `apply_issue_*` writers, as decided on 2026-12-06.
+
+Recover any of them with `git log --diff-filter=D -1 -- scripts/<file>` to find
+the deletion commit, then `git show <commit>^:scripts/<file>`.
