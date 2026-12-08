@@ -1,5 +1,65 @@
 # The Cotton Underwear Problem
 
+## December 2026 rewrite
+
+KK called the published post weak on December 7, 2026. The review found it
+repeated [You Can't Drink Data](https://kriskrug.co/2026/05/23/you-cant-drink-data/)
+without new evidence, set an underwear joke a few paragraphs after slavery,
+named none of B.C.'s actual power-allocation facts, and was split into seven
+pages by six `<!--nextpage-->` breaks. Page 1 ended before the protest began.
+
+The rewrite keeps the title, slug, date, terms and featured image `12098`.
+It changes the body, excerpt and SEO description only.
+
+- One page, about 1,200 words, five sections, no page breaks.
+- Photos: the four editorial crops (`12098` to `12101`) plus two images reused
+  from the May 23 post: `11918` (an AI-made sign, captioned as AI-made) and
+  `11964` (documentary photo of KK on the Granville Bridge).
+- Video: DeSmog's *Cry Wolf: An Unethical Oil Story* (2012), which KK made
+  with the DeSmog crew.
+- Facts link to their sources: the B.C. call for AI and data-centre power
+  (January 30, 2026, up to 400 MW), BC Hydro's intake page (15 applications,
+  close to 800 MW, no outcome announced as of December 7), the May 13, 2026
+  wind awards (each project 51 per cent First Nations owned), and the
+  free-produce history (Holcomb, *Moral Commerce*; Fox's 1791 pamphlet).
+- The "AI guy" question appears only in the December 3 version. KK's May 23
+  dispatch, reconstructed from his audio, records no heckle, and KK doesn't
+  recall one. The rewrite frames it as the question his sign invites.
+- KK isn't sure who first gave him "the cotton underwear paradox" (around
+  COP15), so the rewrite credits it loosely.
+
+**Approval.** On December 8, 2026, KK wrote that the post can be updated "as
+long as it's better and has links and videos and photos." The full diagnosis,
+fact sheet and review copy are in the thread's Claude Doc.
+
+**Apply.** From a worktree of the reviewed branch, with WordPress credentials:
+
+```
+python3 scripts/notion-to-wp/apply_cotton_underwear_rewrite.py --check
+python3 scripts/notion-to-wp/apply_cotton_underwear_rewrite.py --apply
+```
+
+`--check` is read-only. `--apply` checks the post's id, slug, status and
+title and all six media ids. It writes a 0600 `context=edit` snapshot under
+`backup/cotton-underwear-rewrite/` (this site keeps no revisions), updates
+through the slug-verified client and verifies the result with a fresh read.
+
+**Applied.** The rewrite went live on December 8, 2026, at 11:42 a.m.
+Vancouver time (WordPress `modified_gmt` 2026-12-08T18:42:56). The preflight
+found the live body still matched the December 2 baseline hash. The
+pre-write snapshot is
+[`backup/cotton-underwear-rewrite/rest-post-12081-before-20261208T184253Z.json`](../../../backup/cotton-underwear-rewrite/rest-post-12081-before-20261208T184253Z.json).
+The excerpt, SEO description, slug, status, date and featured image read back
+as expected. The body read back 9 characters shorter: WordPress saved the
+YouTube embed's block attributes without spaces. The script now renders them
+the same way, so `post.html` equals the live body and `--restore` accepts it.
+
+**Rollback.** `--restore backup/cotton-underwear-rewrite/<snapshot>.json --apply`
+restores the snapshot's body, excerpt and SEO description. It refuses to run
+unless the live body is still the rewrite.
+
+## December 3 publication
+
 Kris approved the reviewed edits and directed that photo credits were unnecessary.
 WordPress post `12081` is scheduled for **Thursday, December 3, 2026, at
 9:00 a.m. Vancouver time** (16:00 UTC). Authenticated readback confirmed the
@@ -69,5 +129,5 @@ availability. Kris approved retaining these crops and directed that credit lines
 
 | File | SHA-256 |
 | --- | --- |
-| `post.md` | `6a5c942012909dd1ac53a851c9910540f7e1181829d1e8dab59148a32d694624` |
-| `post.html` | `fcdb28e04e091f95992ffe9d7791f90c0469584ff0cb52656270fe5539c3e7ac` |
+| `post.md` | `ae766bce1de171205764b4ab66891bf77cef9e2a4ef508a9b1dd699d047a3525` |
+| `post.html` | `f886745e73e16b59bc1ca2a36fa7d4196f7d8820b3c060af708ab9a5893057bc` |
