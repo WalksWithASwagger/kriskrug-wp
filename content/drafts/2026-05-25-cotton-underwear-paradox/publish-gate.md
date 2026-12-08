@@ -44,6 +44,16 @@ title and all six media ids. It writes a 0600 `context=edit` snapshot under
 `backup/cotton-underwear-rewrite/` (this site keeps no revisions), updates
 through the slug-verified client and verifies the result with a fresh read.
 
+**Applied.** The rewrite went live on December 8, 2026, at 11:42 a.m.
+Vancouver time (WordPress `modified_gmt` 2026-12-08T18:42:56). The preflight
+found the live body still matched the December 2 baseline hash. The
+pre-write snapshot is
+[`backup/cotton-underwear-rewrite/rest-post-12081-before-20261208T184253Z.json`](../../../backup/cotton-underwear-rewrite/rest-post-12081-before-20261208T184253Z.json).
+The excerpt, SEO description, slug, status, date and featured image read back
+as expected. The body read back 9 characters shorter: WordPress saved the
+YouTube embed's block attributes without spaces. The script now renders them
+the same way, so `post.html` equals the live body and `--restore` accepts it.
+
 **Rollback.** `--restore backup/cotton-underwear-rewrite/<snapshot>.json --apply`
 restores the snapshot's body, excerpt and SEO description. It refuses to run
 unless the live body is still the rewrite.
@@ -120,4 +130,4 @@ availability. Kris approved retaining these crops and directed that credit lines
 | File | SHA-256 |
 | --- | --- |
 | `post.md` | `ae766bce1de171205764b4ab66891bf77cef9e2a4ef508a9b1dd699d047a3525` |
-| `post.html` | `507b334097a14db2645b538669821d70b77a9f73835a7ef863f2d0d91f9ec56d` |
+| `post.html` | `f886745e73e16b59bc1ca2a36fa7d4196f7d8820b3c060af708ab9a5893057bc` |
