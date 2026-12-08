@@ -5,16 +5,16 @@ live WordPress, no outbound HTTP from the listed tools.**
 **Issue:** [#1069](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1069)
 **Measured:** 2026-09-21 against `origin/main` `a333fe8`
 **Lane:** Track A docs. Wave 5 leftover `verify-with-human` rows C12–C15, C18,
-and D19 from [`docs/audits/stale-2026-09-21.md`](../../audits/stale-2026-09-21.md).
+and D19 from [`docs/archive/audits/stale-2026-09-21.md`](../../archive/audits/stale-2026-09-21.md).
 
 #1069 forbids deleting, moving, executing against production, or modifying any
 listed artifact. This report names a recommended retain / archive / retire
 disposition. It does not carry it out. KK approval is required before any
 later archive, retire, or authenticated run.
 
-Parent scouts: Wave 1 [`stale-2026-09-21.md`](../../audits/stale-2026-09-21.md),
-Wave 3 [`stale-2026-09-22.md`](../../audits/stale-2026-09-22.md), Wave 5
-[`stale-2026-09-23.md`](../../audits/stale-2026-09-23.md). Wave 5 left these
+Parent scouts: Wave 1 [`stale-2026-09-21.md`](../../archive/audits/stale-2026-09-21.md),
+Wave 3 [`stale-2026-09-22.md`](../../archive/audits/stale-2026-09-22.md), Wave 5
+[`stale-2026-09-23.md`](../../archive/audits/stale-2026-09-23.md). Wave 5 left these
 six paths on purpose until a human named them. This pack is that naming
 evidence, not the cleanup.
 

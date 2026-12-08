@@ -25,6 +25,8 @@ went live on December 3 (#1400), and 1.7.6 went live on December 5. The
 [December 5 receipt](reports/site-audit-aurora-176-2026-12-05.md) records the
 December 4 audit, its live repairs and what still waits on Kris. Read the
 theme's `CHANGELOG.md` for the deploy ledger.
+The roadmap's [December 8 readback](ROADMAP-2026-11-12.md#december-8-readback) adds a public read of the site,
+the certificate (expires December 26 with no renewal logged yet) and the open queue.
 Do not repeat completed page redesigns, #331's archive policy, the dependency
 security patches or the November 12 audit work listed in the roadmap.
 
