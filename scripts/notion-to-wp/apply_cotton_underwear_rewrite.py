@@ -113,7 +113,10 @@ def youtube_block(_block: str, match: re.Match) -> str:
             "providerNameSlug": "youtube",
             "responsive": True,
             "className": "wp-embed-aspect-16-9 wp-has-aspect-ratio",
-        }
+        },
+        # WordPress re-serializes block attributes without spaces on save, so
+        # anything else reads back as a mismatch and blocks --restore.
+        separators=(",", ":"),
     )
     return (
         f"<!-- wp:embed {attrs} -->\n"

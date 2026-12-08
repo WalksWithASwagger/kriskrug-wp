@@ -70,6 +70,13 @@ class RenderTests(unittest.TestCase):
         for media_id in rewrite.MEDIA:
             self.assertIn(f'class="wp-image-{media_id}"', content)
 
+    def test_embed_attributes_match_wordpress_serialization(self) -> None:
+        # WordPress saves block attributes as compact JSON. The live readback of
+        # 2026-12-08 differed only by the spaces in this line.
+        content = rewrite.render_body()
+        self.assertIn('<!-- wp:embed {"url":"https://www.youtube.com/watch?v=Rh577CMmf60",', content)
+        self.assertNotIn('{"url": ', content)
+
     def test_payload_is_storable_and_meta_fits(self) -> None:
         payload = rewrite.build_payload(rewrite.render_body())
         storable_payload(payload)
