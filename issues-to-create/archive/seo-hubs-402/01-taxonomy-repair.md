@@ -2,7 +2,7 @@
 
 > **STATUS 2026-09-21 (#1053): applied and closed as #826.** Do not re-file
 > or re-apply. Receipt:
-> [`issue-826-applied-20260818.md`](../../docs/current-state/reports/issue-826-applied-20260818.md).
+> [`issue-826-applied-20260818.md`](../../../docs/current-state/reports/issue-826-applied-20260818.md).
 > Post 2819 contact href is `https://kriskrug.co/contact/`. The
 > `kriskrug.com/contact` defect below is pre-apply evidence from the 2026-08-16
 > filing.

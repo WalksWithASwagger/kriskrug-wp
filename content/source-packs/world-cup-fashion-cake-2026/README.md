@@ -56,7 +56,7 @@ Related draft package:
 
 Related issue draft:
 
-- `../../../issues-to-create/world-cup-fashion-cake-agent-tasks.md`
+- `../../../issues-to-create/archive/world-cup-fashion-cake-agent-tasks.md` (never filed; archived 2026-12-08)
 
 ## Safety Notes
 

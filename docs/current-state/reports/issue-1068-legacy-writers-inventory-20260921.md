@@ -4,9 +4,9 @@
 **Date:** 2026-09-21
 **Mode:** docs only. No deletes, no archives, no renames, no live WordPress
 writes, no outbound HTTP, no secrets.
-**Cross-check:** [`docs/audits/stale-2026-09-23.md`](../../audits/stale-2026-09-23.md)
-(Wave 5 / #1063). Prior IDs from Wave 1 [`stale-2026-09-21.md`](../../audits/stale-2026-09-21.md)
-and Wave 3 [`stale-2026-09-22.md`](../../audits/stale-2026-09-22.md).
+**Cross-check:** [`docs/archive/audits/stale-2026-09-23.md`](../../archive/audits/stale-2026-09-23.md)
+(Wave 5 / #1063). Prior IDs from Wave 1 [`stale-2026-09-21.md`](../../archive/audits/stale-2026-09-21.md)
+and Wave 3 [`stale-2026-09-22.md`](../../archive/audits/stale-2026-09-22.md).
 **Closed-issue evidence:** local front-door docs and dated apply receipts only.
 This file does not query GitHub or `kriskrug.co`.
 

@@ -128,7 +128,7 @@ There are **two** public conversion destinations. Everything else is a link into
 
 ## What a “real form” would cost
 
-Do **not** implement from this issue. If KK later picks Option B, file the existing stub [`issues-to-create/contact-form-implementation-stub-from-277.md`](../../../issues-to-create/contact-form-implementation-stub-from-277.md) as a **new** issue. Cost, honestly:
+Do **not** implement from this issue. If KK later picks Option B, file the existing stub [`issues-to-create/contact-form-implementation-stub-from-277.md`](../../../issues-to-create/archive/contact-form-implementation-stub-from-277.md) as a **new** issue. Cost, honestly:
 
 ### Plugin / stack
 

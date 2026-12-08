@@ -10,3 +10,11 @@ with `git mv`, so `git log --follow` still shows their history.
 
 Start at [`../current-state/README.md`](../current-state/README.md) for current
 work. The [docs index](../INDEX.md) describes each file in this folder.
+
+## September stale-file audits (`audits/`)
+
+The three find-only scouts from September 21 to 23, 2026 (#1051, #1057,
+#1063) moved here from `docs/audits/` on 2026-12-08. Their fixable rows were
+handled in later waves. The rows they left as "verify-with-human" (spent
+one-shot scripts) went to Kris on 2026-12-08; see the scripts archive README
+for what was removed or kept.

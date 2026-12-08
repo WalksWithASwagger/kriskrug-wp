@@ -5,13 +5,13 @@
 > Only #834 remains an open hub leftover (fresh authenticated preflight
 > required). #828 is a separate writing task, not this wave. Keep parent #402
 > open. Front door:
-> [`WORK-PLAN-2026-09-09.md`](../../docs/current-state/WORK-PLAN-2026-09-09.md).
+> [`WORK-PLAN-2026-09-09.md`](../../../docs/current-state/WORK-PLAN-2026-09-09.md).
 
 **Parent:** [#402](https://github.com/WalksWithASwagger/kriskrug-wp/issues/402) (keep open; this packet does not close it)
 **Research (merged):** [PR #670](https://github.com/WalksWithASwagger/kriskrug-wp/pull/670) → `content/drafts/2026-08-02-seo-authority-hubs/`
-**Split proposal:** [`docs/current-state/reports/BACKLOG-GROOMING-DOSSIER-2026-08-15.md`](../../docs/current-state/reports/BACKLOG-GROOMING-DOSSIER-2026-08-15.md) section 3 (PR #769)
+**Split proposal:** [`docs/current-state/reports/BACKLOG-GROOMING-DOSSIER-2026-08-15.md`](../../../docs/current-state/reports/BACKLOG-GROOMING-DOSSIER-2026-08-15.md) section 3 (PR #769)
 
-**Filed 2026-08-16** as GitHub issues #826–#834. Do not file duplicates. #402 stays open. Receipt: [`docs/current-state/reports/seo-hub-split-402-20260816.md`](../../docs/current-state/reports/seo-hub-split-402-20260816.md).
+**Filed 2026-08-16** as GitHub issues #826–#834. Do not file duplicates. #402 stays open. Receipt: [`docs/current-state/reports/seo-hub-split-402-20260816.md`](../../../docs/current-state/reports/seo-hub-split-402-20260816.md).
 
 ## Child count
 
@@ -86,7 +86,7 @@ Data row 1 is the first row after the header (file line 2).
 
 ## Shared safety (every child inherits this)
 
-- Track A. Snapshot before any live PATCH. Slug and ID confirmation per [`INCIDENT-2026-05-15-overwritten-post.md`](../../docs/current-state/INCIDENT-2026-05-15-overwritten-post.md).
+- Track A. Snapshot before any live PATCH. Slug and ID confirmation per [`INCIDENT-2026-05-15-overwritten-post.md`](../../../docs/current-state/INCIDENT-2026-05-15-overwritten-post.md).
 - Dry-run first. KK approval before `--execute`. Content-only payloads unless the child explicitly owns a rewrite (child 3 owns post 1210 body).
 - Do not duplicate `kk-collection-footer`. Insert **before** that footer when the plan says "final paragraph".
 - No em dashes. Preserve KK voice. No keyword stuffing.
@@ -98,7 +98,7 @@ Data row 1 is the first row after the header (file line 2).
 
 Children were filed 2026-08-16. Do not re-post and do not treat the fenced
 "Land #826 first" / "none of the planned hub wirings have shipped" copy as
-current. Canonical filing copy also lives in [`docs/current-state/reports/seo-hub-split-402-20260816.md`](../../docs/current-state/reports/seo-hub-split-402-20260816.md).
+current. Canonical filing copy also lives in [`docs/current-state/reports/seo-hub-split-402-20260816.md`](../../../docs/current-state/reports/seo-hub-split-402-20260816.md).
 
 ```markdown
 ## Split into per-hub children, 2026-08-16

@@ -30,7 +30,7 @@ Start with the [November 12 roadmap](current-state/ROADMAP-2026-11-12.md), the d
 | [`current-state/SECURITY-HEADERS-PHASE-1-APPLY-RUNBOOK.md`](current-state/SECURITY-HEADERS-PHASE-1-APPLY-RUNBOOK.md) | #1001 phase-1 nosniff + Referrer-Policy apply runbook (Pagely ARES; no live change) |
 | [`current-state/reports/`](current-state/reports/) | Explicit durable `make morning-truth-checkpoint` outputs; consult the checkpoint relevant to the release, incident, decision, or handoff |
 | [`current-state/archive/`](current-state/archive/) | Superseded plans and closeouts from May through August 2026 (#549); historical evidence, not guidance |
-| [`audits/`](audits/) | Dated stale-docs/code scouts (Wave 1 [`stale-2026-09-21.md`](audits/stale-2026-09-21.md), Wave 3 [`stale-2026-09-22.md`](audits/stale-2026-09-22.md), Wave 5 [`stale-2026-09-23.md`](audits/stale-2026-09-23.md)). Find-only inventories, not a front door or apply queue |
+| [`archive/audits/`](archive/audits/) | Historical: September 2026 stale-docs/code scouts (Wave 1 [`stale-2026-09-21.md`](archive/audits/stale-2026-09-21.md), Wave 3 [`stale-2026-09-22.md`](archive/audits/stale-2026-09-22.md), Wave 5 [`stale-2026-09-23.md`](archive/audits/stale-2026-09-23.md)). Archived 2026-12-08; find-only inventories, not an apply queue |
 | [`current-state/archive/AURORA-MOTION-GOVERNANCE-2026-05-20.md`](current-state/archive/AURORA-MOTION-GOVERNANCE-2026-05-20.md) | Historical: May 2026 motion budget and QA rules; its "do not edit `theme/kk-aurora/` from main" rule is superseded by `AGENTS.md` |
 | [`current-state/archive/TOMORROW-ROADMAP-2026-05-20.md`](current-state/archive/TOMORROW-ROADMAP-2026-05-20.md) | Historical next-session roadmap after rewrite recovery and branch/worktree cleanup |
 | [`current-state/archive/WORK-PLAN-2026-05-20.md`](current-state/archive/WORK-PLAN-2026-05-20.md) | Historical execution plan after Wave 3 completion and Track B QA setup |
@@ -112,4 +112,4 @@ Every file in this table opens with a `STATUS: Historical` banner pointing at it
 
 ---
 
-**Front door refreshed:** 2026-11-11. Historical index review: 2026-09-21 (#1070). This index does not exhaustively list every dated file under `docs/current-state/`; use its front-door index and `make status-readonly` for current truth. Stale-scout inventories live under [`audits/`](audits/). Update this index whenever documentation is added, removed, or reclassified. Archived May 2026 rows above are historical evidence, not current lanes.
+**Front door refreshed:** 2026-11-11. Historical index review: 2026-09-21 (#1070). This index does not exhaustively list every dated file under `docs/current-state/`; use its front-door index and `make status-readonly` for current truth. The September stale-scout inventories are archived under [`archive/audits/`](archive/audits/). Update this index whenever documentation is added, removed, or reclassified. Archived May 2026 rows above are historical evidence, not current lanes.

@@ -2,7 +2,7 @@
 
 > **STATUS 2026-09-21 (#1061): applied and closed as #829.** Do not re-file
 > or re-apply. Receipt:
-> [`issue-829-applied-20260829.md`](../../docs/current-state/reports/issue-829-applied-20260829.md).
+> [`issue-829-applied-20260829.md`](../../../docs/current-state/reports/issue-829-applied-20260829.md).
 > The "Owns (write)" / "Blocked by: child 1" packet below is pre-apply
 > filing evidence.
 

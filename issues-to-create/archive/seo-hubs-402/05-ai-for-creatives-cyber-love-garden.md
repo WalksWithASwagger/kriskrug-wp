@@ -2,9 +2,9 @@
 
 > **STATUS 2026-09-21 (#1061): applied and closed as #830.** Do not re-file
 > or re-apply. Front door:
-> [`WORK-PLAN-2026-09-09.md`](../../docs/current-state/WORK-PLAN-2026-09-09.md)
+> [`WORK-PLAN-2026-09-09.md`](../../../docs/current-state/WORK-PLAN-2026-09-09.md)
 > records #830 live on `/ai-for-creatives/`. Sibling apply packet:
-> [`fix-830/APPLY.md`](../../content/drafts/2026-08-02-seo-authority-hubs/fix-830/APPLY.md).
+> [`fix-830/APPLY.md`](../../../content/drafts/2026-08-02-seo-authority-hubs/fix-830/APPLY.md).
 > Opening this file alone must not revive #830.
 
 **Parent:** [#402](https://github.com/WalksWithASwagger/kriskrug-wp/issues/402)
