@@ -2,8 +2,8 @@
 
 **Status:** PREP ONLY. Confirmation of the existing package. No live WordPress write.
 **Issue:** [#994](https://github.com/WalksWithASwagger/kriskrug-wp/issues/994)
-**Diagnosis:** [`docs/current-state/reports/issue-994-second-brain-diagnosis-20260920.md`](../../../docs/current-state/reports/issue-994-second-brain-diagnosis-20260920.md)
-**Existing apply owner:** [`content/drafts/339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md`](../339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md)
+**Diagnosis:** [`docs/current-state/reports/issue-994-second-brain-diagnosis-20260920.md`](../../../../docs/current-state/reports/issue-994-second-brain-diagnosis-20260920.md)
+**Existing apply owner:** [`content/drafts/339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md`](../../339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md)
 **Last live-HTML readback:** 2026-09-08 (PR #1000). This file does not re-fetch.
 
 This is the issue-specific proposal #994 asked for if a field-level decision is needed. The decision is **retain**. Named title, description, body, and link fields stay exactly as #336 / #339 already approved. This file must not be used as a second overwrite packet.

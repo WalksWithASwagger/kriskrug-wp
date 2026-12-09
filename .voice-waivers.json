@@ -7,7 +7,7 @@
     "pull quote, or a pre-gate file whose remediation is owned by another issue.",
     "If you are writing *about* an em dash rather than shipping one, do not use a",
     "waiver at all: write the character as the token {EMDASH}, the convention set",
-    "by content/drafts/2026-08-02-emdash-remediation/dash-ledger.md.",
+    "by content/drafts/archive/2026-08-02-emdash-remediation/dash-ledger.md.",
     "",
     "Every waiver is pinned to the exact SHA-256 of the grandfathered file. Any",
     "edit invalidates the waiver, so new hits fail. Removing all hits passes even",
@@ -19,7 +19,7 @@
   ],
   "waivers": [
     {
-      "path": "content/drafts/2026-07-26-client-logo-soup/copy.md",
+      "path": "content/drafts/archive/2026-07-26-client-logo-soup/copy.md",
       "sha256": "6fcd2d521bb9cc6b6c114b9d475a2753f93044a719055ab4a19bdd46394a103f",
       "rules": [
         "slop:delve"
@@ -34,7 +34,7 @@
         "em-dash"
       ],
       "issue": "#603",
-      "reason": "Pre-remediation source for post 12653. The corrected body lives in content/drafts/2026-08-02-emdash-remediation/remediated-body.md; this file is kept as the before-state of record."
+      "reason": "Pre-remediation source for post 12653. The corrected body lives in content/drafts/archive/2026-08-02-emdash-remediation/remediated-body.md; this file is kept as the before-state of record."
     },
     {
       "path": "content/drafts/archive/2026-07-31-ai-lands-inside-every-profession/post.html",

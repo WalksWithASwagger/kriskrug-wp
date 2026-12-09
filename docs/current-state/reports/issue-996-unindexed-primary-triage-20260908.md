@@ -3,7 +3,7 @@
 **Captured:** 2026-09-08T05:54Z (UTC)
 **Mode:** Track A, read-only. Public HTML (plain + cache-busted), public REST GET, sitemap/robots/feed. Zero WordPress writes. Zero cache purges. Zero Search Console submits / Validate Fix / sitemap submit / removal.
 **Refs:** #996 (this batch). Cross-link only: #274 (sitemap follow-through), #331 (archive policy, already deployed), #402 (growth umbrella), #994/#339 (Second Brain; not touched), #995 (Events; not touched), #997 (404/canonical buckets; one pagination collision handed off), #830 (Cyber Love Garden / `/ai-for-creatives/` write surface; not edited).
-**Draft pack:** [`content/drafts/issue-996-indexing-recovery/`](../../../content/drafts/issue-996-indexing-recovery/)
+**Draft pack:** [`content/drafts/archive/issue-996-indexing-recovery/`](../../../content/drafts/archive/issue-996-indexing-recovery/)
 
 Success for this issue is a ranked, reviewable draft-PR batch. It is not a promise of Google inclusion.
 
@@ -176,7 +176,7 @@ No row is **no change**. No row is **canonical/redirect investigation** (those c
 
 ## 7. Proposed writes (local only)
 
-Exact FIND/REPLACE, identity guards, rollback, and the post-approval checklist live in [`content/drafts/issue-996-indexing-recovery/`](../../../content/drafts/issue-996-indexing-recovery/). Summary:
+Exact FIND/REPLACE, identity guards, rollback, and the post-approval checklist live in [`content/drafts/archive/issue-996-indexing-recovery/`](../../../content/drafts/archive/issue-996-indexing-recovery/). Summary:
 
 | Object | Fields that would change after KK approval | Fields that must not change |
 |---|---|---|
@@ -225,7 +225,7 @@ Measurement (after at least 14 full days, then a 28-day compare): URL Inspection
 | Rank ≤5 valuable primaries; include the photography/generative-AI candidate unless excluded | **Met.** 4539 included. Ranks 2–5 are GSC-unconfirmed |
 | URL Inspection plus live HTTP/meta plus real inbound | **Partial.** Live HTTP/meta/inbound done. URL Inspection **missing** for every URL |
 | Report + compact URL manifest with an action + rationale | **Met** by this file and the draft pack |
-| Exact local proposals for ≤5 targets and ≤2 inbound sources; avoid #339 / Second Brain | **Met.** Pack under `content/drafts/issue-996-indexing-recovery/`. Other-lane files not edited |
+| Exact local proposals for ≤5 targets and ≤2 inbound sources; avoid #339 / Second Brain | **Met.** Pack under `content/drafts/archive/issue-996-indexing-recovery/`. Other-lane files not edited |
 | Identity / modified / hash guards, proposed fields, rollback, readback/measurement | **Met** in the pack. Public `content.rendered` hashes are session evidence; apply must re-GET `content.raw` |
 
 Keep #996 open. Use `Refs #996`, not `Closes`.

@@ -40,6 +40,24 @@ Packages moved out of the active `content/drafts/` queue. **Publishing scripts r
 | `2026-09-09-fv-ai-launch` | 2026-12-09 | Superseded. The package marked itself an archived duplicate on 2026-08-22; the live packet is kept elsewhere. |
 | `2026-07-24-seo-425-deploy` | 2026-12-09 | Moved here from the old `content/drafts/_archived-2026-07-31/` folder so there is one archive. |
 | `2026-06-14-june-publish-batch/` | 2026-12-09 | The seventeen loose planning files from the June 11 to 17 publish queue and SEO pass (queue, schedule, photo picks, preview QA, SEO-crafted copy and the approved JSON). The three queued posts (11905, 12257, 12263) are live, and the SEO writes are recorded in `docs/current-state/reports/seo-overwrite-202606*.md`. |
+| `2026-07-26-about-bio-payload` | 2026-12-09 | Spent proposal; its issues are closed. About bio and land acknowledgment module plan (#290, #418). No live write from this package. |
+| `2026-07-26-about-page` | 2026-12-09 | Spent proposal; its issues are closed. About page redesign audit and copy options (#411, #416, #418). |
+| `2026-07-26-alt-text` | 2026-12-09 | Spent proposal; its issues are closed. Two-image alt-text patch (#4). Media 6835 was later fixed by `alt-text-backfill-2026-08-02` on 2026-08-24. |
+| `2026-07-26-client-logo-soup` | 2026-12-09 | Spent proposal; its issues are closed. Homepage client logo band proposal (#413, #415). |
+| `2026-07-26-creative-labs` | 2026-12-09 | Spent proposal; its issues are closed. Homepage Current work triptych proposal (#411, #412). |
+| `2026-07-26-join-bc-futureproof` | 2026-12-09 | Spent proposal; its issues are closed. Join BC + AI and Futureproof copy options (#411, #412). |
+| `2026-07-26-join-bc-section` | 2026-12-09 | Spent proposal; its issues are closed. Homepage join section audit and markup (#411, #447). |
+| `2026-07-26-newsletter-section` | 2026-12-09 | Spent proposal; its issues are closed. Homepage newsletter options (#416, #448). Option B was the live version when it was written. |
+| `2026-07-26-seo-authority-hubs` | 2026-12-09 | Spent proposal; its issues are closed. First SEO authority hub plan (#328, #402). The August package `2026-08-02-seo-authority-hubs` replaced it. |
+| `2026-07-26-services-page` | 2026-12-09 | Spent proposal; its issues are closed. Services page audit (#420). |
+| `2026-07-26-speaking-stages` | 2026-12-09 | Spent proposal; its issues are closed. Homepage speaking stages audit (#412 to #419). |
+| `2026-07-26-undesigned-pages` | 2026-12-09 | Spent proposal; its issues are closed. Priority list of undesigned pages (#122, #415 to #421). |
+| `2026-08-02-services-page` | 2026-12-09 | Spent proposal; its issues are closed. Second services page rewrite proposal (#420, #422, #423). |
+| `2026-08-02-emdash-remediation` | 2026-12-09 | Spent proposal; its issues are closed. Em-dash ledger and remediated body for post 12653 (#603, #609). |
+| `issue-402-all-in-series-2026-10-25` | 2026-12-09 | Spent proposal; its issues are closed. ALL IN series path proposal (#402). No WordPress apply recorded. |
+| `issue-994-second-brain` | 2026-12-09 | Spent proposal; its issues are closed. Second Brain refresh prep (#994). |
+| `issue-996-indexing-recovery` | 2026-12-09 | Spent proposal; its issues are closed. Five-URL indexing recovery prep (#996). |
+| `swarm-ready-pages` | 2026-12-09 | Spent proposal; its issues are closed. May glossary and community page drafts (#18, #44). A glossary page (11887) is live now. |
 
 ## How the December 9, 2026 batch was chosen
 
@@ -48,3 +66,5 @@ A package moved here only when all of these held: the post or page is public on 
 - Read by a current script, test or pinned source: `2026-05-25-cotton-underwear-paradox`, `2026-05-24-what-would-chat-do-and-why-thats-the-wrong-question`, `2026-06-16-storyhive-haus-of-owl-jordan-dack`, `2026-06-28-context-creators`, `2026-07-26-futureproof-festival-announcement`, `2026-07-24-contact-421` (its path sits in a hash-pinned accessibility draft), and the three posts the AI policy `SOURCE-MATRIX.md` cites (`2026-05-21-i-wont-fake-the-people-who-showed-up`, `2026-05-21-speak-it-into-existence-ai-voice-first-workflows`, `2026-06-04-ai-keynote-slides-visual-workflow`).
 - Live since November 1 and still recent: the November and December packages.
 - Parked by Kris's ruling (the Plaud wave and other unpublished May 24 drafts): see the roadmap.
+
+The second December 9 batch (Kris chose "Archive the proposals") moved eighteen July to October proposal packages whose issues were all closed. `2026-07-26-land-acknowledgment` stayed in place because the December 4 character-loss repair still names its `nation-links.md` as the spelling fallback for the open nation-names question. The five accessibility statement drafts stayed in place for Kris's publish-or-drop call.

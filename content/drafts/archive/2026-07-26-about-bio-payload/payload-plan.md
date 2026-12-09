@@ -3,7 +3,7 @@
 **Mode:** DRAFT / PLAN ONLY. Do not PATCH live WP from this package without KK approval, human-reviewed final HTML, authenticated snapshot, and a rollback path.  
 **Target:** page ID `1208`, slug `about`, URL https://kriskrug.co/about/  
 **Update type:** body-only (`content.raw`). Do not send `title`, `slug`, or SEO plugin fields unless KK explicitly approves a separate title change.  
-**Related:** #269, #270, #22; sibling layout/copy package PR #504 (`content/drafts/2026-07-26-about-page/`)
+**Related:** #269, #270, #22; sibling layout/copy package PR #504 (`content/drafts/archive/2026-07-26-about-page/`)
 
 ## Public title freeze
 
@@ -67,7 +67,7 @@ Default recommendation: ship **must-have credential enrichments + one short pilo
 
 ## Sequencing with PR #504 / #418
 
-1. **#418 first (preferred):** apply layout unify + kill double `public trail` from `content/drafts/2026-07-26-about-page/`.
+1. **#418 first (preferred):** apply layout unify + kill double `public trail` from `content/drafts/archive/2026-07-26-about-page/`.
 2. **Then #290:** graft approved modules from `draft-snippets.md` into the post-#418 body (or into a merged apply-ready HTML KK signs once).
 3. **Do not** open two concurrent live About writes. One snapshot, one approved body, one write.
 4. If KK wants a single combined apply: take #418 `payload-body.html` as base, insert #290 snippets, re-run greps (`public trail`, pack marker), then one PATCH.
