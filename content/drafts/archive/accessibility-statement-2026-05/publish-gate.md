@@ -4,7 +4,7 @@ Status: private WordPress page draft created; do not publish without KK approval
 
 Issue: #48 `[A11Y] Create Accessibility Statement`
 Target URL: `/accessibility/`
-Draft source: `content/drafts/accessibility-statement-2026-05/README.md`
+Draft source: `content/drafts/archive/accessibility-statement-2026-05/README.md`
 
 ## WordPress Draft
 

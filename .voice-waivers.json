@@ -118,7 +118,7 @@
       "reason": "Grandfathered pre-gate draft, single instance. See the .md sibling."
     },
     {
-      "path": "content/drafts/2026-07-24-accessibility-statement/post.md",
+      "path": "content/drafts/archive/2026-07-24-accessibility-statement/post.md",
       "sha256": "eaf5b8370399aba6871c77e541aa1e9e49ffd51908bf63e36a920710a47b331f",
       "rules": [
         "em-dash"
@@ -127,7 +127,7 @@
       "reason": "Grandfathered pre-gate draft. Superseded by the 2026-07-25 revision and kept for provenance."
     },
     {
-      "path": "content/drafts/2026-07-25-accessibility-statement/post.md",
+      "path": "content/drafts/archive/2026-07-25-accessibility-statement/post.md",
       "sha256": "8a70b773282732863764e873cd67e1be4e4c7ca533204d2f149090e8609e2402",
       "rules": [
         "em-dash"

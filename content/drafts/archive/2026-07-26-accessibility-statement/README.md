@@ -16,10 +16,10 @@ Track A / agent-safe. Draft only. **No WordPress writes. No publish. No footer/t
 - **#48** is the parent publish umbrella: live page at `/accessibility/`, current status, known issues, reporting, accommodation path, roadmap, footer link, page-level a11y. This packet feeds #48; it does **not** satisfy #48.
 - **#46** is the full audit. This statement explicitly says no independent audit has been done. Do not treat this draft as audit closeout.
 - **Supersedes** (keep as history; do not publish them):
-  - `content/drafts/2026-07-25-accessibility-statement/post.md` (skip-link/contrast claims pinned to live 1.4.3; outdated after 1.4.4-1.4.8)
-  - `content/drafts/2026-07-24-accessibility-statement/post.md` (overclaims skip link / WCAG 2.2 / "we" voice)
-  - `content/drafts/accessibility-statement-2026-07/` (evidence pinned to Aurora 1.3.37 / 2026-07-16 pa11y)
-  - `content/drafts/accessibility-statement-2026-05/` (historical)
+  - `content/drafts/archive/2026-07-25-accessibility-statement/post.md` (skip-link/contrast claims pinned to live 1.4.3; outdated after 1.4.4-1.4.8)
+  - `content/drafts/archive/2026-07-24-accessibility-statement/post.md` (overclaims skip link / WCAG 2.2 / "we" voice)
+  - `content/drafts/archive/accessibility-statement-2026-07/` (evidence pinned to Aurora 1.3.37 / 2026-07-16 pa11y)
+  - `content/drafts/archive/accessibility-statement-2026-05/` (historical)
 
 **Do not close #288, #48, or #46 from this commit.** #288 stays open until KK reviews. #48 stays open until the page is live and linked. #46 stays open until a real audit lands.
 
