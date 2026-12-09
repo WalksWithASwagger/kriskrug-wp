@@ -124,7 +124,7 @@ Public REST sample (first 5 media pages × 100 images): **235 / 500 (47%)** with
 ### Phase A — agent-safe (this deliverable)
 
 1. Inventory report (this file).
-2. Draft proposed alts for worst offenders: `content/drafts/2026-07-26-alt-text/`.
+2. Draft proposed alts for worst offenders: `content/drafts/archive/2026-07-26-alt-text/`.
 3. No live writes.
 
 ### Phase B — KK + creds (follow-up session)
@@ -133,7 +133,7 @@ Public REST sample (first 5 media pages × 100 images): **235 / 500 (47%)** with
 2. Snapshot current alts for target IDs.
 3. Apply with:
    ```bash
-   python3 scripts/public_image_audit.py --execute --media-alt-file content/drafts/2026-07-26-alt-text/media-alt-patch.json
+   python3 scripts/public_image_audit.py --execute --media-alt-file content/drafts/archive/2026-07-26-alt-text/media-alt-patch.json
    ```
    (requires `WP_USER` + `WP_APP_PASSWORD`)
 4. Re-run:
@@ -150,7 +150,7 @@ Public REST sample (first 5 media pages × 100 images): **235 / 500 (47%)** with
 
 ## Proposed PATCH payload (not applied)
 
-See `content/drafts/2026-07-26-alt-text/media-alt-patch.json` — currently **two** S0/S1 items only.
+See `content/drafts/archive/2026-07-26-alt-text/media-alt-patch.json` — currently **two** S0/S1 items only.
 
 ## Drift vs 2026-07-16 public report
 

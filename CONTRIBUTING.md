@@ -298,7 +298,7 @@ voice-similarity scorer, and it never needs network or credentials.
 
 **Writing *about* a dash.** Do not reach for a waiver. Write the character as
 the literal token `{EMDASH}`, the convention set by
-[`content/drafts/2026-08-02-emdash-remediation/dash-ledger.md`](content/drafts/2026-08-02-emdash-remediation/dash-ledger.md).
+[`content/drafts/archive/2026-08-02-emdash-remediation/dash-ledger.md`](content/drafts/archive/2026-08-02-emdash-remediation/dash-ledger.md).
 That lets a ledger quote its originals without carrying them.
 
 **Live verification.** The fallback `<title>` source is tracked in Aurora, but

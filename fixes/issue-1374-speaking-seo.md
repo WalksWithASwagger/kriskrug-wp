@@ -14,7 +14,7 @@ The SEO title and description are separate from the WordPress page title.
 - The stage and press lists use the canonical “Press list and stages” section
   of the bio master at `content/people/kris-krug/bio-master.md`. The stage list
   describes rooms and acknowledges photography roles. The [PopTech ledger](../content/drafts/2026-07-26-futureproof-festival-announcement/network-receipts.md)
-  and [COP15 proof inventory](../content/drafts/2026-07-26-about-bio-payload/modules.md)
+  and [COP15 proof inventory](../content/drafts/archive/2026-07-26-about-bio-payload/modules.md)
   document two of those roles. The FAQ points to the CreativeMornings and
   LaSalle talks already on the page. Recent appearance evidence stays with
   [#1379](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1379).

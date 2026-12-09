@@ -15,7 +15,7 @@ Track A planning package only. Consolidates #269 (pilot school) and #270 (archiv
 ## Sibling coordination (do not duplicate)
 
 - **PR #504** / branch `cursor/418-about-page-draft-f196` owns layout, background/column unify, and the "public trail" copy fix for `/about/`.
-- Package path there: `content/drafts/2026-07-26-about-page/`
+- Package path there: `content/drafts/archive/2026-07-26-about-page/`
 - This #290 package owns **bio/archive content enrichment** only. Do not ship a competing full page body that re-implements #418 CSS or trail copy.
 - Recommended order after KK review: apply #418 layout/copy first (or fold #290 modules into a post-#418 body), then apply #290 modules as a second body-only pass if not merged into one approved payload.
 

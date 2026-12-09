@@ -11,7 +11,7 @@ KK's teardown verdict, 2026-07-17:
 
 ## First: nothing has shipped since the last audit
 
-The live page body and its inline stylesheet are byte-identical to the snapshot taken on 2026-07-26 for the earlier #420 package (`content/drafts/2026-07-26-services-page/`). Same 4,418 byte inline `<style>`, same 237 words of copy. That package was correct and it was never applied. This one supersedes it with a measured before/after and an apply-ready HTML payload.
+The live page body and its inline stylesheet are byte-identical to the snapshot taken on 2026-07-26 for the earlier #420 package (`content/drafts/archive/2026-07-26-services-page/`). Same 4,418 byte inline `<style>`, same 237 words of copy. That package was correct and it was never applied. This one supersedes it with a measured before/after and an apply-ready HTML payload.
 
 ## What is on the page right now
 

@@ -71,7 +71,7 @@ L115 reads: "We took the community **a platform built from those rooms**, and th
 Zero em dashes in every file in this directory:
 
 ```
-python3 -c "import pathlib;[print(p.name, p.read_text(encoding='utf-8').count(chr(0x2014))) for p in sorted(pathlib.Path('content/drafts/2026-08-02-emdash-remediation').glob('*.md'))]"
+python3 -c "import pathlib;[print(p.name, p.read_text(encoding='utf-8').count(chr(0x2014))) for p in sorted(pathlib.Path('content/drafts/archive/2026-08-02-emdash-remediation').glob('*.md'))]"
 ```
 
 Expect `0` for all three. The check is written with `chr(0x2014)` rather than a literal `grep` pattern so that running the verification does not reintroduce the character into this file. `dash-ledger.md` writes the original character as the literal token `{EMDASH}` precisely so the ledger can quote the originals without carrying them.
@@ -79,7 +79,7 @@ Expect `0` for all three. The check is written with `chr(0x2014)` rather than a 
 Mechanical voice check on the corrected body:
 
 ```
-python3 ~/Code/kk-voice/scripts/voicecheck.py content/drafts/2026-08-02-emdash-remediation/remediated-body.md
+python3 ~/Code/kk-voice/scripts/voicecheck.py content/drafts/archive/2026-08-02-emdash-remediation/remediated-body.md
 ```
 
 Expect exactly 1 flag, the soft `team` at the "team sport" line, and nothing else.
@@ -95,7 +95,7 @@ Expect 27 flags.
 
 ## Status update, 2026-08-15 (#734 live readback)
 
-Live apply **has happened**. Post 12653 now carries **zero** U+2014 in `content.rendered`, verified logged-out on 2026-08-15. The 3 em dashes still visible in the rendered page are theme chrome: 2 in the `parts/header.html` critical-geometry guard comment, 1 in the site-wide SEO title format. Neither is post content. Full evidence: [`docs/current-state/reports/voice-sweep-live-readback-20260815.md`](../../../docs/current-state/reports/voice-sweep-live-readback-20260815.md).
+Live apply **has happened**. Post 12653 now carries **zero** U+2014 in `content.rendered`, verified logged-out on 2026-08-15. The 3 em dashes still visible in the rendered page are theme chrome: 2 in the `parts/header.html` critical-geometry guard comment, 1 in the site-wide SEO title format. Neither is post content. Full evidence: [`docs/current-state/reports/voice-sweep-live-readback-20260815.md`](../../../../docs/current-state/reports/voice-sweep-live-readback-20260815.md).
 
 The applied version was dash-only plus one of the three reveal-density variations (`That is a design choice, not a romance about grit.`). The other two rewrites in `remediated-body.md` are still unshipped, so this payload remains **ahead of live** on those two sentences. Landing them is a KK call, not a defect.
 

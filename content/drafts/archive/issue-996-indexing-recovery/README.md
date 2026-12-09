@@ -2,7 +2,7 @@
 
 **Status:** PREP ONLY. Public read-only guards captured 2026-09-08. No live WordPress write.
 **Issue:** [#996](https://github.com/WalksWithASwagger/kriskrug-wp/issues/996)
-**Evidence:** [`docs/current-state/reports/issue-996-unindexed-primary-triage-20260908.md`](../../../docs/current-state/reports/issue-996-unindexed-primary-triage-20260908.md)
+**Evidence:** [`docs/current-state/reports/issue-996-unindexed-primary-triage-20260908.md`](../../../../docs/current-state/reports/issue-996-unindexed-primary-triage-20260908.md)
 
 This folder is the exact local proposal for at most five primary URLs and at most two inbound source pages per target. Inbound sources are other members of the same five so the write set stays at five posts.
 

@@ -7,7 +7,7 @@ Do **not** touch in this lane:
 - `theme/kk-aurora/templates/front-page.html` newsletter block (`#newsletter`, `.aurora-newsletter-band`)
 - `theme/kk-aurora/templates/home.html` newsletter copy
 - `theme/kk-aurora/assets/css/revive-port.css` newsletter rules
-- `content/drafts/2026-07-26-newsletter-section/`
+- `content/drafts/archive/2026-07-26-newsletter-section/`
 
 `#stages` sits above the archive / work / services / writing / newsletter stack. Future Track B build for #414 should patch **only** the `aurora-proof-strip` section (and new CSS classes scoped to stages). Leave newsletter markup and Option C copy from PR #505 alone.
 

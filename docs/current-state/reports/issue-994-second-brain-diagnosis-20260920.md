@@ -4,7 +4,7 @@
 **Mode:** Track A, **in-repo only**. No outbound HTTP. No live GSC pull. No WordPress admin, REST write, cache purge, indexing request, or Validate Fix.
 **Closes:** [#994](https://github.com/WalksWithASwagger/kriskrug-wp/issues/994) as a preparation issue. Live apply of the pending packet is a later KK-gated act and is not this PR.
 **Prior live-readback:** [`issue-994-second-brain-diagnosis-20260908.md`](issue-994-second-brain-diagnosis-20260908.md) (merged PR #1000, `Refs #994`). That file remains the last public-HTML / public-REST snapshot. This file does not re-fetch it.
-**Refreshed proposal:** [`content/drafts/issue-994-second-brain/proposal.md`](../../../content/drafts/issue-994-second-brain/proposal.md). Confirmation only. It does **not** overwrite [`content/drafts/339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md`](../../../content/drafts/339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md).
+**Refreshed proposal:** [`content/drafts/archive/issue-994-second-brain/proposal.md`](../../../content/drafts/archive/issue-994-second-brain/proposal.md). Confirmation only. It does **not** overwrite [`content/drafts/339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md`](../../../content/drafts/339-july-publisher-batch-2026-08-16/apply-336-ai-second-brain.md).
 **Refs:** #339 (pending apply owner), #336 (closed prep handoff), #402 (parked growth umbrella). Do not start #274, #995, #996, #997, #1025, or #1030 from this file.
 
 **Target:** `https://kriskrug.co/2025/04/01/how-to-build-an-ai-second-brain-that-actually-works-for-you/` (WordPress post **8802**, slug `how-to-build-an-ai-second-brain-that-actually-works-for-you`)
@@ -174,7 +174,7 @@ The approved title restores the article's own promise ("for You") in the SERP ti
 
 Revising them now would create a second publishing packet for the same post while #339 is still waiting on KK ticks. That is the duplication #994 forbids.
 
-The issue-specific proposal at `content/drafts/issue-994-second-brain/proposal.md` records that decision as a **zero named-field delta** against the existing package. It is a refresh, not a competing overwrite.
+The issue-specific proposal at `content/drafts/archive/issue-994-second-brain/proposal.md` records that decision as a **zero named-field delta** against the existing package. It is a refresh, not a competing overwrite.
 
 ---
 

@@ -3,7 +3,7 @@
 > **Closeout successor (2026-09-20):**
 > [`issue-994-second-brain-diagnosis-20260920.md`](issue-994-second-brain-diagnosis-20260920.md)
 > is the in-repo packet that closes the #994 preparation issue. The retain
-> proposal is [`content/drafts/issue-994-second-brain/proposal.md`](../../../content/drafts/issue-994-second-brain/proposal.md).
+> proposal is [`content/drafts/archive/issue-994-second-brain/proposal.md`](../../../content/drafts/archive/issue-994-second-brain/proposal.md).
 > This file remains the last live-HTML / public-REST readback. Its
 > "Draft PR only" ownership line is superseded.
 

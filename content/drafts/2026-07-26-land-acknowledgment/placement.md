@@ -24,13 +24,13 @@
 
 Source pack (historical): `content/source-packs/content-architecture-2026/about-bio-payload-plan-2026-07-08.md` deferred About-body rewrite.
 
-Sibling draft (active): `content/drafts/2026-07-26-about-bio-payload/land-acknowledgment.md` reaches the same verdict: footer is primary sitewide home; About-body O6 is optional values reinforcement, not a second system. O6 placement: **after Receipts / origin beat, before CTA**. Default first #290 write: **skip O6**.
+Sibling draft (active): `content/drafts/archive/2026-07-26-about-bio-payload/land-acknowledgment.md` reaches the same verdict: footer is primary sitewide home; About-body O6 is optional values reinforcement, not a second system. O6 placement: **after Receipts / origin beat, before CTA**. Default first #290 write: **skip O6**.
 
 This #22 packet owns footer tone options + WCAG/nation-link notes. It does not replace #290's About payload plan. If both packages propose About copy, prefer one KK-approved module (O6 or Option C), not both.
 
 ## Coordination with #418
 
-`content/drafts/2026-07-26-about-page/` (branch `cursor/418-about-page-draft-f196`) owns About CSS/grid and "public trail" copy. Land acknowledgment is **not** in that payload. Leave it out.
+`content/drafts/archive/2026-07-26-about-page/` (branch `cursor/418-about-page-draft-f196`) owns About CSS/grid and "public trail" copy. Land acknowledgment is **not** in that payload. Leave it out.
 
 If KK later wants Option C / O6 on About:
 
@@ -48,8 +48,8 @@ If KK later wants Option C / O6 on About:
 
 ## Anti-conflict checklist
 
-- [ ] No edits to `content/drafts/2026-07-26-about-page/` from this issue
-- [ ] No competing rewrite of `content/drafts/2026-07-26-about-bio-payload/` O6 from this issue (reference it; do not fork)
+- [ ] No edits to `content/drafts/archive/2026-07-26-about-page/` from this issue
+- [ ] No competing rewrite of `content/drafts/archive/2026-07-26-about-bio-payload/` O6 from this issue (reference it; do not fork)
 - [ ] No About body land module in the same PR as #418 unify
 - [ ] No live WP write from this draft package
 - [ ] Theme footer change lands in a Track B commit if/when approved

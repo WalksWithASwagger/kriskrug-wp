@@ -239,7 +239,7 @@ Only documented or named URLs. `reported_crawl_date` is the source document's da
 |---|---|---|
 | #274 | Sitemap submit/readback, robots handoff, retained-primary crawl | Quotes the 1,021 receipt. Does not resubmit |
 | #331 | Archive sitemap drop + `noindex,follow` | Rechecked class reps. Does not reopen allowlists or add archive canonicals |
-| #996 | Five unindexed primaries; handed `/page/2/` here | Does not edit `content/drafts/issue-996-indexing-recovery/` |
+| #996 | Five unindexed primaries; handed `/page/2/` here | Does not edit `content/drafts/archive/issue-996-indexing-recovery/` |
 | #994 / #339 | AI Second Brain packet | Untouched |
 | #995 | `/events/` title + description snippet | Untouched |
 | #402 | Growth / authority hubs | Untouched |
@@ -275,4 +275,4 @@ No `.env` file was read or printed. Authenticated WordPress REST was not availab
 
 `fixes/issue-997-homepage-paged-canonical.php` is prep only. It is not a live apply.
 
-THINGS THIS PACKET DID NOT TOUCH: `content/drafts/issue-996-indexing-recovery/`, `fixes/issue-995-events-search-snippet.php`, #339 apply packet, #274 / #331 / #994 report files, theme PHP, production snippets.
+THINGS THIS PACKET DID NOT TOUCH: `content/drafts/archive/issue-996-indexing-recovery/`, `fixes/issue-995-events-search-snippet.php`, #339 apply packet, #274 / #331 / #994 report files, theme PHP, production snippets.

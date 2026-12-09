@@ -76,7 +76,7 @@ This is **plausibly deliberate**, not a miss. Two documented constraints point t
 
 Every previously-closed sweep item that was checked is still holding at the values its issue demanded. No new defect appeared in any of the six posts.
 
-One drift note, not a defect: the repo payload at `content/drafts/2026-08-02-emdash-remediation/remediated-body.md` is **ahead of live on two reveal-density sentences**. The live post has all 26 dashes gone and one of the three reveal variations applied (`That is a design choice, not a romance about grit.`). The other two are still in their original form live:
+One drift note, not a defect: the repo payload at `content/drafts/archive/2026-08-02-emdash-remediation/remediated-body.md` is **ahead of live on two reveal-density sentences**. The live post has all 26 dashes gone and one of the three reveal variations applied (`That is a design choice, not a romance about grit.`). The other two are still in their original form live:
 
 - live: `The failure mode is not departure. The failure mode is a province with no serious pathway home.`
   payload: `What kills a region is having no serious pathway home.`
@@ -98,7 +98,7 @@ curl -sS "https://kriskrug.co/wp-json/wp/v2/posts/<ID>?_fields=id,slug,modified,
 python3 -c "import pathlib;print(pathlib.Path('live-12653.html').read_text(encoding='utf-8').count(chr(0x2014)))"
 ```
 
-Quoted evidence in this report writes the em dash as the literal token `{EMDASH}`, matching the convention in `content/drafts/2026-08-02-emdash-remediation/dash-ledger.md`, so that grepping the repo for the character does not hit this file. This file contains zero U+2014 characters.
+Quoted evidence in this report writes the em dash as the literal token `{EMDASH}`, matching the convention in `content/drafts/archive/2026-08-02-emdash-remediation/dash-ledger.md`, so that grepping the repo for the character does not hit this file. This file contains zero U+2014 characters.
 
 ## Proposed follow-up (not filed by this lane)
 

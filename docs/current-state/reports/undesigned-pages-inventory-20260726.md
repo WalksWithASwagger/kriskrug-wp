@@ -3,7 +3,7 @@
 **Captured:** `2026-07-26` (public sitemap + logged-out HTML readback only; **no WP auth writes**).
 **Branch:** `cursor/122-undesigned-pages-f196`
 **Parent:** [#122](https://github.com/WalksWithASwagger/kriskrug-wp/issues/122)
-**Companion priority list:** [`content/drafts/2026-07-26-undesigned-pages/PRIORITY.md`](../../../content/drafts/2026-07-26-undesigned-pages/PRIORITY.md)
+**Companion priority list:** [`content/drafts/archive/2026-07-26-undesigned-pages/PRIORITY.md`](../../../content/drafts/archive/2026-07-26-undesigned-pages/PRIORITY.md)
 
 ## Verdict
 

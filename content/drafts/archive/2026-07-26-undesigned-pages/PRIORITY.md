@@ -1,7 +1,7 @@
 # PRIORITY — Undesigned pages (#122)
 
 **Date:** 2026-07-26  
-**Inventory:** [`docs/current-state/reports/undesigned-pages-inventory-20260726.md`](../../../docs/current-state/reports/undesigned-pages-inventory-20260726.md)  
+**Inventory:** [`docs/current-state/reports/undesigned-pages-inventory-20260726.md`](../../../../docs/current-state/reports/undesigned-pages-inventory-20260726.md)  
 **Constraint:** No live WP writes in this packet. No theme stylesheet rebuild ([#474](https://github.com/WalksWithASwagger/kriskrug-wp/issues/474)+).
 
 ## How to read this
