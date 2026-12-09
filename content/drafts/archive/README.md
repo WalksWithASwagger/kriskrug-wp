@@ -34,6 +34,8 @@ Packages moved out of the active `content/drafts/` queue. **Publishing scripts r
 | `2026-10-04-ai-downtown-eastside` | 2026-12-09 | Shipped. Live as post 12919 since 2026-10-06 (public REST readback 2026-12-09). |
 | `2026-07-24-sponsor-deck` | 2026-12-09 | Shipped. Live as page 12625 at `/sponsor-deck/` (public REST readback 2026-12-09). |
 | `2026-08-01-zero-to-one-voice-rewrite` | 2026-12-09 | Shipped. Applied to live post 12034 on 2026-08-17; snapshot `backup/20260817T050528Z-12034-zero-to-one-612/`. |
+| `wp-draft-10594-post-10594` | 2026-12-09 | Shipped. May polish capture for post 10594 (`make-culture-not-content`), live since 2026-05-16. |
+| `wp-draft-11178-post-11178` | 2026-12-09 | Shipped. May polish capture for post 11178 (`your-taste-is-your-moat`), live since 2026-05-15. |
 | `2026-05-21-the-75-percent-rule-ai-art-adjacent-work` | 2026-12-09 | Superseded, never published. Folded into the STORYHIVE companion post 12327 (see its `SUPERSEDED.md`). |
 | `2026-09-09-fv-ai-launch` | 2026-12-09 | Superseded. The package marked itself an archived duplicate on 2026-08-22; the live packet is kept elsewhere. |
 | `2026-07-24-seo-425-deploy` | 2026-12-09 | Moved here from the old `content/drafts/_archived-2026-07-31/` folder so there is one archive. |

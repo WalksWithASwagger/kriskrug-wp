@@ -154,7 +154,7 @@
       "reason": "Grandfathered pre-gate draft. Page copy, not yet applied."
     },
     {
-      "path": "content/drafts/wp-draft-10594-post-10594/post-body.html",
+      "path": "content/drafts/archive/wp-draft-10594-post-10594/post-body.html",
       "sha256": "65fb7f00c68905937555d6b4b2d36dfa681a99a8c5c027992fb64fa334a3218f",
       "rules": [
         "em-dash"
@@ -163,7 +163,7 @@
       "reason": "Snapshot of an existing WordPress draft, pulled down verbatim. Editing it here would desync it from the live draft it mirrors."
     },
     {
-      "path": "content/drafts/wp-draft-11178-post-11178/post-body.html",
+      "path": "content/drafts/archive/wp-draft-11178-post-11178/post-body.html",
       "sha256": "e1b14c5346cc5d7a0fe1b73da2460728d8af792d517310c48ee163fba261f3bf",
       "rules": [
         "em-dash"

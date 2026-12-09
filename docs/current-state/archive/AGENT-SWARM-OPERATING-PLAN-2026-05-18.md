@@ -53,8 +53,8 @@ Four recent posts from the previous publishing push are already live:
 |---|---:|---|---|
 | `Calling Us All In` | 11765 | live | `content/drafts/archive/2026-05-14-calling-us-all-in/` |
 | `Web Summit Vancouver 2026` | 11826 | live restored/recreated | `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/` |
-| `Your Taste Is Your Moat` | 11178 | live, enriched | `content/drafts/wp-draft-11178-post-11178/` |
-| `Make Culture, Not Content` | 10594 | live, enriched | `content/drafts/wp-draft-10594-post-10594/` |
+| `Your Taste Is Your Moat` | 11178 | live, enriched | `content/drafts/archive/wp-draft-11178-post-11178/` |
+| `Make Culture, Not Content` | 10594 | live, enriched | `content/drafts/archive/wp-draft-10594-post-10594/` |
 
 Authenticated WordPress REST counts normalized on 2026-05-25 show:
 

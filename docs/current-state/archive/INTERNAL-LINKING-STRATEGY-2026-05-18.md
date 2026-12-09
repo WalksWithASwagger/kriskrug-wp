@@ -58,8 +58,8 @@ Local evidence:
   - `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/internal-links.md`
   - `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/internal-links.md`
   - `content/drafts/2026-05-06-comox-valley-ai-is-becoming-its-own-thing/internal-links.md`
-  - `content/drafts/wp-draft-11178-post-11178/links.txt`
-  - `content/drafts/wp-draft-10594-post-10594/links.txt`
+  - `content/drafts/archive/wp-draft-11178-post-11178/links.txt`
+  - `content/drafts/archive/wp-draft-10594-post-10594/links.txt`
 
 Not inspected in this pass:
 
