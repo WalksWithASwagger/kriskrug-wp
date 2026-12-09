@@ -20,7 +20,77 @@ paths, and does not add descriptions beyond the PR title.
 
 ## [Unreleased]
 
-See [pull requests merged since November 20](https://github.com/WalksWithASwagger/kriskrug-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2026-11-20) for the current window.
+See [pull requests merged since December 9](https://github.com/WalksWithASwagger/kriskrug-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2026-12-09) for the current window.
+
+## [2026-11-20 to 2026-12-08]
+
+50 merged PRs. Merge dates are UTC. Content merges record repo payloads;
+whether a change is live depends on its own release receipt.
+
+### Content
+
+- Add Dock Line photo credit and Neon Gods film coverage (#1409)
+- Rewrite The Cotton Underwear Problem as one page (#1412)
+- Preserve approved public bio and executive CV (#1411)
+- Add Carly Steiman’s account and U4 photo credit (#1401)
+- Prepare character-loss repair and SEO meta follow-up packets (#1403)
+- Prepare Vancouver Speaking page draft (#1389)
+- Link Village of Lovers keynote recording (#1395)
+- Prepare The Cotton Underwear Problem for review (#1387)
+- Prepare the Atono workshop appearance and blog draft (#1396)
+- Fix canonical spellings, heading hygiene, and SEO meta cleanup packet (#1368)
+- Add Instagram credit and Vancity Lookout follow-up links (#1356)
+- Improve citation paths for the public compute guide (#1377)
+- Draft The Data Centre Has a Street Address (#1362)
+- Record the data-centre reading guide redesign (applied 2026-11-24) (#1360)
+- Record the AMPA magazines webinar as delivered on the Events catalog (#1359)
+- Record the Council appearance and November opening talk (#1349)
+- Reconcile the Work payload with its published page (#1347)
+- Refresh the Gorgeous Ghost making-of and media (#1341)
+- Add Nordic Defence Sector photography credit to Publications (#1339)
+- Add seven October and November clippings to Publications (#1338)
+- Add Sitka Media’s November 18 council report to Press clippings (#1337)
+
+### Theme
+
+- Bump Aurora to 1.7.6 for the Writing title and arrow fixes (#1405)
+- Honour the Writing page title and store homepage arrows safely (#1404)
+- Prepare Aurora 1.7.5 with the shipped homepage optimizations (#1399)
+- Link the public compute guide from the footer (#1361)
+- Link Kris Krüg’s public bio to his GitHub profile (#1355)
+- Link the website footer to @kriskrug.co on Bluesky (#1354)
+
+### Publisher and tooling
+
+- Validate serialized WordPress write text (#1384)
+- Require explicit operational flags and report complete GitHub totals (#1345)
+
+### CI and tests
+
+- Bump @wp-playground/cli from 3.1.66 to 3.1.67 in the npm-minor-patch group (#1402)
+- Check voice rules on source-pack page payloads (#1393)
+- Patch Playground development dependencies (#1390)
+- Update ruff requirement from >=0.17.5 to >=0.17.6 (#1366)
+- Update pyyaml requirement from >=6.0.3 to >=6.0.4 (#1364)
+- Update pyyaml requirement from >=6.0.3 to >=6.0.4 in /scripts/notion-to-wp (#1365)
+- Bump @wp-playground/cli from 3.1.65 to 3.1.66 in the npm-minor-patch group (#1367)
+- Bump github/codeql-action/upload-sarif from 4.39.3 to 4.39.5 in the actions-minor-patch group (#1363)
+- Bump the npm-minor-patch group with 2 updates (#1343)
+- Update ruff requirement from >=0.17.4 to >=0.17.5 (#1342)
+
+### Docs and ops
+
+- Archive finished closeouts, superseded plans and era-1 docs (#1408)
+- Record the December 4 audit, live repairs and Aurora 1.7.6 release (#1407)
+- Record the Aurora 1.7.6 release in the deploy ledger (#1406)
+- Clarify publisher Latin folding limits (#1383)
+- Stamp verified-facts restatements (double-audit fix) (#1358)
+- Agent files: principle-level cleanup (#1357)
+- Introduce kriskrug.co through its theme and publisher (#1353)
+- Record the November 20 Events publication (#1351)
+- Record the verified zero-queue closeout (#1350)
+- Reconcile the roadmap, Events sweep and tool references (#1348)
+- Align the startup baseline with WordPress 7.0.9 (#1346)
 
 ## [2026-11-13 to 2026-11-19]
 

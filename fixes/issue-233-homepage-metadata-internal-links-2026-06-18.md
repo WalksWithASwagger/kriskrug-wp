@@ -17,7 +17,7 @@ REST payloads.
 | Homepage metadata | `content/source-packs/keynotes-2026/wp-payloads/page-meta.json` | Canonical repo payload already contains the tightened homepage title and description for review. |
 | Meta description context | `fixes/issue-36-meta-descriptions.md` | Jetpack is the existing metadata owner; do not introduce Yoast, Rank Math, SEOPress, Code Snippets, or a second generator for this pass. |
 | Search Console handoff | `fixes/issue-198-search-console-striking-distance-links-2026-06-18.md` | June 17 query clusters were `you cant drink data`, `david zabowski nerdwallet mobile engineering`, and `lord of the rings drinking game`. |
-| Article target | `content/drafts/2026-05-23-you-cant-drink-data/` | Local draft package has SEO metadata and post-publish internal-link notes. |
+| Article target | `content/drafts/archive/2026-05-23-you-cant-drink-data/` | Local draft package has SEO metadata and post-publish internal-link notes. |
 
 ## Review-Ready Homepage Metadata
 
@@ -35,7 +35,7 @@ not the visible WordPress page title.
 
 | Query cluster | Disposition | Next safe action |
 |---|---|---|
-| `you cant drink data` | Use `content/drafts/2026-05-23-you-cant-drink-data/` as the target. | After the article and companion protest posts are live, add contextual backlinks from the two companion posts and one relevant homepage/About/hub surface if the surrounding copy fits. |
+| `you cant drink data` | Use `content/drafts/archive/2026-05-23-you-cant-drink-data/` as the target. | After the article and companion protest posts are live, add contextual backlinks from the two companion posts and one relevant homepage/About/hub surface if the surrounding copy fits. |
 | `david zabowski nerdwallet mobile engineering` | No repo-local KrisKrug.co target found in the existing handoff. | Do not create or link anything until the target is confirmed as an existing page, quote, testimonial, media mention, or irrelevant people-search artifact. |
 | `lord of the rings drinking game` | Park as legacy/low-strategy traffic. | Ignore unless KK confirms an entertainment/archive business reason to refresh, redirect, or noindex it. |
 

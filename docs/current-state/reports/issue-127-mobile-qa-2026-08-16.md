@@ -132,7 +132,7 @@ Left on disk (gitignored / tmp, delete whenever):
 
 Extra 480/768 and about/speaking/contact/proof screenshots were captured for inspection, then deleted. Total remaining ~3.3M PNG + JSON.
 
-`docs/current-state/AURORA-MOBILE-QA-127.md` is the old undated test plan (≤700px pills, 12-breakpoint list). It is superseded by this report.
+`docs/current-state/archive/AURORA-MOBILE-QA-127.md` is the old undated test plan (≤700px pills, 12-breakpoint list). It is superseded by this report.
 
 ## Recommendation
 

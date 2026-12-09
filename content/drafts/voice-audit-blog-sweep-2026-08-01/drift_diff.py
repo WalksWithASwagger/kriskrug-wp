@@ -17,7 +17,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DRAFT = Path(
-    "/Users/kk/Code/kriskrug-wp/content/drafts/2026-07-07-the-cheer-is-a-cap-table/post.md"
+    "/Users/kk/Code/kriskrug-wp/content/drafts/archive/2026-07-07-the-cheer-is-a-cap-table/post.md"
 )
 LIVE = HERE / "snapshots" / "2026-07-10-the-cheer-is-a-cap-table.txt"
 

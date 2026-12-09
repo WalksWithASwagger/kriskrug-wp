@@ -3,7 +3,7 @@
 **Track:** A - Content + SEO
 **Status:** repo-only migration packet; no live WordPress write
 **Manifest:** `fixes/issue-353-body-h1-migration-2026-07-13.json`
-**Tool:** `scripts/body_h1_migration.py`
+**Tool:** `scripts/body_h1_migration.py` (deleted 2026-12-08 after #353 closed; recover it from git history)
 
 ## Decision
 

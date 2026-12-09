@@ -57,7 +57,7 @@ Public REST `GET /wp-json/wp/v2/posts/12034?_fields=id,slug,modified,title,conte
 | First-person openers | `I opened the doors` = **false** on the cache-busted page |
 | Figures | `130 paid members` × 2; `cost just $240 annually`; Individual `$340/year`; closer `300 paid members` |
 
-Repo payload (merged, not live): `content/drafts/2026-08-01-zero-to-one-voice-rewrite/` from [PR #803](https://github.com/WalksWithASwagger/kriskrug-wp/pull/803) (supersedes draft-only [PR #667](https://github.com/WalksWithASwagger/kriskrug-wp/pull/667)). `rg -n "Krüg stated|As Krüg|serves as CTO"` on `proposed-content-raw.html` is the apply gate. Apply runbook: `APPLY-RUNBOOK.md`. Identity gate: ID 12034 + that slug. **KK comment-approval on #612 is still required. This lane did not PATCH.**
+Repo payload (merged, not live): `content/drafts/archive/2026-08-01-zero-to-one-voice-rewrite/` from [PR #803](https://github.com/WalksWithASwagger/kriskrug-wp/pull/803) (supersedes draft-only [PR #667](https://github.com/WalksWithASwagger/kriskrug-wp/pull/667)). `rg -n "Krüg stated|As Krüg|serves as CTO"` on `proposed-content-raw.html` is the apply gate. Apply runbook: `APPLY-RUNBOOK.md`. Identity gate: ID 12034 + that slug. **KK comment-approval on #612 is still required. This lane did not PATCH.**
 
 ---
 

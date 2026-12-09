@@ -27,7 +27,7 @@ Written to de-confuse the parallel agents (Aurora theme, WP7 ops) and let KK reg
 ## ⚠️ Coordination flags for the Aurora agent
 1. **Homepage reveal is broken in-theme** (`[[homepage-reveal-safety-net]]`): GSAP/ScrollTrigger scroll-reveal sets content `opacity:0` and never reveals (reduced-motion OFF → universal blank). My Customizer safety net force-shows it but **disables the entrance animation site-wide**. **Please implement a visible-by-default reveal in-theme** (self-host GSAP or use IntersectionObserver/`animation-timeline`), then **remove my safety net** from Additional CSS.
 2. **Full front-end audit:** `docs/current-state/AURORA-FRONTEND-AUDIT-2026-05-23.md` (harsh, prioritized: reveal bug, CDN-gating fragility, missing `:focus-visible`, underused neon/gradient system, thin micro-interactions).
-3. **Template content handoff:** `docs/current-state/AURORA-TEMPLATE-CONTENT-HANDOFF.md` — copy-ready Home/Work/Speaking content (new roster, RAP card, Indigenomics-as-past) to paste into the FSE templates.
+3. **Template content handoff:** `docs/current-state/archive/AURORA-TEMPLATE-CONTENT-HANDOFF.md` — copy-ready Home/Work/Speaking content (new roster, RAP card, Indigenomics-as-past) to paste into the FSE templates.
 4. **Pagely cache** (`[[pagely-page-cache-purge]]`): REST edits don't auto-purge; verify public renders logged-out.
 
 ## Open / next (for the regroup)

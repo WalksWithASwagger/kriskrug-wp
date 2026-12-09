@@ -58,10 +58,13 @@ __pycache__/
 
 # raw photo originals (working only, do not commit)
 content/drafts/2026-05-23-you-cant-drink-data/photos-raw/
+content/drafts/archive/2026-05-23-you-cant-drink-data/photos-raw/
 content/drafts/2026-05-23-you-cant-drink-data/contact-sheets/
+content/drafts/archive/2026-05-23-you-cant-drink-data/contact-sheets/
 
 # downloaded image working copies (re-fetched by the publish script; live in WP media after publish)
 content/drafts/2026-06-28-keep-the-machine-strange/img/
+content/drafts/archive/2026-06-28-keep-the-machine-strange/img/
 
 # lightbox backfill rollback manifests (large, operational; keep on disk, not in git)
 scripts/notion-to-wp/backfill-rollback*.jsonl

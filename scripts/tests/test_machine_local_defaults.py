@@ -27,7 +27,6 @@ class MachineLocalDefaultsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.gsc_audit = load_script("gsc_404_audit", "gsc-404-audit.py")
-        cls.og_deploy = load_script("og_snippet_deploy", "og_snippet_deploy.py")
 
     def test_gsc_audit_requires_explicit_csv(self):
         with contextlib.redirect_stderr(io.StringIO()):
@@ -49,12 +48,6 @@ class MachineLocalDefaultsTests(unittest.TestCase):
 
         self.assertEqual(result, 0)
         self.assertIn("URLs audited: 1", output.getvalue())
-
-    def test_og_deploy_env_path_is_repo_relative(self):
-        self.assertEqual(
-            self.og_deploy.ENV_PATH,
-            ROOT / "scripts" / "notion-to-wp" / ".env",
-        )
 
 
 if __name__ == "__main__":

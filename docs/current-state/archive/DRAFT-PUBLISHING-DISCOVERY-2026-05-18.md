@@ -33,9 +33,9 @@ All commands used `--dry-run` and only wrote local files under `content/drafts/`
 
 | Draft pack | Notion source | Blocks | Images | Notes |
 |---|---|---:|---:|---|
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/` | `35ec6f799a33809a8a6ef6507b8e7b0a` | 121 | 6 | Strongest publish candidate. Auto-linked 3 terms. Category currently falls to `Misc` because connector has no `Feature` mapping. One generated alt string includes HTML and should be hand-edited before publish. |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/` | `35ec6f799a33809a8a6ef6507b8e7b0a` | 121 | 6 | Strongest publish candidate. Auto-linked 3 terms. Category currently falls to `Misc` because connector has no `Feature` mapping. One generated alt string includes HTML and should be hand-edited before publish. |
 | `content/drafts/2026-05-06-comox-valley-ai-is-becoming-its-own-thing/` | `d2c709d563934053934bf63de4dbd47a` | 110 | 0 | No images in source. Auto-linked 4 terms. Excerpt/meta currently uses a draft-status callout and must be replaced before publish. |
-| `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | `344c6f799a33806087b0cb917682912a` | 83 | 13 | Image-heavy RAP pack. Auto-linked 1 term. Excerpt/meta currently uses the byline, not the article pitch; needs manual replacement before publish. |
+| `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | `344c6f799a33806087b0cb917682912a` | 83 | 13 | Image-heavy RAP pack. Auto-linked 1 term. Excerpt/meta currently uses the byline, not the article pitch; needs manual replacement before publish. |
 
 Generated files in each pack:
 

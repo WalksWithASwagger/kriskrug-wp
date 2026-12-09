@@ -5,16 +5,16 @@ live WordPress, no outbound HTTP from the listed tools.**
 **Issue:** [#1069](https://github.com/WalksWithASwagger/kriskrug-wp/issues/1069)
 **Measured:** 2026-09-21 against `origin/main` `a333fe8`
 **Lane:** Track A docs. Wave 5 leftover `verify-with-human` rows C12–C15, C18,
-and D19 from [`docs/audits/stale-2026-09-21.md`](../../audits/stale-2026-09-21.md).
+and D19 from [`docs/archive/audits/stale-2026-09-21.md`](../../archive/audits/stale-2026-09-21.md).
 
 #1069 forbids deleting, moving, executing against production, or modifying any
 listed artifact. This report names a recommended retain / archive / retire
 disposition. It does not carry it out. KK approval is required before any
 later archive, retire, or authenticated run.
 
-Parent scouts: Wave 1 [`stale-2026-09-21.md`](../../audits/stale-2026-09-21.md),
-Wave 3 [`stale-2026-09-22.md`](../../audits/stale-2026-09-22.md), Wave 5
-[`stale-2026-09-23.md`](../../audits/stale-2026-09-23.md). Wave 5 left these
+Parent scouts: Wave 1 [`stale-2026-09-21.md`](../../archive/audits/stale-2026-09-21.md),
+Wave 3 [`stale-2026-09-22.md`](../../archive/audits/stale-2026-09-22.md), Wave 5
+[`stale-2026-09-23.md`](../../archive/audits/stale-2026-09-23.md). Wave 5 left these
 six paths on purpose until a human named them. This pack is that naming
 evidence, not the cleanup.
 
@@ -50,7 +50,7 @@ the fix packet.” That was incomplete. The correction is in §2.
 | C14 | `scripts/update_wp_draft_categories.py` | Authenticated WP writer (`--apply`) | none | no | landed in `#579` | **Retain** as unused recovery helper | To retire **or** to `--apply` |
 | C15 | `scripts/verify_wp_draft.py` | Authenticated WP reader (GET only) | none | no | theme comment in `inc/seo-meta-rest.php` (`#661`) | **Retain** as unused recovery helper | To retire; running it is still an authenticated live read |
 | C18 | `scripts/body_h1_migration.py` | Authenticated reader + guarded writer | 16 + 2 writer-safety tests | no | `#353` closed; apply receipt `content/drafts/2026-07-24-issue-353-apply.json` | **Retain** spent apply helper (same shape as C01–C08) | To archive or to replay any target |
-| D19 | `docs/current-state/AURORA-MOBILE-QA-127.md` | Superseded test plan | n/a | n/a | `#127` closed; [`issue-127-mobile-qa-2026-08-16.md`](issue-127-mobile-qa-2026-08-16.md) | **Archive** (move, do not delete) after KK | To move off the current-state top level |
+| D19 | `docs/current-state/archive/AURORA-MOBILE-QA-127.md` | Superseded test plan | n/a | n/a | `#127` closed; [`issue-127-mobile-qa-2026-08-16.md`](issue-127-mobile-qa-2026-08-16.md) | **Archive** (move, do not delete) after KK | To move off the current-state top level |
 
 No listed artifact has a zero-importer **and** issue-authorized delete. C14 is
 the only Python helper with no importer and no test, and #1069 still forbids
@@ -147,7 +147,7 @@ missed dedicated unit tests that `make test` already discovers under
 | Disposition | **Retain** in place as a spent apply helper, same ruling Wave 1 gave C01–C08: keep restore tests until KK says archive. Preferred later action is `scripts/archive/` plus a “spent; rollback only” banner — not delete, not replay. |
 | KK | Required to archive or to run `audit` / `plan` / `apply` against production. This session did not. |
 
-### D19 — `docs/current-state/AURORA-MOBILE-QA-127.md`
+### D19 — `docs/current-state/archive/AURORA-MOBILE-QA-127.md`
 
 | Field | Evidence |
 |---|---|

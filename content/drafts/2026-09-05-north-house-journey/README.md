@@ -16,8 +16,8 @@ owns the north star, roadmap, non-goals and milestone acceptance criteria.
   `height:auto` so sizing works without theme JavaScript. Existing CSS and proof
   cards are unchanged.
 
-Copy comes from the [published recap package](../2026-09-02-north-house-show-and-tell/STATUS.md)
-and its [editorial rulings](../2026-09-02-north-house-show-and-tell/publish-gate.md).
+Copy comes from the [published recap package](../archive/2026-09-02-north-house-show-and-tell/STATUS.md)
+and its [editorial rulings](../archive/2026-09-02-north-house-show-and-tell/publish-gate.md).
 Photo 12742 is the existing 1152 x 1536 original, with approved alt text, natural
 aspect ratio, and no invented photographer credit. No new outcome or testimonial.
 
@@ -46,6 +46,8 @@ preview, retaining server-added author content and existing links. This does not
 prove WordPress filters, public caches or post-deployment behavior.
 
 ## Prepare and check (no WordPress writes)
+
+> **Tools removed 2026-12-08.** #978 closed on 2026-09-08 and these patches are applied. `apply_north_house_journey.py`, `preview_north_house_journey.py`, their unit test and `north_house_journey_browser.cjs` were deleted with KK's approval. The commands below are a record; recover the scripts from git history before re-running anything.
 
 Use the existing Python environment. In a worktree, point `PYTHON` at the original
 checkout's venv rather than installing another copy. Resolve secrets from the

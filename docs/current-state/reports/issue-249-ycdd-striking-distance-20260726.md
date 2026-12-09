@@ -3,7 +3,7 @@
 **Captured:** `2026-07-26T20:35:08Z`  
 **Mode:** public HTML + public REST only. No WordPress writes. No Search Console API. No GA4.  
 **Branch intent:** `docs(#249)` measurement + recommendation handoff.  
-**Refs:** #249, #233; `fixes/issue-233-homepage-metadata-internal-links-2026-06-18.md`; `fixes/issue-198-search-console-striking-distance-links-2026-06-18.md`; `fixes/issue-249-you-cant-drink-data-seo-handoff-2026-07-12.md` (PR #330, merged); `content/drafts/2026-05-23-you-cant-drink-data/internal-links.md`.
+**Refs:** #249, #233; `fixes/issue-233-homepage-metadata-internal-links-2026-06-18.md`; `fixes/issue-198-search-console-striking-distance-links-2026-06-18.md`; `fixes/issue-249-you-cant-drink-data-seo-handoff-2026-07-12.md` (PR #330, merged); `content/drafts/archive/2026-05-23-you-cant-drink-data/internal-links.md`.
 
 ## Verdict
 

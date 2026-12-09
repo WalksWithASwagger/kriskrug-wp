@@ -38,7 +38,7 @@ _CONTENT_ROOT = pathlib.Path(
     )
 ).expanduser()
 SRC = _CONTENT_ROOT / "content" / "articles" / "kris-krug-thought-leadership" / "25-data-center-protest-signs"
-STAGE = REPO_ROOT / "content" / "drafts" / "2026-05-23-data-center-protest-signs"
+STAGE = REPO_ROOT / "content" / "drafts" / "archive" / "2026-05-23-data-center-protest-signs"
 FLAGS = parse_publish_argv()
 EXECUTE = FLAGS.execute
 # Default category declared in publisher-ids.json. Override with --category-id N.

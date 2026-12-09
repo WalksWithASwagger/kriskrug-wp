@@ -7,7 +7,7 @@
     "pull quote, or a pre-gate file whose remediation is owned by another issue.",
     "If you are writing *about* an em dash rather than shipping one, do not use a",
     "waiver at all: write the character as the token {EMDASH}, the convention set",
-    "by content/drafts/2026-08-02-emdash-remediation/dash-ledger.md.",
+    "by content/drafts/archive/2026-08-02-emdash-remediation/dash-ledger.md.",
     "",
     "Every waiver is pinned to the exact SHA-256 of the grandfathered file. Any",
     "edit invalidates the waiver, so new hits fail. Removing all hits passes even",
@@ -19,7 +19,7 @@
   ],
   "waivers": [
     {
-      "path": "content/drafts/2026-07-26-client-logo-soup/copy.md",
+      "path": "content/drafts/archive/2026-07-26-client-logo-soup/copy.md",
       "sha256": "6fcd2d521bb9cc6b6c114b9d475a2753f93044a719055ab4a19bdd46394a103f",
       "rules": [
         "slop:delve"
@@ -28,16 +28,16 @@
       "reason": "Names the banned words in a do-not-use list ('Em dashes, \"delve\", \"landscape\", \"robust\", \"leverage\"'). Quoting the lexicon is the point of the line."
     },
     {
-      "path": "content/drafts/2026-07-31-ai-lands-inside-every-profession/post.md",
+      "path": "content/drafts/archive/2026-07-31-ai-lands-inside-every-profession/post.md",
       "sha256": "21ef80431dc87d96fa4f522224f59fc41e30e236dec0a416f4c8b87a47d0e4b8",
       "rules": [
         "em-dash"
       ],
       "issue": "#603",
-      "reason": "Pre-remediation source for post 12653. The corrected body lives in content/drafts/2026-08-02-emdash-remediation/remediated-body.md; this file is kept as the before-state of record."
+      "reason": "Pre-remediation source for post 12653. The corrected body lives in content/drafts/archive/2026-08-02-emdash-remediation/remediated-body.md; this file is kept as the before-state of record."
     },
     {
-      "path": "content/drafts/2026-07-31-ai-lands-inside-every-profession/post.html",
+      "path": "content/drafts/archive/2026-07-31-ai-lands-inside-every-profession/post.html",
       "sha256": "8de47a738fc0cb27acb12c13801ed94730dda72cce845640d264665eca753e65",
       "rules": [
         "em-dash"
@@ -46,7 +46,7 @@
       "reason": "Pre-remediation source for post 12653. See the .md sibling."
     },
     {
-      "path": "content/drafts/2026-05-23-data-center-protest-signs/post.md",
+      "path": "content/drafts/archive/2026-05-23-data-center-protest-signs/post.md",
       "sha256": "e029e09f37869ac1fa0ba66244076b60af75bfece102e6881111a615043ea136",
       "rules": [
         "em-dash"
@@ -118,7 +118,7 @@
       "reason": "Grandfathered pre-gate draft, single instance. See the .md sibling."
     },
     {
-      "path": "content/drafts/2026-07-24-accessibility-statement/post.md",
+      "path": "content/drafts/archive/2026-07-24-accessibility-statement/post.md",
       "sha256": "eaf5b8370399aba6871c77e541aa1e9e49ffd51908bf63e36a920710a47b331f",
       "rules": [
         "em-dash"
@@ -127,7 +127,7 @@
       "reason": "Grandfathered pre-gate draft. Superseded by the 2026-07-25 revision and kept for provenance."
     },
     {
-      "path": "content/drafts/2026-07-25-accessibility-statement/post.md",
+      "path": "content/drafts/archive/2026-07-25-accessibility-statement/post.md",
       "sha256": "8a70b773282732863764e873cd67e1be4e4c7ca533204d2f149090e8609e2402",
       "rules": [
         "em-dash"
@@ -136,7 +136,7 @@
       "reason": "Grandfathered pre-gate draft, still awaiting KK copy approval. Fix the dashes in the same pass that fills the [KK: ...] placeholders."
     },
     {
-      "path": "content/drafts/2026-07-24-sponsor-deck/post.html",
+      "path": "content/drafts/archive/2026-07-24-sponsor-deck/post.html",
       "sha256": "48c4b82de55e93ca4f2be388ff9650ba6030daacd78596badaf665eaa5f89ded",
       "rules": [
         "em-dash"
@@ -154,7 +154,7 @@
       "reason": "Grandfathered pre-gate draft. Page copy, not yet applied."
     },
     {
-      "path": "content/drafts/wp-draft-10594-post-10594/post-body.html",
+      "path": "content/drafts/archive/wp-draft-10594-post-10594/post-body.html",
       "sha256": "65fb7f00c68905937555d6b4b2d36dfa681a99a8c5c027992fb64fa334a3218f",
       "rules": [
         "em-dash"
@@ -163,7 +163,7 @@
       "reason": "Snapshot of an existing WordPress draft, pulled down verbatim. Editing it here would desync it from the live draft it mirrors."
     },
     {
-      "path": "content/drafts/wp-draft-11178-post-11178/post-body.html",
+      "path": "content/drafts/archive/wp-draft-11178-post-11178/post-body.html",
       "sha256": "e1b14c5346cc5d7a0fe1b73da2460728d8af792d517310c48ee163fba261f3bf",
       "rules": [
         "em-dash"

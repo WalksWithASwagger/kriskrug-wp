@@ -4,8 +4,8 @@ Track A draft only. No live WordPress write. No theme publish from this packet.
 
 **Issue:** [#22](https://github.com/WalksWithASwagger/kriskrug-wp/issues/22)  
 **Related (coordinate, do not conflict):**
-- [#290](https://github.com/WalksWithASwagger/kriskrug-wp/issues/290) About/bio payload: `content/drafts/2026-07-26-about-bio-payload/` (esp. `land-acknowledgment.md` + O6 snippet)
-- [#418](https://github.com/WalksWithASwagger/kriskrug-wp/issues/418) About page unify: `content/drafts/2026-07-26-about-page/` on branch `cursor/418-about-page-draft-f196`
+- [#290](https://github.com/WalksWithASwagger/kriskrug-wp/issues/290) About/bio payload: `content/drafts/archive/2026-07-26-about-bio-payload/` (esp. `land-acknowledgment.md` + O6 snippet)
+- [#418](https://github.com/WalksWithASwagger/kriskrug-wp/issues/418) About page unify: `content/drafts/archive/2026-07-26-about-page/` on branch `cursor/418-about-page-draft-f196`
 
 ## Verdict for KK
 

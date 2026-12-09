@@ -40,7 +40,7 @@ from wp_blocks import inline, inline_image
 
 SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[1]
-STAGE = REPO_ROOT / "content" / "drafts" / "2026-09-07-breaker-460-ai-election-issue"
+STAGE = REPO_ROOT / "content" / "drafts" / "archive" / "2026-09-07-breaker-460-ai-election-issue"
 IMAGES = STAGE / "images"
 
 MEDIA_RE = re.compile(r"^!\[(.*?)\]\(media:(\d+)\)$")

@@ -4,7 +4,7 @@ Start with the [November 12 roadmap](ROADMAP-2026-11-12.md), then run
 `make doctor` and `make status-readonly`. It records Kris's direction for the
 quarter (paid keynotes first, a monthly KRÜG letter from December, Open Studio
 parked until April), the work delivered on November 12 and the decisions still
-waiting on him. The [November 11 roadmap](ROADMAP-2026-11-11.md), the
+waiting on him. The [November 11 roadmap](archive/ROADMAP-2026-11-11.md), the
 [maintenance report](reports/repo-maintenance-2026-11-11.md) and the
 [same-day follow-through](reports/morning-followthrough-2026-11-11.md) are the
 dated evidence behind it. The November 20 snapshot is the declared drift
@@ -20,7 +20,13 @@ baseline. Earlier snapshots retain their original observations.
 6. [AGENT-RUNTIME-REFERENCE.md](AGENT-RUNTIME-REFERENCE.md), [environment schema](../../.env.schema) and [Varlock rollout](VARLOCK-ROLLOUT-2026-07-16.md): runtime, auth and validation.
 
 The November 20 public smoke observed WordPress 7.0.9. The live Aurora stylesheet
-and fetched `origin/main` both declared version 1.7.3.
+and fetched `origin/main` both declared version 1.7.3. Since then, Aurora 1.7.5
+went live on December 3 (#1400), and 1.7.6 went live on December 5. The
+[December 5 receipt](reports/site-audit-aurora-176-2026-12-05.md) records the
+December 4 audit, its live repairs and what still waits on Kris. Read the
+theme's `CHANGELOG.md` for the deploy ledger.
+The roadmap's [December 8 readback](ROADMAP-2026-11-12.md#december-8-readback) adds a public read of the site,
+the certificate (expires December 26 with no renewal logged yet) and the open queue.
 Do not repeat completed page redesigns, #331's archive policy, the dependency
 security patches or the November 12 audit work listed in the roadmap.
 
@@ -31,6 +37,7 @@ not current promises. Re-run the owning check before relying on them.
 
 | Evidence | What it records |
 |---|---|
+| [December 4 audit and Aurora 1.7.6](reports/site-audit-aurora-176-2026-12-05.md) | Character-loss repairs and SEO meta on nine pages (Dec 4), the `/blog/` title fix released as 1.7.6 (Dec 5), open items for Kris |
 | [October 25 readiness](reports/site-readiness-20261025.md) | The earlier site readiness checkpoint |
 | [Schema #1089](reports/schema-1089-release-2026-10-25.md) | Person/Speaking schema saved and validated |
 | [Sitemap reconciliation](reports/sitemap-1130-reconciliation-2026-10-25.md) | Post/page-only sitemap and archive policy; #331 has since closed |
@@ -42,7 +49,7 @@ not current promises. Re-run the owning check before relying on them.
 | [First-practice preparation](reports/practice-release-preparation-1105-2026-10-25.md) | Prepared #983 packet, not participant evidence or publication approval |
 | [September audit closeout](REPO-HEALTH-REMEDIATION-2026-09-21.md) | Completed repo remediation and remaining external checks |
 
-The [November 4 plan](WORK-PLAN-2026-11-04.md), [September weekly plan](WEEK-PLAN-2026-09-28.md)
+The [November 4 plan](archive/WORK-PLAN-2026-11-04.md), [September weekly plan](archive/WEEK-PLAN-2026-09-28.md)
 and [July master plan](MASTER-PLAN-2026-07-30.md) are historical planning context.
 May–June plans live under [archive/](archive/).
 
@@ -76,21 +83,21 @@ It authorizes a reviewable proof PR, not a live deployment.
 
 ## One-shot closeouts and handoffs (reference, not the front door)
 
-These are finished or single-issue documents that still sit at top level because a newer doc or an open issue cites them. None of them is a plan you should execute from. Most are July 2026; `AURORA-TEMPLATE-CONTENT-HANDOFF.md` is the outlier at 2026-05-23, and `AURORA-MOBILE-QA-127.md` carries no date at all.
+These are finished or single-issue documents. None of them is a plan you should execute from, and every issue they served is closed. On 2026-12-06 they moved to [archive/](archive/) with `git mv`. The two Revive files stay at top level because the theme's `revive-port.css` cites them. Most are July 2026; `AURORA-TEMPLATE-CONTENT-HANDOFF.md` is the outlier at 2026-05-23, and `AURORA-MOBILE-QA-127.md` carries no date at all.
 
 | File | What it was |
 |---|---|
-| [SESSION-CLOSEOUT-2026-07-24.md](SESSION-CLOSEOUT-2026-07-24.md) | Track A closeout |
-| [AGENT-MERGE-PATH-2026-07-26.md](AGENT-MERGE-PATH-2026-07-26.md) | Historical record of the deleted `agent-safe-merge` workflow; current policy lives in `AGENTS.md` and `CONTRIBUTING.md` |
+| [SESSION-CLOSEOUT-2026-07-24.md](archive/SESSION-CLOSEOUT-2026-07-24.md) | Track A closeout |
+| [AGENT-MERGE-PATH-2026-07-26.md](archive/AGENT-MERGE-PATH-2026-07-26.md) | Historical record of the deleted `agent-safe-merge` workflow; current policy lives in `AGENTS.md` and `CONTRIBUTING.md` |
 | [REVIVE-AURORA-PORT-2026-07-24.md](REVIVE-AURORA-PORT-2026-07-24.md) / [REVIVE-AURORA-REVISIONS-2026-07-24.md](REVIVE-AURORA-REVISIONS-2026-07-24.md) | Revive cream port context |
-| [INTERACTION-STATES-GAP-INVENTORY.md](INTERACTION-STATES-GAP-INVENTORY.md) | First acceptance criterion of #424, dated 2026-07-25 |
-| [AURORA-SEO-TITLES-1.3.40-HANDOFF-2026-07-14.md](AURORA-SEO-TITLES-1.3.40-HANDOFF-2026-07-14.md) | #357 search-title handoff |
-| [WP-AUTH-CLIENT-INVENTORY-2026-07-08.md](WP-AUTH-CLIENT-INVENTORY-2026-07-08.md) | #306 auth client inventory |
-| [AURORA-HOMEPAGE-BC-AI-FUTUREPROOF-2026-07-03.md](AURORA-HOMEPAGE-BC-AI-FUTUREPROOF-2026-07-03.md) | Homepage BC+AI / Futureproof closeout |
-| [AURORA-READABILITY-RESET-CLOSEOUT-2026-07-01.md](AURORA-READABILITY-RESET-CLOSEOUT-2026-07-01.md) | Readability reset, shipped |
-| [PERFORMANCE-RECOVERY-2026-07-01.md](PERFORMANCE-RECOVERY-2026-07-01.md) | Performance closeout |
-| [AURORA-MOBILE-QA-127.md](AURORA-MOBILE-QA-127.md) | #127 mobile QA test plan, **superseded** by [`reports/issue-127-mobile-qa-2026-08-16.md`](reports/issue-127-mobile-qa-2026-08-16.md) |
-| [AURORA-TEMPLATE-CONTENT-HANDOFF.md](AURORA-TEMPLATE-CONTENT-HANDOFF.md) | FSE template copy handoff, dated 2026-05-23 in the body |
+| [INTERACTION-STATES-GAP-INVENTORY.md](archive/INTERACTION-STATES-GAP-INVENTORY.md) | First acceptance criterion of #424, dated 2026-07-25 |
+| [AURORA-SEO-TITLES-1.3.40-HANDOFF-2026-07-14.md](archive/AURORA-SEO-TITLES-1.3.40-HANDOFF-2026-07-14.md) | #357 search-title handoff |
+| [WP-AUTH-CLIENT-INVENTORY-2026-07-08.md](archive/WP-AUTH-CLIENT-INVENTORY-2026-07-08.md) | #306 auth client inventory |
+| [AURORA-HOMEPAGE-BC-AI-FUTUREPROOF-2026-07-03.md](archive/AURORA-HOMEPAGE-BC-AI-FUTUREPROOF-2026-07-03.md) | Homepage BC+AI / Futureproof closeout |
+| [AURORA-READABILITY-RESET-CLOSEOUT-2026-07-01.md](archive/AURORA-READABILITY-RESET-CLOSEOUT-2026-07-01.md) | Readability reset, shipped |
+| [PERFORMANCE-RECOVERY-2026-07-01.md](archive/PERFORMANCE-RECOVERY-2026-07-01.md) | Performance closeout |
+| [AURORA-MOBILE-QA-127.md](archive/AURORA-MOBILE-QA-127.md) | #127 mobile QA test plan, **superseded** by [`reports/issue-127-mobile-qa-2026-08-16.md`](reports/issue-127-mobile-qa-2026-08-16.md) |
+| [AURORA-TEMPLATE-CONTENT-HANDOFF.md](archive/AURORA-TEMPLATE-CONTENT-HANDOFF.md) | FSE template copy handoff, dated 2026-05-23 in the body |
 
 ## Historical, banner-tagged, not the front door
 

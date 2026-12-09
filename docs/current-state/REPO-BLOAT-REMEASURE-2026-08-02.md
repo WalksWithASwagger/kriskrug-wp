@@ -208,10 +208,10 @@ Tracked bytes at HEAD, grouped:
 | Path | Tracked | Files | #369 bucket |
 |---|---:|---:|---|
 | `content/drafts/2026-05-24-human-element-shane-loki-talk/images/` | 18.32 MiB | 7 | C (unpublished / not-found) |
-| `content/drafts/2026-05-23-you-cant-drink-data/photos/gallery/` | 10.26 MiB | 27 | B |
-| `content/drafts/2026-05-23-you-cant-drink-data/photos/best/` | 7.14 MiB | 22 | B |
+| `content/drafts/archive/2026-05-23-you-cant-drink-data/photos/gallery/` | 10.26 MiB | 27 | B |
+| `content/drafts/archive/2026-05-23-you-cant-drink-data/photos/best/` | 7.14 MiB | 22 | B |
 | `content/drafts/2026-07-26-futureproof-festival-announcement/images/` | 4.32 MiB | 6 | none (post-dates the list) |
-| `content/drafts/2026-05-23-you-cant-drink-data/photos/inbody/` | 3.33 MiB | 7 | B |
+| `content/drafts/archive/2026-05-23-you-cant-drink-data/photos/inbody/` | 3.33 MiB | 7 | B |
 | `content/drafts/2026-05-24-how-we-did-it-behind-the-scenes-of-the-sfu-siat-microcredential-project/images/` | 2.75 MiB | 2 | C |
 | `content/drafts/2026-05-25-cotton-underwear-paradox/images/` | 2.22 MiB | 4 | C |
 | six single-file `2026-05-19-*/images/` dirs | 0.99 MiB | 6 | residual |
@@ -280,10 +280,10 @@ The working tree excluding `.git` and `.claude` is 806.5 MiB on disk against 129
 
 | Path | On disk | Ignored by |
 |---|---:|---|
-| `content/drafts/2026-05-23-you-cant-drink-data/photos-raw/` | 560 MiB | `.gitignore:59` |
-| `content/drafts/2026-07-31-both-hands-on-the-power-cord/images/` | 43 MiB | `.gitignore:98` (the new rule, working as intended) |
+| `content/drafts/archive/2026-05-23-you-cant-drink-data/photos-raw/` | 560 MiB | `.gitignore:59` |
+| `content/drafts/archive/2026-07-31-both-hands-on-the-power-cord/images/` | 43 MiB | `.gitignore:98` (the new rule, working as intended) |
 | `scripts/notion-to-wp/.venv/` | 36 MiB | `.gitignore:53` |
-| `content/drafts/2026-05-23-you-cant-drink-data/contact-sheets/` | 20 MiB | `.gitignore:60` |
+| `content/drafts/archive/2026-05-23-you-cant-drink-data/contact-sheets/` | 20 MiB | `.gitignore:60` |
 | `content/drafts/2026-07-24-contact-421/screenshots/` | 6.5 MiB | nested `content/drafts/2026-07-24-contact-421/.gitignore:1` |
 | `.ruff_cache`, `.pytest_cache`, `__pycache__` | ~0.5 MiB | `.gitignore` |
 
@@ -348,16 +348,16 @@ Ten largest individual blobs in `origin/main` history, all PNGs, all already del
 by PR #558 except where noted:
 
 ```
-7.79 MiB  content/drafts/2026-05-13-sovereign-ai-for-whom/images/01-sovereign-ai-for-whom.png
+7.79 MiB  content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/01-sovereign-ai-for-whom.png
 5.97 MiB  content/source-packs/keynotes-2026/verification/screenshots-polish-20260518-123159-scrolled/contact-sheet-full.png   [STILL TRACKED]
-5.27 MiB  content/drafts/2026-05-13-sovereign-ai-for-whom/images/03-sovereign-ai-for-whom.png
-4.21 MiB  content/drafts/2026-05-13-sovereign-ai-for-whom/images/04-sovereign-ai-for-whom.jpg
-3.93 MiB  content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/99-optional-from-intent-to-ship-review-required.png
-3.72 MiB  content/drafts/2026-05-23-data-center-protest-signs/images/03-my-position-yes-also-help.png
-3.66 MiB  content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/04-canonical-skill-routing-dashboard.png
-3.61 MiB  content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/05-skill-dispatch-matrix.png
-3.55 MiB  content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/03-god-skills-invocation-cheat-sheet.png
-3.52 MiB  content/drafts/2026-05-23-data-center-protest-signs/images/06-who-s-a-thirsty-little-data-center.png
+5.27 MiB  content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/03-sovereign-ai-for-whom.png
+4.21 MiB  content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/04-sovereign-ai-for-whom.jpg
+3.93 MiB  content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/99-optional-from-intent-to-ship-review-required.png
+3.72 MiB  content/drafts/archive/2026-05-23-data-center-protest-signs/images/03-my-position-yes-also-help.png
+3.66 MiB  content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/04-canonical-skill-routing-dashboard.png
+3.61 MiB  content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/05-skill-dispatch-matrix.png
+3.55 MiB  content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/03-god-skills-invocation-cheat-sheet.png
+3.52 MiB  content/drafts/archive/2026-05-23-data-center-protest-signs/images/06-who-s-a-thirsty-little-data-center.png
 ```
 
 Sensitivity, for whatever path filter #572 lands on:

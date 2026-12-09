@@ -6,12 +6,12 @@ Scope: local Track A draft polish only. No live WordPress writes, no new public 
 
 Polished the standalone support-post package:
 
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.html`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/seo-meta.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/internal-links.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/alt-text.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/publish-gate.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.html`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/seo-meta.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/internal-links.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/alt-text.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/publish-gate.md`
 
 Updated source-pack routing and status:
 
@@ -31,7 +31,7 @@ Updated source-pack routing and status:
 Command:
 
 ```bash
-rg -o 'https?://[^" )]+' content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.html | sort -u | while read url; do code=$(curl -L -sS -o /dev/null -w '%{http_code}' --max-time 20 "$url" || true); printf '%s %s\n' "$code" "$url"; done
+rg -o 'https?://[^" )]+' content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.html | sort -u | while read url; do code=$(curl -L -sS -o /dev/null -w '%{http_code}' --max-time 20 "$url" || true); printf '%s %s\n' "$code" "$url"; done
 ```
 
 Results:
@@ -61,7 +61,7 @@ Results:
 Command:
 
 ```bash
-rg -n -i 'visa|boarding|passport|hotel|whatsapp|phone|tel:|mailto:|@[A-Za-z0-9._%+-]+\.[A-Za-z]{2,}|778|898|3076|secret_|api[_-]?key|password|nonce|token|sig=' content/drafts/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/media-appearances || true
+rg -n -i 'visa|boarding|passport|hotel|whatsapp|phone|tel:|mailto:|@[A-Za-z0-9._%+-]+\.[A-Za-z]{2,}|778|898|3076|secret_|api[_-]?key|password|nonce|token|sig=' content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/media-appearances || true
 ```
 
 Result: no matches.

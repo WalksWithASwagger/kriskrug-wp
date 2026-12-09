@@ -25,7 +25,7 @@ Use this as the next-session command sheet after the GitHub queue sweep, Track A
 - `docs/current-state/GITHUB-QUEUE-SWEEP-2026-05-18.md` records the branch and PR decisions.
 - `docs/current-state/INTERNAL-LINKING-STRATEGY-2026-05-18.md` prepares issue `#38`.
 - `docs/current-state/TRACK-A-SEO-SOCIAL-PREP-2026-05-18.md` prepares issues `#36` and `#43`.
-- `content/drafts/accessibility-statement-2026-05/README.md` prepares issue `#48`.
+- `content/drafts/archive/accessibility-statement-2026-05/README.md` prepares issue `#48`.
 - `content/drafts/ai-glossary-2026-05/README.md` prepares issue `#44`.
 
 These are prep artifacts only. They do not close the issues because no live WordPress pages or settings were changed.
@@ -104,9 +104,9 @@ Speaking companion drafts were prepared locally on 2026-05-19:
 - `content/drafts/2026-05-19-horizons-ai-models-future-machine-learning/`
 - `content/drafts/2026-05-19-ai-keynote-chaos-creativity-channelnext/`
 - `content/drafts/2026-05-19-dear-ai-bass-coast-brain-stage/`
-- `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/`
+- `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/`
 
-CBC/media appearance sources were collected in `content/source-packs/keynotes-2026/media-appearances/`. The `/podcast-guesting-page-epk/` refresh was deployed and verified on 2026-05-19 after a fresh page snapshot. The standalone appearances roundup was then polished locally as `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/` and verified in `content/source-packs/keynotes-2026/verification/APPEARANCES-ROUNDUP-DRAFT-VERIFICATION-2026-05-19.md`. A private WP draft publisher pass was attempted on 2026-05-19 and stopped before the live write because a fresh full-site backup was unavailable; see `content/source-packs/keynotes-2026/verification/APPEARANCES-ROUNDUP-WP-DRAFT-BLOCKED-2026-05-19.md`. The strict backup gate was retired on 2026-05-22, and private WP draft `11879` was created. Next in that lane: publish/backlink only after KK review and a featured-image decision.
+CBC/media appearance sources were collected in `content/source-packs/keynotes-2026/media-appearances/`. The `/podcast-guesting-page-epk/` refresh was deployed and verified on 2026-05-19 after a fresh page snapshot. The standalone appearances roundup was then polished locally as `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/` and verified in `content/source-packs/keynotes-2026/verification/APPEARANCES-ROUNDUP-DRAFT-VERIFICATION-2026-05-19.md`. A private WP draft publisher pass was attempted on 2026-05-19 and stopped before the live write because a fresh full-site backup was unavailable; see `content/source-packs/keynotes-2026/verification/APPEARANCES-ROUNDUP-WP-DRAFT-BLOCKED-2026-05-19.md`. The strict backup gate was retired on 2026-05-22, and private WP draft `11879` was created. Next in that lane: publish/backlink only after KK review and a featured-image decision.
 
 ### 5. Clean GitHub Backlog Safely
 
