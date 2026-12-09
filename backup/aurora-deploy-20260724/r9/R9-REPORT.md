@@ -14,7 +14,7 @@
 **Source packs:**
 - `content/source-packs/content-architecture-2026/wp-payloads/{speaking,about,work,photography}.html`
 - `content/source-packs/keynotes-2026/wp-payloads/photography.html` (mirror)
-- `content/drafts/2026-07-24-sponsor-deck/post.html`
+- `content/drafts/archive/2026-07-24-sponsor-deck/post.html`
 
 **Verify:**
 - API `content.raw` for all five: **no** `#00E5FF` / `00e5ff`

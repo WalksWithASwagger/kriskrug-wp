@@ -140,7 +140,7 @@ curl -L --max-time 20 -I https://vancouver.bc-ai.net/
 curl -L --max-time 20 -I https://luma.com/vancouver-ai
 curl -L --max-time 20 -I https://www.youtube.com/embed/T5ANAthZewE
 curl -L --max-time 25 https://bc-ai.ca/ | rg -n -i "250\+|3,000\+|3000|94\+|Members|Event Attendees|Events Hosted|BC Regions|Vancouver AI|membership|bcai-stat"
-rg -n "Vancouver AI|BC\+AI|Both Hands Full|community|Web Summit" content/source-packs/keynotes-2026/wp-payloads/about.html content/source-packs/keynotes-2026/wp-payloads/speaking.html content/source-packs/keynotes-2026/wp-payloads/work.html content/source-packs/keynotes-2026/wp-payloads/homepage-hero.html content/drafts/2026-05-07-web-summit-vancouver-2026/post.md content/drafts/2026-05-14-calling-us-all-in/post.md
+rg -n "Vancouver AI|BC\+AI|Both Hands Full|community|Web Summit" content/source-packs/keynotes-2026/wp-payloads/about.html content/source-packs/keynotes-2026/wp-payloads/speaking.html content/source-packs/keynotes-2026/wp-payloads/work.html content/source-packs/keynotes-2026/wp-payloads/homepage-hero.html content/drafts/archive/2026-05-07-web-summit-vancouver-2026/post.md content/drafts/archive/2026-05-14-calling-us-all-in/post.md
 python3 - <<'PY'
 from html.parser import HTMLParser
 from pathlib import Path

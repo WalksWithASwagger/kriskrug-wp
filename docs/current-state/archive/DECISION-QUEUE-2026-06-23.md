@@ -19,7 +19,7 @@
 ---
 
 ## 1. Companion drafts — coordinated publish (#233 internal-links dependency)
-*(article draft at `content/drafts/2026-05-23-you-cant-drink-data/`)*
+*(article draft at `content/drafts/archive/2026-05-23-you-cant-drink-data/`)*
 
 **STATUS CORRECTION (verified live 2026-06-23):** the main article **"You Can't Drink Data" (11936) is already PUBLISHED** since 2026-05-23 — https://kriskrug.co/2026/05/23/you-cant-drink-data/ . The earlier "~95% draft, flip all three together" framing was wrong. Only the **two companion posts remain `draft`:**
 - **11882** "We Trained AI On Stolen Work. I Am More Creative Than Ever" (draft, 2026-05-19)
@@ -35,7 +35,7 @@
 ---
 
 ## 2. #95 — media-appearances draft review
-*(`content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/`)*
+*(`content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/`)*
 
 - **What's there:** A live WordPress **draft already exists: post 11879** (`ai-media-appearances-podcast-guesting`, edit URL `https://kriskrug.co/wp-admin/post.php?post=11879&action=edit`). Body is a clean "proof stack" for podcast guesting / CBC commentary / panels / hosting, with hand-placed internal links (EPK page, /speaking/) and external proof links (CBC segment, IndigiGenius). SEO meta staged. The old backup-gate blocker in the issue text is **stale** — the draft was created 2026-05-22 and updated 2026-06-11.
 - **Blocker:** Two things: (a) the one generated feature image was **rejected and detached** on 2026-06-11 (`featured_media=0`), and `publish-gate.md` requires a Rafiki image before your approval; (b) your editorial review before publish/backlinks.

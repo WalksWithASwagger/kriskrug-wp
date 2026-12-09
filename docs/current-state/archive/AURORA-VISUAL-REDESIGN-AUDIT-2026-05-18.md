@@ -128,10 +128,10 @@ Current local media evidence:
 | Source | Assets observed | Use |
 |---|---:|---|
 | `content/source-packs/keynotes-2026/assets/` | 4 stable teaser images | Speaking/Work/About launch surfaces and project cards. |
-| `content/drafts/2026-05-07-web-summit-vancouver-2026/images/` | 10 images | Web Summit case/story visuals and long-form stress tests. |
-| `content/drafts/2026-05-14-calling-us-all-in/images/` | 6 images | Community/post media tests. |
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/images/` | 6 images | AI/politics/sovereignty post media tests. |
-| `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 13 images | Training/product/media-heavy article tests. |
+| `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/images/` | 10 images | Web Summit case/story visuals and long-form stress tests. |
+| `content/drafts/archive/2026-05-14-calling-us-all-in/images/` | 6 images | Community/post media tests. |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/` | 6 images | AI/politics/sovereignty post media tests. |
+| `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 13 images | Training/product/media-heavy article tests. |
 | `docs/current-state/raw/pages/*.html` | Existing live-site images and embeds | Extraction candidates, but many need alt/caption and rights checks. |
 
 Missing media decisions:

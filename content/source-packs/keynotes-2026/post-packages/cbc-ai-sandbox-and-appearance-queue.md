@@ -56,7 +56,7 @@ This should not be a single thin recap unless the CBC draft has enough substance
 
 ## Ready For WP Draft?
 
-Yes, as a local draft candidate only. Public source collection was added in `../media-appearances/public-source-inventory-2026-05-19.md`, and a polished standalone local draft exists at `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/`.
+Yes, as a local draft candidate only. Public source collection was added in `../media-appearances/public-source-inventory-2026-05-19.md`, and a polished standalone local draft exists at `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/`.
 
 The `/podcast-guesting-page-epk/` refresh was deployed first on 2026-05-19. Publish the standalone roundup only if KK wants an archive-style post after review.
 
