@@ -2,7 +2,7 @@
 
 **Captured:** `2026-07-16T00:43:21Z`  
 **Primary:** #288 / #48  
-**Packet:** `content/drafts/accessibility-statement-2026-07/`
+**Packet:** `content/drafts/archive/accessibility-statement-2026-07/`
 
 ## Public facts
 

@@ -10,9 +10,9 @@ notes:
   draft_scope: "Draft-only for human review. Do not create, publish, or link /accessibility/ until KK fills the [KK: ...] placeholders and approves."
   live_probe: "2026-07-26: /accessibility/ 404; live Aurora 1.4.8; theme skip-link to #aurora-main present on homepage; no footer Accessibility link yet."
   supersedes:
-    - content/drafts/2026-07-25-accessibility-statement/post.md
-    - content/drafts/2026-07-24-accessibility-statement/post.md
-    - content/drafts/accessibility-statement-2026-07/README.md
+    - content/drafts/archive/2026-07-25-accessibility-statement/post.md
+    - content/drafts/archive/2026-07-24-accessibility-statement/post.md
+    - content/drafts/archive/accessibility-statement-2026-07/README.md
 ---
 
 # REVIEWER BLOCK - NOT FOR PUBLICATION

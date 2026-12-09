@@ -8,7 +8,7 @@ Related issues: #304 (this packet), #288 (statement draft), #48 (publish umbrell
 
 A human-reviewable accessibility statement package for `kriskrug.co`, grounded in the live Aurora 1.3.36 state and the 2026-07-05 WCAG smoke closeout.
 
-Primary artifact: `content/drafts/accessibility-statement-2026-07/README.md`
+Primary artifact: `content/drafts/archive/accessibility-statement-2026-07/README.md`
 
 ## What was verified
 

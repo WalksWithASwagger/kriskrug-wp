@@ -14,7 +14,7 @@ Recommended excerpt: `KrisKrug.co is working to improve accessibility across cur
 - Do not publish, create, or update any live WordPress page from this packet.
 - No footer, menu, theme, plugin, schema, redirect, or production setting changes are included.
 - The statement is intentionally transparent and review-gated. It does not claim full WCAG conformance.
-- Supersedes the May 2026 draft package at `content/drafts/accessibility-statement-2026-05/` for current Aurora live evidence (1.3.37 as of 2026-07-16). Keep the May package as historical context.
+- Supersedes the May 2026 draft package at `content/drafts/archive/accessibility-statement-2026-05/` for current Aurora live evidence (1.3.37 as of 2026-07-16). Keep the May package as historical context.
 
 ## Evidence Used (2026-07-16 refresh)
 

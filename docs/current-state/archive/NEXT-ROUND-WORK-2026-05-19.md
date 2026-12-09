@@ -25,7 +25,7 @@ Use this as the next-session command sheet after the GitHub queue sweep, Track A
 - `docs/current-state/GITHUB-QUEUE-SWEEP-2026-05-18.md` records the branch and PR decisions.
 - `docs/current-state/INTERNAL-LINKING-STRATEGY-2026-05-18.md` prepares issue `#38`.
 - `docs/current-state/TRACK-A-SEO-SOCIAL-PREP-2026-05-18.md` prepares issues `#36` and `#43`.
-- `content/drafts/accessibility-statement-2026-05/README.md` prepares issue `#48`.
+- `content/drafts/archive/accessibility-statement-2026-05/README.md` prepares issue `#48`.
 - `content/drafts/ai-glossary-2026-05/README.md` prepares issue `#44`.
 
 These are prep artifacts only. They do not close the issues because no live WordPress pages or settings were changed.

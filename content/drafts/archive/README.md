@@ -58,6 +58,11 @@ Packages moved out of the active `content/drafts/` queue. **Publishing scripts r
 | `issue-994-second-brain` | 2026-12-09 | Spent proposal; its issues are closed. Second Brain refresh prep (#994). |
 | `issue-996-indexing-recovery` | 2026-12-09 | Spent proposal; its issues are closed. Five-URL indexing recovery prep (#996). |
 | `swarm-ready-pages` | 2026-12-09 | Spent proposal; its issues are closed. May glossary and community page drafts (#18, #44). A glossary page (11887) is live now. |
+| `accessibility-statement-2026-05` | 2026-12-09 | Superseded accessibility statement draft; no page went live. May accessibility statement packet (#48). Superseded by the July drafts. |
+| `accessibility-statement-2026-07` | 2026-12-09 | Superseded accessibility statement draft; no page went live. July 16 packet (#304, #288, #48), evidence pinned to Aurora 1.3.37. |
+| `2026-07-24-accessibility-statement` | 2026-12-09 | Superseded accessibility statement draft; no page went live. Short July 24 draft that overclaimed (skip link, WCAG 2.2, "we" voice). |
+| `2026-07-25-accessibility-statement` | 2026-12-09 | Superseded accessibility statement draft; no page went live. July 25 draft whose skip-link and contrast problems were fixed in Aurora 1.4.4 to 1.4.6. Kept byte for byte because `.voice-waivers.json` pins its hash, so its internal paths still name the pre-archive locations. |
+| `2026-07-26-accessibility-statement` | 2026-12-09 | Superseded accessibility statement draft; no page went live. July 26 packet, the best of the five. Its copy was refreshed into `content/drafts/2026-12-09-accessibility-statement/`. |
 
 ## How the December 9, 2026 batch was chosen
 
@@ -67,4 +72,4 @@ A package moved here only when all of these held: the post or page is public on 
 - Live since November 1 and still recent: the November and December packages.
 - Parked by Kris's ruling (the Plaud wave and other unpublished May 24 drafts): see the roadmap.
 
-The second December 9 batch (Kris chose "Archive the proposals") moved eighteen July to October proposal packages whose issues were all closed. `2026-07-26-land-acknowledgment` stayed in place because the December 4 character-loss repair still names its `nation-links.md` as the spelling fallback for the open nation-names question. The five accessibility statement drafts stayed in place for Kris's publish-or-drop call.
+The second December 9 batch (Kris chose "Archive the proposals") moved eighteen July to October proposal packages whose issues were all closed. `2026-07-26-land-acknowledgment` stayed in place because the December 4 character-loss repair still names its `nation-links.md` as the spelling fallback for the open nation-names question. The five accessibility statement drafts followed later the same day, once Kris said to go with the recommendation: the best one was refreshed into `content/drafts/2026-12-09-accessibility-statement/` and all five were archived.
