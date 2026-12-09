@@ -16,8 +16,8 @@ owns the north star, roadmap, non-goals and milestone acceptance criteria.
   `height:auto` so sizing works without theme JavaScript. Existing CSS and proof
   cards are unchanged.
 
-Copy comes from the [published recap package](../2026-09-02-north-house-show-and-tell/STATUS.md)
-and its [editorial rulings](../2026-09-02-north-house-show-and-tell/publish-gate.md).
+Copy comes from the [published recap package](../archive/2026-09-02-north-house-show-and-tell/STATUS.md)
+and its [editorial rulings](../archive/2026-09-02-north-house-show-and-tell/publish-gate.md).
 Photo 12742 is the existing 1152 x 1536 original, with approved alt text, natural
 aspect ratio, and no invented photographer credit. No new outcome or testimonial.
 

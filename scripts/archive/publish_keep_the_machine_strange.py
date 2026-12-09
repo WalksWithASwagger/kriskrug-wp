@@ -2,7 +2,7 @@
 """Publish "Keep the Machine Strange" as a WordPress DRAFT on kriskrug.co.
 
 Stdlib-only on top of scripts/common.py's verified WPClient (Basic auth + retry).
-Reads content/drafts/2026-06-28-keep-the-machine-strange/post.md, converts the
+Reads content/drafts/archive/2026-06-28-keep-the-machine-strange/post.md, converts the
 marker syntax to Gutenberg blocks, uploads licensing-clean images (idempotent by
 filename), and creates the draft. Dry-run by default; --execute creates; --update
 refreshes the body of the existing draft. NEVER publishes (status stays draft).
@@ -46,7 +46,7 @@ from publish_common import (  # noqa: E402
 from wp_blocks import inline  # noqa: E402
 
 ENV_PATH = SCRIPT_DIR / ".env"
-STAGE = REPO_ROOT / "content/drafts/2026-06-28-keep-the-machine-strange"
+STAGE = REPO_ROOT / "content/drafts/archive/2026-06-28-keep-the-machine-strange"
 FLAGS = parse_publish_argv()
 EXECUTE = FLAGS.execute
 UPDATE = FLAGS.update

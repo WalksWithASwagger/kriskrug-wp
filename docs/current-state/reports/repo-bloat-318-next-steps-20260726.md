@@ -47,22 +47,22 @@ Keep all `content/drafts/**/*.md`. Delete **image binaries under `images/` only*
 
 | Path | ~Size | Live post ID | Slug |
 |---|---:|---:|---|
-| `content/drafts/2026-05-23-data-center-protest-signs/images/` | 40.2 MB | 11929 | `data-center-protest-signs` |
-| `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 33.3 MB | 12257 | `why-we-built-the-responsible-ai-professional-certification` |
-| `content/drafts/2026-05-07-web-summit-vancouver-2026/images/` | 28.1 MB | 11826 | `web-summit-vancouver-2026` |
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/images/` | 22.8 MB | 11905 | `sovereign-ai-for-whom` |
-| `content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/` | 21.6 MB | 12263 | `god-skills-agentic-loop-workflows` |
+| `content/drafts/archive/2026-05-23-data-center-protest-signs/images/` | 40.2 MB | 11929 | `data-center-protest-signs` |
+| `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 33.3 MB | 12257 | `why-we-built-the-responsible-ai-professional-certification` |
+| `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/images/` | 28.1 MB | 11826 | `web-summit-vancouver-2026` |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/` | 22.8 MB | 11905 | `sovereign-ai-for-whom` |
+| `content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/` | 21.6 MB | 12263 | `god-skills-agentic-loop-workflows` |
 | `content/drafts/2026-06-04-ai-keynote-slides-visual-workflow/images/` | 7.8 MB | 12183 | `ai-keynote-slides-visual-workflow` |
-| `content/drafts/2026-06-23-vancouver-made-world-cup/images/` | 7.2 MB | 12363 | `vancouver-made-world-cup` |
-| `content/drafts/2026-06-04-the-great-canadian-proximity-game/images/` | 3.9 MB | 12190 | `the-great-canadian-proximity-game` |
+| `content/drafts/archive/2026-06-23-vancouver-made-world-cup/images/` | 7.2 MB | 12363 | `vancouver-made-world-cup` |
+| `content/drafts/archive/2026-06-04-the-great-canadian-proximity-game/images/` | 3.9 MB | 12190 | `the-great-canadian-proximity-game` |
 | `content/drafts/2026-06-16-storyhive-haus-of-owl-jordan-dack/images/` | 3.8 MB | 12327 | `storyhive-haus-of-owl-jordan-dack` |
 | `content/drafts/2026-05-24-what-would-chat-do-and-why-thats-the-wrong-question/images/` | 3.8 MB | 12032 | `what-would-chat-do-and-why-thats-the-wrong-question` |
-| `content/drafts/2026-06-23-ethos-lab-block-party/images/` | 3.2 MB | 12357 | `ethos-lab-block-party` |
-| `content/drafts/2026-05-24-canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one/images/` | 3.1 MB | 12030 | `canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one` |
-| `content/drafts/2026-05-24-ai-wont-fix-your-broken-permit-process/images/` | 3.0 MB | 12035 | `ai-wont-fix-your-broken-permit-process` |
-| `content/drafts/2026-07-07-the-cheer-is-a-cap-table/images/` | 2.9 MB | 12479 | `the-cheer-is-a-cap-table` |
-| `content/drafts/2026-05-14-calling-us-all-in/images/` | 2.4 MB | 11765 | `calling-us-all-in` |
-| `content/drafts/2026-07-05-artists-learn-machines-extract/images/` | 1.3 MB | 12473 | `artists-learn-machines-extract` |
+| `content/drafts/archive/2026-06-23-ethos-lab-block-party/images/` | 3.2 MB | 12357 | `ethos-lab-block-party` |
+| `content/drafts/archive/2026-05-24-canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one/images/` | 3.1 MB | 12030 | `canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one` |
+| `content/drafts/archive/2026-05-24-ai-wont-fix-your-broken-permit-process/images/` | 3.0 MB | 12035 | `ai-wont-fix-your-broken-permit-process` |
+| `content/drafts/archive/2026-07-07-the-cheer-is-a-cap-table/images/` | 2.9 MB | 12479 | `the-cheer-is-a-cap-table` |
+| `content/drafts/archive/2026-05-14-calling-us-all-in/images/` | 2.4 MB | 11765 | `calling-us-all-in` |
+| `content/drafts/archive/2026-07-05-artists-learn-machines-extract/images/` | 1.3 MB | 12473 | `artists-learn-machines-extract` |
 
 Per-draft stub (add beside markdown when removing `images/`):
 
@@ -92,7 +92,7 @@ Small root JSON/HTML/CSV captures under `reports/` (~0.7 MB) are **not** in wave
 
 | Bucket | ~Size | Why hold |
 |---|---:|---|
-| **B** `content/drafts/2026-05-23-you-cant-drink-data/photos/` | 20.7 MB | Source-like photo archive; KK call on outtakes vs WP media / LFS / gitignore |
+| **B** `content/drafts/archive/2026-05-23-you-cant-drink-data/photos/` | 20.7 MB | Source-like photo archive; KK call on outtakes vs WP media / LFS / gitignore |
 | **C** unpublished / not-found draft `images/` (3 dirs) | 23.3 MB | Public miss ≠ safe; needs auth confirm of private/draft fate |
 | **E** obsolete `backup/` QA dirs | 9.5 MB | May-25 QA docs may cite; separate review |
 

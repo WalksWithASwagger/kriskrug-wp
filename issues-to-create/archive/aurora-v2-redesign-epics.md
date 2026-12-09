@@ -135,8 +135,8 @@ Aurora's single-post template is clean but not yet a premium reading system. It 
 ### References
 
 - `theme/kk-aurora/templates/single.html`
-- `content/drafts/2026-05-07-web-summit-vancouver-2026/`
-- `content/drafts/2026-05-14-calling-us-all-in/`
+- `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/`
+- `content/drafts/archive/2026-05-14-calling-us-all-in/`
 - `docs/current-state/AURORA-VISUAL-REDESIGN-AUDIT-2026-05-18.md`
 
 ---

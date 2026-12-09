@@ -21,7 +21,7 @@ Most of the #284 review-ready batch is **already live** from the 2026-07-24 appl
 | Prior agent-ready note | `docs/current-state/reports/issue-364-hub-links-ready-20260716.md` |
 | Pre-apply public recheck | `docs/current-state/reports/issue-284-public-recheck-20260716.md` |
 | Apply receipt | `content/drafts/2026-07-24-issue-284-apply.json` |
-| Repo draft mirror (11905) | `content/drafts/2026-05-13-sovereign-ai-for-whom/` |
+| Repo draft mirror (11905) | `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/` |
 
 Related issues: [#364](https://github.com/WalksWithASwagger/kriskrug-wp/issues/364) (open execute gate), [#284](https://github.com/WalksWithASwagger/kriskrug-wp/issues/284) (closed; packet + 2026-07-24 apply), #278 (parent hub work).
 

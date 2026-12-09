@@ -28,7 +28,7 @@
    - PR `#92` merged to `main`
    - `docs/current-state/ISSUE-SWARM-ROADMAP-2026-05-19.md`
 8. Media appearances WP draft is prepared but not created:
-   - Local package: `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/`
+   - Local package: `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/`
    - Blocker note: `content/source-packs/keynotes-2026/verification/APPEARANCES-ROUNDUP-WP-DRAFT-BLOCKED-2026-05-19.md`
    - Original reason: fresh full-site backup gate was not satisfied, so no live WordPress write happened at the time.
    - 2026-05-22 update: the strict full-site backup gate is retired; private create-only draft work can proceed with dry-run, slug/status checks, and rollback notes.

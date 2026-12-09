@@ -120,10 +120,10 @@ Important category gap:
 | Local pack | WP state | Readiness | Blockers | Next action |
 |---|---|---|---|---|
 | `content/drafts/2026-05-06-comox-valley-ai-is-becoming-its-own-thing/` | No authenticated exact-slug post or draft found | Promising, not publish-ready | Draft-status excerpt/meta, body TODOs, `Misc`, no images, zero internal links | Editorial prep first; do not publish |
-| `content/drafts/2026-05-07-web-summit-vancouver-2026/` | Published as WP `11826` | Recovery pack, not normal draft | Tied to overwrite recovery; local frontmatter may still say draft/Misc | No publish action |
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/` | No authenticated exact-slug post or draft found | Strongest next candidate, high-risk | Fact-check claims/quotes, opening formatting glitch, `Misc`, alt text polish | Prep as next WP draft only after gates |
-| `content/drafts/2026-05-14-calling-us-all-in/` | Published as WP `11765` | Live post pack | First connector run caused overwrite incident | No publish action; future edits require exact WP ID/slug verification |
-| `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | No authenticated exact-slug post or draft found; related RAP post exists as WP `11620` | Useful, not ready | Possible duplicate/replacement conflict, Notion workspace links, weak excerpt/meta, `Misc`, repetitive/truncated alt text | Compare against live RAP post before deciding |
+| `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/` | Published as WP `11826` | Recovery pack, not normal draft | Tied to overwrite recovery; local frontmatter may still say draft/Misc | No publish action |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/` | No authenticated exact-slug post or draft found | Strongest next candidate, high-risk | Fact-check claims/quotes, opening formatting glitch, `Misc`, alt text polish | Prep as next WP draft only after gates |
+| `content/drafts/archive/2026-05-14-calling-us-all-in/` | Published as WP `11765` | Live post pack | First connector run caused overwrite incident | No publish action; future edits require exact WP ID/slug verification |
+| `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | No authenticated exact-slug post or draft found; related RAP post exists as WP `11620` | Useful, not ready | Possible duplicate/replacement conflict, Notion workspace links, weak excerpt/meta, `Misc`, repetitive/truncated alt text | Compare against live RAP post before deciding |
 | `content/drafts/wp-draft-10594-post-10594/` | Published as WP `10594` | Historical polish capture | Local capture conflicts with current live state | Treat as historical |
 | `content/drafts/wp-draft-11178-post-11178/` | Published as WP `11178` | Historical polish capture | Local capture conflicts with current live state | Treat as historical |
 

@@ -30,6 +30,10 @@ For live status, verify against WordPress directly:
 curl -ILs https://kriskrug.co/<path>/ | sed -n '1,8p'
 ```
 
+## Archive
+
+Once a package's post or page is live and nothing still reads it, or it was superseded, move it to [`archive/`](archive/README.md) with `git mv` and add a row to that README. Publishing scripts never read `archive/`. The last sweep was December 9, 2026.
+
 ## Minimum safety steps before private WP draft creation
 
 1. Run connector/local publisher `--dry-run` first.

@@ -28,7 +28,7 @@
       "reason": "Names the banned words in a do-not-use list ('Em dashes, \"delve\", \"landscape\", \"robust\", \"leverage\"'). Quoting the lexicon is the point of the line."
     },
     {
-      "path": "content/drafts/2026-07-31-ai-lands-inside-every-profession/post.md",
+      "path": "content/drafts/archive/2026-07-31-ai-lands-inside-every-profession/post.md",
       "sha256": "21ef80431dc87d96fa4f522224f59fc41e30e236dec0a416f4c8b87a47d0e4b8",
       "rules": [
         "em-dash"
@@ -37,7 +37,7 @@
       "reason": "Pre-remediation source for post 12653. The corrected body lives in content/drafts/2026-08-02-emdash-remediation/remediated-body.md; this file is kept as the before-state of record."
     },
     {
-      "path": "content/drafts/2026-07-31-ai-lands-inside-every-profession/post.html",
+      "path": "content/drafts/archive/2026-07-31-ai-lands-inside-every-profession/post.html",
       "sha256": "8de47a738fc0cb27acb12c13801ed94730dda72cce845640d264665eca753e65",
       "rules": [
         "em-dash"
@@ -46,7 +46,7 @@
       "reason": "Pre-remediation source for post 12653. See the .md sibling."
     },
     {
-      "path": "content/drafts/2026-05-23-data-center-protest-signs/post.md",
+      "path": "content/drafts/archive/2026-05-23-data-center-protest-signs/post.md",
       "sha256": "e029e09f37869ac1fa0ba66244076b60af75bfece102e6881111a615043ea136",
       "rules": [
         "em-dash"
@@ -136,7 +136,7 @@
       "reason": "Grandfathered pre-gate draft, still awaiting KK copy approval. Fix the dashes in the same pass that fills the [KK: ...] placeholders."
     },
     {
-      "path": "content/drafts/2026-07-24-sponsor-deck/post.html",
+      "path": "content/drafts/archive/2026-07-24-sponsor-deck/post.html",
       "sha256": "48c4b82de55e93ca4f2be388ff9650ba6030daacd78596badaf665eaa5f89ded",
       "rules": [
         "em-dash"

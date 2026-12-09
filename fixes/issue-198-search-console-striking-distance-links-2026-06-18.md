@@ -18,7 +18,7 @@ this file without the normal backup/restore gate and public HTML readback.
 
 | Query cluster | Target | Repo-side action |
 |---|---|---|
-| `you cant drink data` | `content/drafts/2026-05-23-you-cant-drink-data/` | Tightened meta description to 146 characters and added backlink instructions in `internal-links.md`. |
+| `you cant drink data` | `content/drafts/archive/2026-05-23-you-cant-drink-data/` | Tightened meta description to 146 characters and added backlink instructions in `internal-links.md`. |
 | Kris homepage metadata | `content/source-packs/keynotes-2026/wp-payloads/page-meta.json` | Shortened homepage SEO title and refreshed the homepage meta description to 153 characters. |
 
 ## Next Safe WordPress Edits
