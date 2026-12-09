@@ -13,10 +13,10 @@ Intent:
 Create a guarded WordPress draft only. No publish, schedule, newsletter, or social repost.
 
 Local package:
-content/drafts/2026-07-05-artists-learn-machines-extract/
+content/drafts/archive/2026-07-05-artists-learn-machines-extract/
 
 Media intended for upload:
-content/drafts/2026-07-05-artists-learn-machines-extract/images/artists-learn-machines-extract-card.png
+content/drafts/archive/2026-07-05-artists-learn-machines-extract/images/artists-learn-machines-extract-card.png
 
 Media intentionally not uploaded:
 Raw LinkedIn screenshot from the Dark Crystal source packet. Keep it as local evidence only unless Kris explicitly asks for upload.
@@ -34,7 +34,7 @@ Credential state:
 WordPress credentials were not available from the expected local env file or shell environment at snapshot time.
 
 Dry-run result:
-`scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/2026-07-05-artists-learn-machines-extract/post.md` stopped before any write with `ERROR: WP credentials not found in /Users/kk/Code/kriskrug-wp/scripts/notion-to-wp/.env or environment`.
+`scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/archive/2026-07-05-artists-learn-machines-extract/post.md` stopped before any write with `ERROR: WP credentials not found in /Users/kk/Code/kriskrug-wp/scripts/notion-to-wp/.env or environment`.
 
 WordPress draft result:
 The draft was created through the logged-in WordPress editor session after the REST script credential gate blocked. WordPress saved post ID `12473` at `https://kriskrug.co/wp-admin/post.php?post=12473&action=edit`.

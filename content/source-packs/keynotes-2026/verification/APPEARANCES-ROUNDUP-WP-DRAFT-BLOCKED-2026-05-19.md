@@ -2,7 +2,7 @@
 
 > Superseded 2026-05-22: the strict backup gate was retired and private WP draft `11879` was created at <https://kriskrug.co/wp-admin/post.php?post=11879&action=edit>. This file remains as historical evidence of the stopped 2026-05-19 attempt.
 
-Scope: Track A publisher preflight for creating a private WordPress draft from `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/`.
+Scope: Track A publisher preflight for creating a private WordPress draft from `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/`.
 
 Result: stopped before the live WordPress write. No WordPress post, page, media, tag, category, or backlink was created or changed.
 
@@ -52,7 +52,7 @@ Rollback status: no rollback action is needed because nothing was created or cha
 Command:
 
 ```bash
-rg -o 'https?://[^" )]+' content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.html | sort -u | while read url; do code=$(curl -L -sS -o /dev/null -w '%{http_code}' --max-time 20 "$url" || true); printf '%s %s\n' "$code" "$url"; done
+rg -o 'https?://[^" )]+' content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.html | sort -u | while read url; do code=$(curl -L -sS -o /dev/null -w '%{http_code}' --max-time 20 "$url" || true); printf '%s %s\n' "$code" "$url"; done
 ```
 
 Results:
@@ -82,7 +82,7 @@ Results:
 Command:
 
 ```bash
-rg -n -i 'visa|boarding|passport|hotel|whatsapp|phone|tel:|mailto:|@[A-Za-z0-9._%+-]+\.[A-Za-z]{2,}|778|898|3076|secret_|api[_-]?key|password|nonce|token|sig=|application password' content/drafts/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/media-appearances || true
+rg -n -i 'visa|boarding|passport|hotel|whatsapp|phone|tel:|mailto:|@[A-Za-z0-9._%+-]+\.[A-Za-z]{2,}|778|898|3076|secret_|api[_-]?key|password|nonce|token|sig=|application password' content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/media-appearances || true
 ```
 
 Result: no matches.

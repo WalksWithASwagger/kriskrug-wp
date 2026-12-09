@@ -29,7 +29,7 @@ from publish_common import (
 
 SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[1]
-STAGE = REPO_ROOT / "content" / "drafts" / "2026-06-04-the-great-canadian-proximity-game"
+STAGE = REPO_ROOT / "content" / "drafts" / "archive" / "2026-06-04-the-great-canadian-proximity-game"
 ENV = SCRIPT_DIR / ".env"
 FLAGS = parse_publish_argv()
 EXECUTE = FLAGS.execute

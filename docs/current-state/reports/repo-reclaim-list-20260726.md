@@ -49,22 +49,22 @@ Public REST confirmed `status=publish` (inventory 2026-07-16 + re-probe 2026-07-
 
 | Path | Size | Reason | Risk | Recommended action |
 |---|---:|---|---|---|
-| `content/drafts/2026-05-23-data-center-protest-signs/images/` | 40.2 MB | draft PNG/JPG; live post `11929` | safe | delete (after WP media check) |
-| `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 33.3 MB | draft PNG; live post `12257` | safe | delete |
-| `content/drafts/2026-05-07-web-summit-vancouver-2026/images/` | 28.1 MB | draft PNG; live post `11826` | safe | delete |
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/images/` | 22.8 MB | draft PNG/JPG; live post `11905` | safe | delete |
-| `content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/` | 21.6 MB | draft PNG; live post `12263` | safe | delete |
+| `content/drafts/archive/2026-05-23-data-center-protest-signs/images/` | 40.2 MB | draft PNG/JPG; live post `11929` | safe | delete (after WP media check) |
+| `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 33.3 MB | draft PNG; live post `12257` | safe | delete |
+| `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/images/` | 28.1 MB | draft PNG; live post `11826` | safe | delete |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/` | 22.8 MB | draft PNG/JPG; live post `11905` | safe | delete |
+| `content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/` | 21.6 MB | draft PNG; live post `12263` | safe | delete |
 | `content/drafts/2026-06-04-ai-keynote-slides-visual-workflow/images/` | 7.8 MB | draft PNG; live post `12183` | safe | delete |
-| `content/drafts/2026-06-23-vancouver-made-world-cup/images/` | 7.2 MB | draft JPG/PNG; live post `12363` | safe | delete |
-| `content/drafts/2026-06-04-the-great-canadian-proximity-game/images/` | 3.9 MB | draft PNG; live post `12190` | safe | delete |
+| `content/drafts/archive/2026-06-23-vancouver-made-world-cup/images/` | 7.2 MB | draft JPG/PNG; live post `12363` | safe | delete |
+| `content/drafts/archive/2026-06-04-the-great-canadian-proximity-game/images/` | 3.9 MB | draft PNG; live post `12190` | safe | delete |
 | `content/drafts/2026-06-16-storyhive-haus-of-owl-jordan-dack/images/` | 3.8 MB | draft PNG; live post `12327` | safe | delete |
 | `content/drafts/2026-05-24-what-would-chat-do-and-why-thats-the-wrong-question/images/` | 3.8 MB | draft PNG; live post `12032` | safe | delete |
-| `content/drafts/2026-06-23-ethos-lab-block-party/images/` | 3.2 MB | draft JPG; live post `12357` | safe | delete |
-| `content/drafts/2026-05-24-canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one/images/` | 3.1 MB | draft PNG; live post `12030` | safe | delete |
-| `content/drafts/2026-05-24-ai-wont-fix-your-broken-permit-process/images/` | 3.0 MB | draft PNG; live post `12035` | safe | delete |
-| `content/drafts/2026-07-07-the-cheer-is-a-cap-table/images/` | 2.9 MB | draft PNG; live post `12479` | safe | delete |
-| `content/drafts/2026-05-14-calling-us-all-in/images/` | 2.4 MB | draft JPEG; live post `11765` | safe | delete |
-| `content/drafts/2026-07-05-artists-learn-machines-extract/images/` | 1.3 MB | draft PNG; live post `12473` | safe | delete |
+| `content/drafts/archive/2026-06-23-ethos-lab-block-party/images/` | 3.2 MB | draft JPG; live post `12357` | safe | delete |
+| `content/drafts/archive/2026-05-24-canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one/images/` | 3.1 MB | draft PNG; live post `12030` | safe | delete |
+| `content/drafts/archive/2026-05-24-ai-wont-fix-your-broken-permit-process/images/` | 3.0 MB | draft PNG; live post `12035` | safe | delete |
+| `content/drafts/archive/2026-07-07-the-cheer-is-a-cap-table/images/` | 2.9 MB | draft PNG; live post `12479` | safe | delete |
+| `content/drafts/archive/2026-05-14-calling-us-all-in/images/` | 2.4 MB | draft JPEG; live post `11765` | safe | delete |
+| `content/drafts/archive/2026-07-05-artists-learn-machines-extract/images/` | 1.3 MB | draft PNG; live post `12473` | safe | delete |
 | **Subtotal A** | **~188.6 MB** | | | |
 
 Optional future policy (not this PR): track new draft images via Git LFS or keep them gitignored like `you-cant-drink-data/photos-raw/`.
@@ -73,7 +73,7 @@ Optional future policy (not this PR): track new draft images via Git LFS or keep
 
 | Path | Size | Reason | Risk | Recommended action |
 |---|---:|---|---|---|
-| `content/drafts/2026-05-23-you-cant-drink-data/photos/` | 20.7 MB | draft JPG archive (`photos/best/` + `photos/inbody/`); live post `11936` | review | move to gitignore **or** Git LFS — do not blunt-delete without KK call on outtakes vs WP media |
+| `content/drafts/archive/2026-05-23-you-cant-drink-data/photos/` | 20.7 MB | draft JPG archive (`photos/best/` + `photos/inbody/`); live post `11936` | review | move to gitignore **or** Git LFS — do not blunt-delete without KK call on outtakes vs WP media |
 | **Subtotal B** | **~20.7 MB** | | | |
 
 ### C. Draft images — not found on public WP (review)
@@ -129,36 +129,36 @@ Note: future `backup/**/*.png` is already gitignored; deleting the tracked QA PN
 
 | # | Path | Size | Bucket |
 |---:|---|---:|---|
-| 1 | `content/drafts/2026-05-23-data-center-protest-signs/images/` | 40.2 MB | A safe |
-| 2 | `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 33.3 MB | A safe |
-| 3 | `content/drafts/2026-05-07-web-summit-vancouver-2026/images/` | 28.1 MB | A safe |
-| 4 | `content/drafts/2026-05-13-sovereign-ai-for-whom/images/` | 22.8 MB | A safe |
-| 5 | `content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/` | 21.6 MB | A safe |
-| 6 | `content/drafts/2026-05-23-you-cant-drink-data/photos/` | 20.7 MB | B review |
+| 1 | `content/drafts/archive/2026-05-23-data-center-protest-signs/images/` | 40.2 MB | A safe |
+| 2 | `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/images/` | 33.3 MB | A safe |
+| 3 | `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/images/` | 28.1 MB | A safe |
+| 4 | `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/` | 22.8 MB | A safe |
+| 5 | `content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/` | 21.6 MB | A safe |
+| 6 | `content/drafts/archive/2026-05-23-you-cant-drink-data/photos/` | 20.7 MB | B review |
 | 7 | `content/drafts/2026-05-24-human-element-shane-loki-talk/images/` | 18.3 MB | C review |
 | 8 | `content/drafts/2026-06-04-ai-keynote-slides-visual-workflow/images/` | 7.8 MB | A safe |
-| 9 | `content/drafts/2026-06-23-vancouver-made-world-cup/images/` | 7.2 MB | A safe |
+| 9 | `content/drafts/archive/2026-06-23-vancouver-made-world-cup/images/` | 7.2 MB | A safe |
 | 10 | `docs/current-state/reports/screenshots/aurora-opal-20260701/` | 6.0 MB | D safe |
 | 11 | `docs/current-state/reports/screenshots/aurora-opal-live-20260701/` | 6.0 MB | D safe |
 | 12 | `docs/current-state/reports/screenshots/` readability root PNGs | 5.3 MB | D safe |
 | 13 | `backup/20260525-qa-visual-134/` | 4.5 MB | E review |
 | 14 | `backup/20260525-qa-visual/` | 4.3 MB | E review |
-| 15 | `content/drafts/2026-06-04-the-great-canadian-proximity-game/images/` | 3.9 MB | A safe |
+| 15 | `content/drafts/archive/2026-06-04-the-great-canadian-proximity-game/images/` | 3.9 MB | A safe |
 | 16 | `content/drafts/2026-06-16-storyhive-haus-of-owl-jordan-dack/images/` | 3.8 MB | A safe |
 | 17 | `content/drafts/2026-05-24-what-would-chat-do-and-why-thats-the-wrong-question/images/` | 3.8 MB | A safe |
-| 18 | `content/drafts/2026-06-23-ethos-lab-block-party/images/` | 3.2 MB | A safe |
-| 19 | `content/drafts/2026-05-24-canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one/images/` | 3.1 MB | A safe |
-| 20 | `content/drafts/2026-05-24-ai-wont-fix-your-broken-permit-process/images/` | 3.0 MB | A safe |
+| 18 | `content/drafts/archive/2026-06-23-ethos-lab-block-party/images/` | 3.2 MB | A safe |
+| 19 | `content/drafts/archive/2026-05-24-canada-doesnt-need-a-bigger-ai-machine-it-needs-a-better-one/images/` | 3.1 MB | A safe |
+| 20 | `content/drafts/archive/2026-05-24-ai-wont-fix-your-broken-permit-process/images/` | 3.0 MB | A safe |
 
 Largest single files (for delete-PR cherry-picking):
 
 | Path | Size |
 |---|---:|
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/images/01-sovereign-ai-for-whom.png` | 7.8 MB |
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/images/03-sovereign-ai-for-whom.png` | 5.3 MB |
-| `content/drafts/2026-05-13-sovereign-ai-for-whom/images/04-sovereign-ai-for-whom.jpg` | 4.2 MB |
-| `content/drafts/2026-06-07-god-skills-agentic-loop-workflows/images/99-optional-from-intent-to-ship-review-required.png` | 3.9 MB |
-| `content/drafts/2026-05-23-data-center-protest-signs/images/03-my-position-yes-also-help.png` | 3.7 MB |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/01-sovereign-ai-for-whom.png` | 7.8 MB |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/03-sovereign-ai-for-whom.png` | 5.3 MB |
+| `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/images/04-sovereign-ai-for-whom.jpg` | 4.2 MB |
+| `content/drafts/archive/2026-06-07-god-skills-agentic-loop-workflows/images/99-optional-from-intent-to-ship-review-required.png` | 3.9 MB |
+| `content/drafts/archive/2026-05-23-data-center-protest-signs/images/03-my-position-yes-also-help.png` | 3.7 MB |
 
 ---
 

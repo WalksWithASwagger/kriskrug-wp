@@ -39,8 +39,8 @@ These Notion/local packs are ready as local review packs, not ready for one-clic
 
 | Priority | Draft pack | Status | Must fix before WP draft |
 |---:|---|---|---|
-| 1 | `content/drafts/2026-05-13-sovereign-ai-for-whom/` | Strongest candidate; 121 blocks, 6 images | Category mapping for `Feature`; hand-edit one HTML-contaminated alt string |
-| 2 | `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | 83 blocks, 13 images | Compare against live RAP post `11620`; replace byline excerpt/meta; review slide-derived alt text |
+| 1 | `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/` | Strongest candidate; 121 blocks, 6 images | Category mapping for `Feature`; hand-edit one HTML-contaminated alt string |
+| 2 | `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | 83 blocks, 13 images | Compare against live RAP post `11620`; replace byline excerpt/meta; review slide-derived alt text |
 | 3 | `content/drafts/2026-05-06-comox-valley-ai-is-becoming-its-own-thing/` | 110 blocks, no images | Replace `Draft status...` excerpt/meta; decide whether it needs a featured image |
 
 Authenticated exact-slug checks found no WP post or draft for those three candidate slugs. They should still become WordPress drafts first, not direct publishes.

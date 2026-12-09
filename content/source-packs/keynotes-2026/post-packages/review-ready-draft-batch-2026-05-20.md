@@ -22,7 +22,7 @@ Included draft packages:
 
 Excluded from this batch:
 
-- `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/` remains governed by issue `#95` because that work specifically requested a live private WP draft and is blocked by the fresh-backup rule.
+- `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/` remains governed by issue `#95` because that work specifically requested a live private WP draft and is blocked by the fresh-backup rule.
 - `content/source-packs/keynotes-2026/post-packages/cbc-ai-sandbox-and-appearance-queue.md` remains a source/appearance queue rather than a standalone draft package in this pass.
 
 ## Acceptance Matrix

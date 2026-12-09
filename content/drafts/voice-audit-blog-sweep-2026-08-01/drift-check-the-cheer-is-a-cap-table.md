@@ -4,7 +4,7 @@
 
 The live post (fetched 2026-08-01 via REST, `snapshots/2026-07-10-the-cheer-is-a-cap-table.txt`)
 was compared word-for-word against the pre-publish draft that passed its voice
-audit clean (`content/drafts/2026-07-07-the-cheer-is-a-cap-table/post.md`,
+audit clean (`content/drafts/archive/2026-07-07-the-cheer-is-a-cap-table/post.md`,
 audit verdict "ships clean" in that folder's `voice-audit/00-summary.md`).
 
 ## Method

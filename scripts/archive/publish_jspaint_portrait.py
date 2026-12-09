@@ -43,7 +43,7 @@ from wp_blocks import gallery, inline, video
 
 SCRIPT_DIR = pathlib.Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parents[1]
-STAGE = REPO_ROOT / "content" / "drafts" / "2026-09-27-claude-painted-my-portrait"
+STAGE = REPO_ROOT / "content" / "drafts" / "archive" / "2026-09-27-claude-painted-my-portrait"
 IMAGES = STAGE / "images"
 
 VIDEO_RE = re.compile(r"^\[\[VIDEO\]\]$")

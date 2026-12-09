@@ -29,7 +29,7 @@ seo:
 source_pack:
   video: https://www.youtube.com/watch?v=sxDwQRTZfCA
   supersedes:
-    - content/drafts/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/
+    - content/drafts/archive/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/
     - content/drafts/2026-05-21-i-wont-fake-the-people-who-showed-up/
     - content/drafts/2026-05-21-speak-it-into-existence-ai-voice-first-workflows/
 images:

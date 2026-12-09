@@ -302,7 +302,7 @@ Tracked in the repo under `content/**/*.html`:
 | Total bytes | 140,862 |
 | Total `!important` | 219 |
 
-Largest: `keynotes-2026/wp-payloads/publications.html` (10,204 B), `work.html` (10,136 B / 17 `!important`), `about.html` and `podcast-guesting-page-epk.html` and `responsible-ai-professional.html` (9,853 B / 17 each), `content/drafts/2026-07-24-sponsor-deck/post.html` (7,752 B / 22).
+Largest: `keynotes-2026/wp-payloads/publications.html` (10,204 B), `work.html` (10,136 B / 17 `!important`), `about.html` and `podcast-guesting-page-epk.html` and `responsible-ai-professional.html` (9,853 B / 17 each), `content/drafts/archive/2026-07-24-sponsor-deck/post.html` (7,752 B / 22).
 
 Observed **live**, as unattributed `<style>` tags (no `id` attribute — i.e. not a WordPress enqueue) on 8 of 80 routes:
 

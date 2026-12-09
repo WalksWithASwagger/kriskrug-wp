@@ -25,7 +25,7 @@ Track A · draft/post review only · **no publish, no WP writes, no new backlink
 
 Local review package (May 19, stale vs live body):
 
-- `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/` (`post.md`, `post.html`, SEO, links, image brief, publish-gate)
+- `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/` (`post.md`, `post.html`, SEO, links, image brief, publish-gate)
 - Source inventory: `content/source-packs/keynotes-2026/media-appearances/public-source-inventory-2026-05-19.md`
 - Historical gates: `APPEARANCES-ROUNDUP-*-2026-05-19.md`
 
@@ -50,7 +50,7 @@ No publish blockers remain — it is published.
 
 **Hard blockers before treating #95 as fully done / closable without follow-up:**
 
-1. **Local draft package drift.** `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.*` and `publish-gate.md` still describe draft-only / Rafiki-required state. Anyone reusing the package would overwrite live with an older body. Sync or archive before any future connector pass.
+1. **Local draft package drift.** `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.*` and `publish-gate.md` still describe draft-only / Rafiki-required state. Anyone reusing the package would overwrite live with an older body. Sync or archive before any future connector pass.
 2. **Issue metadata stale.** GitHub #95 still reads as pre-publish draft review (`needs-human-review`, `swarm-parked`). Human should update scope to “post-publish polish + hub backlinks” or close with a follow-up issue.
 
 ## Backlink risks
@@ -104,7 +104,7 @@ Everything else (CBC, IndigiGenius, Horizons, E-ChannelNews, four podcasts, host
 1. KK: accept “already published; #95 becomes polish + selective hub links” or close #95 and file a small follow-up.
 2. Optional body polish: E-ChannelNews, Rachel locale, Teen2Life episode, Human Biography owned link, footer date, community-archive phrasing.
 3. Optional hub links (separate explicit approval): Speaking (high), Publications (medium), About (medium), CBC post reciprocal (low).
-4. Resync or archive `content/drafts/2026-05-19-ai-media-appearances-podcast-guesting/` so it cannot be republished as a create.
+4. Resync or archive `content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/` so it cannot be republished as a create.
 
 ## Method
 

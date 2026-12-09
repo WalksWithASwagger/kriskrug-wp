@@ -42,7 +42,7 @@ figures. This round:
 4. Does not PATCH WordPress.
 
 The May 24 package
-(`content/drafts/2026-05-24-zero-to-one-from-meetup-to-movement-bc-ais-grassroots-journey/`)
+(`content/drafts/archive/2026-05-24-zero-to-one-from-meetup-to-movement-bc-ais-grassroots-journey/`)
 is stale: third person, Individual $240/year, closer still 130. Live is already
 a later rewrite of that source. This payload starts from live, not from May 24.
 

@@ -8,7 +8,7 @@ This folder supports the refreshed `/podcast-guesting-page-epk/`, a possible med
 
 - `public-source-inventory-2026-05-19.md` - source-backed appearance inventory.
 - `podcast-epk-refresh-package.md` - recommended EPK structure and publish gate.
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/` - polished standalone support-post package.
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/` - polished standalone support-post package.
 
 ## Current Editorial Decision
 

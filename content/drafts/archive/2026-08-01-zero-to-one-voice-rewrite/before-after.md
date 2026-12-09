@@ -7,7 +7,7 @@ Proposed quotes are from `proposed-content-raw.html`.
 **Membership ruling (KK, #615, 2026-08-01):** publish **$340/year** and **300 members** as the current figures. Recast historical 130 / $240 lines rather than leave them sitting next to the current numbers.
 
 The May 24 local package at
-`content/drafts/2026-05-24-zero-to-one-from-meetup-to-movement-bc-ais-grassroots-journey/`
+`content/drafts/archive/2026-05-24-zero-to-one-from-meetup-to-movement-bc-ais-grassroots-journey/`
 is **stale**. It is still third person, still prices Individual at $240/year, and
 still closes on 130 paid members. Live is already a later rewrite of that source
 (Individual $340, closer 300). This payload starts from live, not from May 24.

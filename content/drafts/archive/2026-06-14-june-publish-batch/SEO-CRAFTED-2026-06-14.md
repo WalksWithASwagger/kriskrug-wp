@@ -1,6 +1,6 @@
 # SEO craft — batch 1 (top recent posts) — review before write (#36)
 
-**19 posts crafted.** KK: edit any value, then I apply via `make seo-backfill EXECUTE=1 FROM_FILE=content/drafts/seo-crafted-approved-2026-06-14.json` (overwrite mode, slug-guarded, records old values). Only the fields shown change; everything else is left as-is.
+**19 posts crafted.** KK: edit any value, then I apply via `make seo-backfill EXECUTE=1 FROM_FILE=content/drafts/archive/2026-06-14-june-publish-batch/seo-crafted-approved-2026-06-14.json` (overwrite mode, slug-guarded, records old values). Only the fields shown change; everything else is left as-is.
 
 ### 11826 — `web-summit-vancouver-2026`
 - **title** (54ch): Web Summit Vancouver 2026: The Signal Was Already Here

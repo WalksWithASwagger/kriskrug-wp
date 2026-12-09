@@ -93,7 +93,7 @@ import json, os, urllib.request, base64, pathlib
 user = os.environ['WP_USER']
 pw = os.environ['WP_APP_PASSWORD']
 auth = 'Basic ' + base64.b64encode(f'{user}:{pw}'.encode()).decode()
-payload = pathlib.Path('content/drafts/2026-08-01-zero-to-one-voice-rewrite/proposed-content-raw.html').read_text(encoding='utf-8')
+payload = pathlib.Path('content/drafts/archive/2026-08-01-zero-to-one-voice-rewrite/proposed-content-raw.html').read_text(encoding='utf-8')
 url = 'https://kriskrug.co/wp-json/wp/v2/posts/12034?context=edit'
 req = urllib.request.Request(url, headers={'Authorization': auth, 'User-Agent': 'kriskrug-ops/612'})
 with urllib.request.urlopen(req, timeout=90) as resp:

@@ -15,7 +15,7 @@ Grounded in the kk-kb research pack for Issue #2939 (PR #2952) and polished unde
 - `content/media/interviews/2026-07-16-business-in-vancouver-daisy-xiong-recap.md` — safe public proof points
 - `content/media/interviews/2026-07-16-business-in-vancouver-daisy-xiong-debrief.md` — internal claim gate only; not for publish
 - `content/media/interviews/2026-07-16-business-in-vancouver-daisy-xiong-transcript.md` — quote source of truth
-- Research pack: `content/drafts/2026-07-31-ai-lands-inside-every-profession/{sources,internal-links,claims-ledger,image-candidates,voice-pass}.md`
+- Research pack: `content/drafts/archive/2026-07-31-ai-lands-inside-every-profession/{sources,internal-links,claims-ledger,image-candidates,voice-pass}.md`
 
 ## Operating / org proof
 

@@ -3,7 +3,7 @@
 **Issue:** [#402](https://github.com/WalksWithASwagger/kriskrug-wp/issues/402)  
 **Evidence window (issue):** Search Console, ~90 days ending 2026-07-16  
 **Mode:** repo + public read-only. No live WP writes. No private GSC export in this packet.  
-**Related repo context:** `docs/current-state/SEO-INDEXING-RUNBOOK.md`, `fixes/issue-328-most-benevolent-seo-handoff-2026-07-12.md`, `content/drafts/SEO-CRAFTED-2026-06-14*.md`, `content/drafts/pillars/`, `content/drafts/2026-05-23-you-cant-drink-data/`
+**Related repo context:** `docs/current-state/SEO-INDEXING-RUNBOOK.md`, `fixes/issue-328-most-benevolent-seo-handoff-2026-07-12.md`, `content/drafts/SEO-CRAFTED-2026-06-14*.md`, `content/drafts/pillars/`, `content/drafts/archive/2026-05-23-you-cant-drink-data/`
 
 Each row is a query/entity from the issue, mapped to the best known on-site URL(s) as of public probes on 2026-07-26.
 
@@ -50,8 +50,8 @@ Each row is a query/entity from the issue, mapped to the best known on-site URL(
 
 - Issue #402 body (keyword list + acceptance criteria)
 - `fixes/issue-328-most-benevolent-seo-handoff-2026-07-12.md`
-- `content/drafts/SEO-CRAFTED-2026-06-14.md` (+ batches 2-4)
-- `content/drafts/2026-05-23-you-cant-drink-data/`
+- `content/drafts/archive/2026-06-14-june-publish-batch/SEO-CRAFTED-2026-06-14.md` (+ batches 2-4)
+- `content/drafts/archive/2026-05-23-you-cant-drink-data/`
 - `content/drafts/pillars/vancouver-ai-ecosystem.v2.html`, `ai-ethics-philosophy.v2.html`
 - `docs/current-state/SEO-INDEXING-RUNBOOK.md`
 - `docs/current-state/reports/seo-audit-20260617-leftover-lanes.csv`

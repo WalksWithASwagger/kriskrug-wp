@@ -10,7 +10,7 @@ Two new kriskrug.co project posts authored and staged as WordPress **drafts**, p
 | One Booth, One Afternoon, Eleven Songs: The Ethọ́s Lab Block Party Album | **12357** | https://kriskrug.co/wp-admin/post.php?post=12357&action=edit |
 | Everyone Else Made a Souvenir. We Made the Receipt. (Vancouver Made / MADE ON) | **12363** | https://kriskrug.co/wp-admin/post.php?post=12363&action=edit |
 
-- Draft packages: `content/drafts/2026-06-23-ethos-lab-block-party/`, `content/drafts/2026-06-23-vancouver-made-world-cup/` (post.md, post.html, seo-meta.md, alt-text.md, internal-links.md, images/, publish.log).
+- Draft packages: `content/drafts/archive/2026-06-23-ethos-lab-block-party/`, `content/drafts/archive/2026-06-23-vancouver-made-world-cup/` (post.md, post.html, seo-meta.md, alt-text.md, internal-links.md, images/, publish.log).
 - Both: category `AI for Creatives`, showpiece blocks (pullquotes + separators + galleries), KK voice, zero em dashes, every hyperlink curl-checked 200, all images rewritten to kriskrug.co uploads.
 - Ethọ́s: 7 album-art images (no faces), 13 links. Vancouver Made: 11 kit/award images, 17 links.
 

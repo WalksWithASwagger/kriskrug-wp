@@ -16,7 +16,7 @@ One line changes in the Related block:
 `?p=11876` returns 404 to logged-out readers because post 11876 is `private` and
 always was. Its own permalink 404s too, so there is nothing to resolve it to.
 11876 was retired on purpose. See
-[`../../2026-05-21-the-75-percent-rule-ai-art-adjacent-work/SUPERSEDED.md`](../../2026-05-21-the-75-percent-rule-ai-art-adjacent-work/SUPERSEDED.md).
+[`../../archive/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/SUPERSEDED.md`](../../archive/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/SUPERSEDED.md).
 Its argument now lives in post 12327 under "Galiano, Midjourney, and the
 Orbit Around the Art." The link points there, keeping 11876's title as the anchor.
 

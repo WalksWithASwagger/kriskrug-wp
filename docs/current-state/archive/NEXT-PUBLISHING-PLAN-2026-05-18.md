@@ -87,7 +87,7 @@ The full authenticated draft-title inventory should stay out of this public repo
 
 ### 1. Sovereign AI for Whom?
 
-**Local pack:** `content/drafts/2026-05-13-sovereign-ai-for-whom/`
+**Local pack:** `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/`
 
 **Verdict:** Strongest next candidate, but high-risk. Publish only after a fact-check/human signoff pass.
 
@@ -115,7 +115,7 @@ Recommended next action:
 
 ### 2. Why We Built the Responsible AI Professional Certification
 
-**Local pack:** `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/`
+**Local pack:** `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/`
 
 **Verdict:** Good commercial/educational post, but not next until duplication and internal-link issues are fixed.
 

@@ -12,12 +12,12 @@ Created a media appearance source pack:
 
 Created a local draft candidate:
 
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/post.html`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/seo-meta.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/internal-links.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/alt-text.md`
-- `../../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/publish-gate.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/post.html`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/seo-meta.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/internal-links.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/alt-text.md`
+- `../../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/publish-gate.md`
 
 ## Source Links Checked
 
@@ -39,9 +39,9 @@ Created a local draft candidate:
 ```bash
 git status --short --branch
 git rev-list --left-right --count HEAD...origin/main
-git diff --check -- content/source-packs/keynotes-2026/media-appearances content/drafts/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/post-packages/cbc-ai-sandbox-and-appearance-queue.md content/source-packs/keynotes-2026/README.md docs/current-state/NEXT-ROUND-WORK-2026-05-19.md
-LC_ALL=C rg -n "[^\\x00-\\x7F]" content/source-packs/keynotes-2026/media-appearances content/drafts/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/post-packages/cbc-ai-sandbox-and-appearance-queue.md
-rg -n -i "<standard source-pack sensitive-string pattern>" content/source-packs/keynotes-2026/media-appearances content/drafts/2026-05-19-ai-media-appearances-podcast-guesting
+git diff --check -- content/source-packs/keynotes-2026/media-appearances content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/post-packages/cbc-ai-sandbox-and-appearance-queue.md content/source-packs/keynotes-2026/README.md docs/current-state/NEXT-ROUND-WORK-2026-05-19.md
+LC_ALL=C rg -n "[^\\x00-\\x7F]" content/source-packs/keynotes-2026/media-appearances content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting content/source-packs/keynotes-2026/post-packages/cbc-ai-sandbox-and-appearance-queue.md
+rg -n -i "<standard source-pack sensitive-string pattern>" content/source-packs/keynotes-2026/media-appearances content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting
 ```
 
 ## Publish Gate

@@ -103,8 +103,8 @@ Write the post: `post.md` (frontmatter + body) and `post.html` (Gutenberg body f
 8. CTA: RSVP on Luma; Earlyworm pass (CA$650, ends Aug 15); Call for Talks (Jul 31); sponsor/exhibit. All linked.
 
 ### Build rules
-- Frontmatter contract: mirror `content/drafts/2026-05-13-sovereign-ai-for-whom/post.md` (`title, slug, post_date: '2026-07-26', status: draft, post_type: post, author_wp_id: 1, categories, tags, featured: true, featured_media_id, excerpt, seo{meta_title, meta_description}, images[{file, alt}]`).
-- `post.html` built from `scripts/notion-to-wp/wp_blocks.py` helpers: `hero_image` (FP-1 hero), `inline_image`@460 (wordmark), `gallery` (FP-1 posters), `pullquote`, `heading`, `inline` (links/bold), `separator`. Showpiece reference: `content/drafts/2026-05-23-you-cant-drink-data/`.
+- Frontmatter contract: mirror `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/post.md` (`title, slug, post_date: '2026-07-26', status: draft, post_type: post, author_wp_id: 1, categories, tags, featured: true, featured_media_id, excerpt, seo{meta_title, meta_description}, images[{file, alt}]`).
+- `post.html` built from `scripts/notion-to-wp/wp_blocks.py` helpers: `hero_image` (FP-1 hero), `inline_image`@460 (wordmark), `gallery` (FP-1 posters), `pullquote`, `heading`, `inline` (links/bold), `separator`. Showpiece reference: `content/drafts/archive/2026-05-23-you-cant-drink-data/`.
 - Links: futureproof.website (+/speakers,/tickets,/call-for-talks), luma.com/futureproof-festival, bc-ai.ca(+/events), vancouver.ai, companion posts `kriskrug.co/2026/06/01/long-road-to-futureproof/` and `kriskrug.co/2024/10/10/future-proof-inside-vancouvers-thriving-ai-ecosystem/`; optional lineage `fatalefestival.com`.
 - Also write `seo-meta.md`, `alt-text.md`, `internal-links.md`.
 

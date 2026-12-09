@@ -87,7 +87,7 @@ Prepared on 2026-05-19 as local draft folders only:
 - `../../drafts/2026-05-19-horizons-ai-models-future-machine-learning/`
 - `../../drafts/2026-05-19-ai-keynote-chaos-creativity-channelnext/`
 - `../../drafts/2026-05-19-dear-ai-bass-coast-brain-stage/`
-- `../../drafts/2026-05-19-ai-media-appearances-podcast-guesting/`
+- `../../drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting/`
 
 ## Safety Notes
 

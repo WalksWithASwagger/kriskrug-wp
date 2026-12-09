@@ -223,7 +223,7 @@ Run bounded swarms, not one giant backlog blast.
 | Worker | Track | Scope | Output |
 |---|---|---|---|
 | Connector safety | A | `scripts/notion-to-wp/`, issue `#75` | Category routing, diff/review gate, tests, docs |
-| Draft prep | A | `content/drafts/2026-05-13-sovereign-ai-for-whom/` | Clean local draft pack, fact-check checklist, no WP write |
+| Draft prep | A | `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/` | Clean local draft pack, fact-check checklist, no WP write |
 | Aurora P0 | B | `aurora/v2` only | Header/nav fix, six-page smoke, screenshots |
 | Issue hygiene | GitHub | Issues and labels only | Stale labels removed, current epics filed/commented |
 | PR triage | GitHub | PRs `#73` and `#74` | Merge/close/park recommendation with evidence |

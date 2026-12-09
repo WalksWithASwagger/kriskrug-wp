@@ -85,9 +85,9 @@ Passed:
 
 ```bash
 jq '.' content/source-packs/keynotes-2026/wp-payloads/page-meta.json >/dev/null
-git diff --check -- content/source-packs/keynotes-2026/wp-payloads/podcast-guesting-page-epk.html content/source-packs/keynotes-2026/wp-payloads/page-meta.json content/source-packs/keynotes-2026/media-appearances content/drafts/2026-05-19-ai-media-appearances-podcast-guesting backup/20260519-105949/page-snapshots
-rg -n -i "<standard source-pack sensitive-string pattern>" content/source-packs/keynotes-2026/wp-payloads/podcast-guesting-page-epk.html content/source-packs/keynotes-2026/wp-payloads/page-meta.json content/source-packs/keynotes-2026/media-appearances content/drafts/2026-05-19-ai-media-appearances-podcast-guesting backup/20260519-105949/page-snapshots
-rg -n "chat\\.openai\\.com|Leave a Reply|Notion S3|podtail\\.se|channelnext-chaos-creativity" content/source-packs/keynotes-2026/wp-payloads/podcast-guesting-page-epk.html content/source-packs/keynotes-2026/media-appearances content/drafts/2026-05-19-ai-media-appearances-podcast-guesting
+git diff --check -- content/source-packs/keynotes-2026/wp-payloads/podcast-guesting-page-epk.html content/source-packs/keynotes-2026/wp-payloads/page-meta.json content/source-packs/keynotes-2026/media-appearances content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting backup/20260519-105949/page-snapshots
+rg -n -i "<standard source-pack sensitive-string pattern>" content/source-packs/keynotes-2026/wp-payloads/podcast-guesting-page-epk.html content/source-packs/keynotes-2026/wp-payloads/page-meta.json content/source-packs/keynotes-2026/media-appearances content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting backup/20260519-105949/page-snapshots
+rg -n "chat\\.openai\\.com|Leave a Reply|Notion S3|podtail\\.se|channelnext-chaos-creativity" content/source-packs/keynotes-2026/wp-payloads/podcast-guesting-page-epk.html content/source-packs/keynotes-2026/media-appearances content/drafts/archive/2026-05-19-ai-media-appearances-podcast-guesting
 ```
 
 No private Notion material, personal contact details, travel data, placeholder ChatGPT links, Notion S3 URLs, or stale Podtail live link remain in the live payload.

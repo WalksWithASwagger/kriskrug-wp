@@ -4,7 +4,7 @@
 **Ranking post:** https://kriskrug.co/2026/05/23/you-cant-drink-data/ (ID 11936)  
 **Hub home:** extend https://kriskrug.co/ai-ethics/ (do not create a competing ethics homepage)  
 **Optional alias:** keep post slug as the query landing; hub section titled "Clean power, water, and compute"  
-**Local draft corpus:** `content/drafts/2026-05-23-you-cant-drink-data/`
+**Local draft corpus:** `content/drafts/archive/2026-05-23-you-cant-drink-data/`
 
 ## Working title / SEO (ethics hub section)
 

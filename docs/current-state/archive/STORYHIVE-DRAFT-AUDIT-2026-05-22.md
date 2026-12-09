@@ -78,7 +78,7 @@ git fetch --prune
 git status --short --branch
 git rev-list --left-right --count HEAD...@{upstream}
 scripts/notion-to-wp/.venv/bin/python -m unittest discover scripts/notion-to-wp/tests
-scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/prepare_review_draft.py content/drafts/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/post.md --no-write --fail-on-warning
+scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/prepare_review_draft.py content/drafts/archive/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/post.md --no-write --fail-on-warning
 scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/prepare_review_draft.py content/drafts/2026-05-21-i-wont-fake-the-people-who-showed-up/post.md --no-write --fail-on-warning
 scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/prepare_review_draft.py content/drafts/2026-05-21-speak-it-into-existence-ai-voice-first-workflows/post.md --no-write --fail-on-warning
 git diff --check

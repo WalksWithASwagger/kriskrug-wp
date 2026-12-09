@@ -53,13 +53,13 @@ Local evidence:
 - `scripts/notion-to-wp/text_polish.py`
 - `scripts/notion-to-wp/README.md`
 - Existing local link audits:
-  - `content/drafts/2026-05-07-web-summit-vancouver-2026/internal-links.md`
-  - `content/drafts/2026-05-14-calling-us-all-in/internal-links.md`
-  - `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/internal-links.md`
-  - `content/drafts/2026-05-13-sovereign-ai-for-whom/internal-links.md`
+  - `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/internal-links.md`
+  - `content/drafts/archive/2026-05-14-calling-us-all-in/internal-links.md`
+  - `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/internal-links.md`
+  - `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/internal-links.md`
   - `content/drafts/2026-05-06-comox-valley-ai-is-becoming-its-own-thing/internal-links.md`
-  - `content/drafts/wp-draft-11178-post-11178/links.txt`
-  - `content/drafts/wp-draft-10594-post-10594/links.txt`
+  - `content/drafts/archive/wp-draft-11178-post-11178/links.txt`
+  - `content/drafts/archive/wp-draft-10594-post-10594/links.txt`
 
 Not inspected in this pass:
 
@@ -241,7 +241,7 @@ Priority posts/pages:
 - `/the-kk-worldview/`
 - `/reconciliation-indigenous-land-acknowledgement/`
 - `/2026/04/17/applied-ethical-ai-responsible-ai-professional-certification-rap/`
-- local draft `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/`
+- local draft `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/`
 - `/2026/02/03/name-the-bias/`
 - `/2025/06/09/ai-ate-the-future/`
 - `/2025/03/09/transcending-techs-darker-impulses/`
@@ -266,7 +266,7 @@ Priority posts/pages:
 - `/2025/04/08/how-indigenomics-ai-is-flipping-the-script-on-economic-power-in-canada/`
 - `/2024/11/14/indigenomics-now-2024-redefining-the-future-of-indigenous-economic-and-digital-sovereignty-through-ai/`
 - `/2024/10/15/indigenous-innovation-in-technology-and-the-future-of-indigenous-economies/`
-- local draft `content/drafts/2026-05-13-sovereign-ai-for-whom/`
+- local draft `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/`
 
 Recommended pattern:
 
@@ -319,9 +319,9 @@ These can be prepared without changing production, then applied by a publisher s
 | Quick win | File/surface | Recommendation |
 |---|---|---|
 | Fix the zero-link Comox draft | `content/drafts/2026-05-06-comox-valley-ai-is-becoming-its-own-thing/internal-links.md` | Add links to Vancouver AI/BC + AI posts, community-building posts, and Work or Contact before any publish attempt. |
-| Strengthen RAP draft before publish decision | `content/drafts/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | Add links to the live RAP post, ethics/worldview material, and media/creative training surfaces, but only after duplicate-risk review. |
-| Build the Sovereign AI bridge | `content/drafts/2026-05-13-sovereign-ai-for-whom/` | Add links to Reconciliation, Indigenomics-related posts, BC + AI, Web Summit, and Work. Human review required before publishing. |
-| Use Web Summit as the model cluster | `content/drafts/2026-05-07-web-summit-vancouver-2026/internal-links.md` | Its 5 internal links are the closest existing local example of a cluster graph; older Web Summit posts should link forward and back when edited. |
+| Strengthen RAP draft before publish decision | `content/drafts/archive/2026-05-16-why-we-built-the-responsible-ai-professional-certification/` | Add links to the live RAP post, ethics/worldview material, and media/creative training surfaces, but only after duplicate-risk review. |
+| Build the Sovereign AI bridge | `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/` | Add links to Reconciliation, Indigenomics-related posts, BC + AI, Web Summit, and Work. Human review required before publishing. |
+| Use Web Summit as the model cluster | `content/drafts/archive/2026-05-07-web-summit-vancouver-2026/internal-links.md` | Its 5 internal links are the closest existing local example of a cluster graph; older Web Summit posts should link forward and back when edited. |
 | Update `LINK_MAP` after hubs exist | `scripts/notion-to-wp/text_polish.py` | Add final canonical hub URLs for `Vancouver AI`, `BC + AI`, `Web Summit Vancouver`, `AI for Creatives`, and `AI for Media` only after URLs are confirmed. |
 | Add hub links to page copy | About, Work, Services, Speaking, Blog, Events | When those pages are next edited, add contextual links to the hub graph. Keep nav/footer changes separate from body copy changes. |
 | Create a tracking checklist before production work | Future issue comment or follow-up doc | Track page/post URL, desired inbound links, desired outbound internal links, anchor text, owner, status, and verification date. |

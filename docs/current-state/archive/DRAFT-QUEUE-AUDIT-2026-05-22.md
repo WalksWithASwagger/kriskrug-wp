@@ -112,7 +112,7 @@ Do not schedule a draft until it passes all of this:
 
 1. **Sovereign AI for Whom?**
    - Local prep pass completed: opening, meta, category, alt text, and HTML alt bug fixed.
-   - Fact-check and publish gates added in `content/drafts/2026-05-13-sovereign-ai-for-whom/`.
+   - Fact-check and publish gates added in `content/drafts/archive/2026-05-13-sovereign-ai-for-whom/`.
    - Guarded WordPress draft `11905` now exists with featured media `11899`.
    - Remaining gate: verify direct stage quotes before restoring them, 150 West Georgia municipal status before stronger wording, TELUS sustainability paperwork, and BC + AI internal metrics.
    - Do not create another draft; review `11905` in wp-admin and schedule only after KK approval.
@@ -145,8 +145,8 @@ git fetch --prune
 git rev-list --left-right --count HEAD...@{upstream}
 scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/draft_queue_audit.py
 scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/draft_queue_audit.py --local-only --format json
-scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py --dry-run content/drafts/2026-05-13-sovereign-ai-for-whom/post.md
-scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py --execute content/drafts/2026-05-13-sovereign-ai-for-whom/post.md
+scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py --dry-run content/drafts/archive/2026-05-13-sovereign-ai-for-whom/post.md
+scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py --execute content/drafts/archive/2026-05-13-sovereign-ai-for-whom/post.md
 scripts/notion-to-wp/.venv/bin/python -m unittest scripts/notion-to-wp/tests/test_draft_queue_audit.py
 scripts/notion-to-wp/.venv/bin/python -m unittest discover scripts/notion-to-wp/tests
 ```

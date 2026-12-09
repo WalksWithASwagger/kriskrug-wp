@@ -4,7 +4,7 @@
 
 ## Verdict
 
-The prior verdict stands: **ships clean.** This post passed a full pre-publish voice audit ("ships clean," Anti-Hero/Friend, no hard-rule violations — `content/drafts/2026-07-07-the-cheer-is-a-cap-table/voice-audit/00-summary.md`), and Phase 1's drift check measured word-level similarity **1.0000** between that audited draft and the live text, with 0 flags on the live snapshot. Per the skill, no re-analysis of unchanged text; this reading is a fresh dodged-tell skim only, and the skim changes nothing.
+The prior verdict stands: **ships clean.** This post passed a full pre-publish voice audit ("ships clean," Anti-Hero/Friend, no hard-rule violations — `content/drafts/archive/2026-07-07-the-cheer-is-a-cap-table/voice-audit/00-summary.md`), and Phase 1's drift check measured word-level similarity **1.0000** between that audited draft and the live text, with 0 flags on the live snapshot. Per the skill, no re-analysis of unchanged text; this reading is a fresh dodged-tell skim only, and the skim changes nothing.
 
 ## What's working
 

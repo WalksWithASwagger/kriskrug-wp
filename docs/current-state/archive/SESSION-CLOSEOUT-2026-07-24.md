@@ -4,7 +4,7 @@
 
 | Surface | Change | Evidence |
 |---|---|---|
-| `/sponsor-deck/` | Photo-led rebuild (Services visual language); packages + stage/community CDN photos | page `12625`; pack `content/drafts/2026-07-24-sponsor-deck/` |
+| `/sponsor-deck/` | Photo-led rebuild (Services visual language); packages + stage/community CDN photos | page `12625`; pack `content/drafts/archive/2026-07-24-sponsor-deck/` |
 | Media library | Site photography 2026 pack uploaded | IDs `12626`–`12629`; `content/source-packs/site-photography-2026/ingestion-live.json` |
 | `/contact/` | Portrait + newsletter CTA (#421) | page `2418`; media `12627`; rollback in `content/drafts/2026-07-24-contact-421/` |
 | Theme CTA | Work with me → `/services/` (earlier same day) | Aurora **1.3.41** live |

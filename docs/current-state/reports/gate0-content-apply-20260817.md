@@ -36,7 +36,7 @@ Snapshot: `backup/20260817T050520Z-12732-futureproof-729/rest-post-12732-before.
 
 ## #612 — post 12034
 
-Payload: `content/drafts/2026-08-01-zero-to-one-voice-rewrite/proposed-content-raw.html` (PR #803). Live `content.raw` still matched the 2026-08-01 snapshot hash `01541a3de9df42e0…` before write. Identity: id 12034, slug `zero-to-one-from-meetup-to-movement-bc-ais-grassroots-journey`, title starts `Zero to One`. Payload had 0 chars above U+00FF.
+Payload: `content/drafts/archive/2026-08-01-zero-to-one-voice-rewrite/proposed-content-raw.html` (PR #803). Live `content.raw` still matched the 2026-08-01 snapshot hash `01541a3de9df42e0…` before write. Identity: id 12034, slug `zero-to-one-from-meetup-to-movement-bc-ais-grassroots-journey`, title starts `Zero to One`. Payload had 0 chars above U+00FF.
 
 Public HTML: `I opened my studio doors` 1, `Kris Krüg opened the doors` 0, `As Krüg stated` 0, `130 paid members` 0, `$240` 0, `$340/year` present, `300 members` present, body em dash 0. `modified_gmt` 2026-08-17T05:05:29.
 

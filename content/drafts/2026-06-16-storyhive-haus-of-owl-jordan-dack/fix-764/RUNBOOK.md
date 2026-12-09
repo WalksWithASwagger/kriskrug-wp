@@ -25,7 +25,7 @@ readers. Its own permalink 404s too:
 `/2026/06/11/the-75-percent-rule-ai-art-adjacent-work/` (verified 404,
 2026-08-15). **There is no permalink for 11876 to resolve to.**
 
-It was deliberately retired. `content/drafts/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/SUPERSEDED.md`
+It was deliberately retired. `content/drafts/archive/2026-05-21-the-75-percent-rule-ai-art-adjacent-work/SUPERSEDED.md`
 records the call: an automated "blog gap" pass split the STORYHIVE interview into
 three thin idea essays, KK wanted **one** cited companion instead, and 11876's
 argument was folded into post **12327** under the heading "Galiano, Midjourney,

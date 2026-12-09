@@ -156,8 +156,8 @@ A case-insensitive scan of committed `HEAD` before this packet was added found 1
 - `content/drafts/2026-06-16-storyhive-haus-of-owl-jordan-dack/post.html`
 - `content/drafts/2026-06-16-storyhive-haus-of-owl-jordan-dack/pre-edit-snapshot-12327-20260618-034657Z.json`
 - `content/drafts/2026-06-16-storyhive-haus-of-owl-jordan-dack/pre-publish-snapshot-20260618-032738Z.json`
-- `content/drafts/SEO-CRAFTED-2026-06-14-batch3.md`
-- `content/drafts/seo-crafted-approved-2026-06-14-batch3.json`
+- `content/drafts/archive/2026-06-14-june-publish-batch/SEO-CRAFTED-2026-06-14-batch3.md`
+- `content/drafts/archive/2026-06-14-june-publish-batch/seo-crafted-approved-2026-06-14-batch3.json`
 - `content/drafts/pillars/ai-for-creatives.html`
 - `content/drafts/pillars/ai-for-creatives.v2.html`
 - `content/categorization-plan-2026-05-15.json`
