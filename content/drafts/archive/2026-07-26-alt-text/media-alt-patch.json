@@ -2,7 +2,7 @@
   "issue": 4,
   "captured": "2026-07-26",
   "status": "draft-awaiting-KK",
-  "notes": "Not applied. Requires WP creds + KK approval. Execute via: python3 scripts/public_image_audit.py --execute --media-alt-file content/drafts/2026-07-26-alt-text/media-alt-patch.json",
+  "notes": "Not applied. Requires WP creds + KK approval. Execute via: python3 scripts/public_image_audit.py --execute --media-alt-file content/drafts/archive/2026-07-26-alt-text/media-alt-patch.json",
   "items": [
     {
       "media_id": 6835,

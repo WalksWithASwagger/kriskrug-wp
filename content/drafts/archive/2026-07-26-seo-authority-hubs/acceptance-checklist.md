@@ -1,6 +1,6 @@
 # Acceptance checklist - #402 SEO authority hubs
 
-Packet path: `content/drafts/2026-07-26-seo-authority-hubs/`  
+Packet path: `content/drafts/archive/2026-07-26-seo-authority-hubs/`  
 Mode: Track A draft only. No live WordPress writes in this PR.
 
 ## Issue acceptance criteria
