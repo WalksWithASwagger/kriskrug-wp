@@ -27,7 +27,7 @@ flagged Historical).
 ## Tier B — new pages, create-only, low-risk
 | Issue | Artifact | Status |
 |-------|----------|--------|
-| #48 Accessibility Statement | `content/drafts/accessibility-statement-2026-05/` | ✅ WP page draft `11886` created |
+| #48 Accessibility Statement | `content/drafts/archive/accessibility-statement-2026-05/` | ✅ WP page draft `11886` created |
 | #44 AI Glossary | `content/drafts/ai-glossary-2026-05/` | ✅ WP page draft `11887` created |
 | #18 Vancouver AI Community page | — | ⚠️ **NOT staged** — no deployable page artifact exists. Only unrelated Vancouver blog drafts. Needs authoring before it can ship. Reclassify out of "ready". |
 
