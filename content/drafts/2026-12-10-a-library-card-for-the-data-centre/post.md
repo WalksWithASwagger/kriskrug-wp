@@ -1,10 +1,10 @@
 ---
-title: "A Library Card for the Data Centre"
+title: "Deal Us In"
 slug: "a-library-card-for-the-data-centre"
 status: draft
 author: "Kris Krüg"
 author_wp_id: 1
-excerpt: "What should BC get back from an AI data centre? A share of the compute, with a front door: a community compute centre in the building. Whoever goes first gets the story."
+excerpt: "What should BC get back from an AI data centre? My starting number is 20% of the compute, with a community compute centre in the building, open like a library. Whoever goes first gets the story."
 categories:
   - "Responsible AI & Policy"
 tags:
@@ -13,10 +13,10 @@ tags:
   - vancouver
   - sovereign-ai
   - ai-policy
-featured_image: images/a-library-card-for-the-data-centre-hero-v2.jpg
+featured_image: images/deal-us-in-data-centre-hero.jpg
 featured: false
 seo:
-  meta_title: "A Library Card for the Data Centre | Kris Krüg"
+  meta_title: "Deal Us In: What BC Should Get Back From AI Data Centres | Kris Krüg"
   meta_description: "Kris Krüg on what BC should get back from AI data centres: a share of the compute, and a community compute centre with a front door, open like a library."
 sources:
   council_remarks: https://kriskrug.co/2026/11/18/vancouver-ai-data-centres-public-benefit/
@@ -40,14 +40,14 @@ This week I put a number on it.
 
 Here's the principle. AI infrastructure built on BC land, with BC power, should put a share of its compute back into the community it lands in. And that share should have a front door.
 
->>> AI infrastructure built on BC land, with BC power, should put a share of its compute back into the community it lands in.
-
 I mean a community compute centre. A real, physical place inside the building, with public access to the GPUs, run by a nonprofit with real community connections. Walk in with a question, the way you'd walk into a library, before you have a company or a budget. First Nations, research institutions, charities, early-career founders and entrepreneurs. People who don't have access otherwise.
 
 This isn't hypothetical. **Sev Geraskin** and the Economy of Wisdom Foundation have already done the serious design work. Their [Compute Community Centre for the People](https://economyofwisdom.org/compute-community-centre/) is a community centre with a compute room inside it, on the public library model. No membership, no purchase, no appointment. Public AI terminals, a commons and an event floor, and a plan that grows into twelve permanent homes upstairs, open 24 hours and staffed by people hired from the neighbourhood.
 
 ![Sev Geraskin speaks into a microphone on stage at Futureproof Festival, in front of a slide that asks: Who owns the infrastructure underneath all this?](file:sev-geraskin-futureproof-2026-10-29.webp)
 *Sev Geraskin at Futureproof Festival, October 29, 2026. Photo: Michelle Diamond / Diamond's Edge Photography.*
+
+>>> Walk in with a question, the way you'd walk into a library, before you have a company or a budget.
 
 Sev built the idea out of real rooms: the ANAF Unit 26 clubroom on East 49th, the Brighouse branch of the Richmond library, and the Downtown Eastside, where he and **April Ai** interviewed 51 residents in March. Then he costed it, line by line. Year one comes to $30,544. That buys 32 events in borrowed rooms, a part-time coordinator and a new society to run the place. That's what getting started costs.
 
@@ -59,8 +59,6 @@ It's the Foundation's plan, not mine. BC + AI is proud to be a supporter, and I'
 My starting number for that share is 20% of what the building produces. Put a number on it and people can hold you to it.
 
 This isn't a shot at anybody. Vancouver has two data centre proposals in front of it right now, at [150 West Georgia](https://shapeyourcity.ca/150-w-georgia-st) and in the old Hootsuite building at [111 East 5th](https://www.shapeyourcity.ca/111-e-5). The developers behind them, and any federal partners who join that table, could be the first to do this. If they are, I'll be the loudest person in BC telling the world about it. Whoever goes first gets the story.
-
->>> Whoever goes first gets the story.
 
 The sharing part isn't 100% my idea either, so I feel comfortable saying it's a damn good one. Sam Altman has floated something like it at national scale: take a big share of the tokens coming out of a country's AI infrastructure and deal every citizen in. Not everybody needs tokens. Plenty of people are living hand to mouth. So let them sell theirs on a marketplace to people who'll put them to work. As the infrastructure grows, so does everybody's stake.
 
@@ -96,14 +94,18 @@ At Futureproof in October, Naomi Klein sat down with **Catherine Warren** and sa
 
 So the people at those meetings aren't only talking about water and megawatts. They're talking about surveillance, consolidation, jobs, their kids, what to tell their kid to study. A generalized dissatisfaction. Correcting their stats misses the point.
 
+>>> Alternatives come out of networks of resistance.
+
 ![A protester uses a red marker to add lettering to a cardboard sign on the grass.](media:12909)
 *Making signs at Vancouver's [data centre protest](https://kriskrug.co/2026/10/04/whos-the-thirsty-little-democracy/), October 3, 2026. Photo: Kris Krüg.*
 
 And here's what I actually hear out there. Nobody's saying burn it down. They're saying there are better ways to join the AI economy than doing it on Silicon Valley's terms. A lot of the people saying that are technologists and entrepreneurs too. That's why I go to [the protests](https://kriskrug.co/2026/11/30/data-centre-protest-gallery/) and run an AI professional network at the same time. Alternatives come out of networks of resistance.
 
-On Sunday about 45 professional artists came out to an East Van mark-making session for **Nessa Palmer**'s *Artificial* project. Nessa put prompts and QR codes on posters around the neighbourhood and pulled in thousands of anonymous responses, everything from "I love it" to "it's awful." Now artists are turning them into a zine that goes back to the streets it came from. That's consultation too. It just doesn't come with a catering budget.
+On Sunday about 45 professional artists came out to an East Van mark-making session for **Nessa Palmer**’s *Artificial* project. Nessa put prompts and QR codes on posters around the neighbourhood and pulled in thousands of anonymous responses, everything from "I love it" to "it's awful." Now artists are turning them into a zine that goes back to the streets it came from. That's consultation too. It just doesn't come with a catering budget.
 
 There are good signs. [Eight BC companies](https://techcouver.com/2026/11/26/firms-federal-support-innovative-solutions-utilize-ai/) got federal money under the Sovereign AI Compute Strategy on November 26. Somebody's paying attention, and our ecosystem got its act together enough to put in de-risked, legit proposals at the right time. I'll take that as a pat on the back for all of us.
+
+>>> That's consultation too. It just doesn't come with a catering budget.
 
 Our own community has about ten data centre operators in it, and three small community compute projects incubating right now. People building local AI in a clean, green, just way, without shipping their data to America.
 
@@ -115,9 +117,9 @@ Done right means a few things.
 
 **Transparency first.** Last winter's one-week online consultation called a billion-dollar AI data centre a "bulk data storage facility" and didn't name the partners behind it. By the time the big announcement landed in May, people were already pissed. I think we've all learned from that. Motion 10 asked City staff to define AI data centres as their own thing, separate from bulk data storage. Next time: name the partners, call it what it is, and put real dollars behind the consultation. There's no downside to openness here.
 
-**Power that leaves room for everyone else.** BC capped new power for AI data centres at [300 megawatts in the first two-year window](https://bc-ai.ca/news/ai-is-heavy-industry-now). The two Vancouver proposals were pitched to [peak at up to 126 megawatts between them](https://thetyee.ca/News/2026/05/25/Questions-AI-Data-Centres-Vancouver/). Put a couple of builds that size against a cap that small and think about what's left for everybody else in BC doing AI. Not much. Whatever strategy comes next probably has to revisit that cap. We don't want to be the mining post of the empire out here. We want a creative, innovative economy that runs on clean, green, just tokens we make here, instead of buying them from Seattle or Alberta on their terms.
-
 >>> We don't want to be the mining post of the empire out here.
+
+**Power that leaves room for everyone else.** BC capped new power for AI data centres at [300 megawatts in the first two-year window](https://bc-ai.ca/news/ai-is-heavy-industry-now). The two Vancouver proposals were pitched to [peak at up to 126 megawatts between them](https://thetyee.ca/News/2026/05/25/Questions-AI-Data-Centres-Vancouver/). Put a couple of builds that size against a cap that small and think about what's left for everybody else in BC doing AI. Not much. Whatever strategy comes next probably has to revisit that cap. We don't want to be the mining post of the empire out here. We want a creative, innovative economy that runs on clean, green, just tokens we make here, instead of buying them from Seattle or Alberta on their terms.
 
 **Something tangible people can point to.** "That thing's going in, but my kid's school now has clean, green, sovereign tokens." "But we're funding startups." "But the community compute library opened." Real things, in real neighbourhoods.
 
