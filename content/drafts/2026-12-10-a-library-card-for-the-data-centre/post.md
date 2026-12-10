@@ -13,7 +13,7 @@ tags:
   - vancouver
   - sovereign-ai
   - ai-policy
-featured_image: images/a-library-card-for-the-data-centre-hero.jpg
+featured_image: images/a-library-card-for-the-data-centre-hero-v2.jpg
 featured: false
 seo:
   meta_title: "A Library Card for the Data Centre | Kris Krüg"
@@ -51,7 +51,7 @@ This isn't hypothetical. **Sev Geraskin** and the Economy of Wisdom Foundation h
 
 Sev built the idea out of real rooms: the ANAF Unit 26 clubroom on East 49th, the Brighouse branch of the Richmond library, and the Downtown Eastside, where he and **April Ai** interviewed 51 residents in March. Then he costed it, line by line. Year one comes to $30,544. That buys 32 events in borrowed rooms, a part-time coordinator and a new society to run the place. That's what getting started costs.
 
-![Screenshot of the Economy of Wisdom Foundation's Compute Community Centre for the People page. Headline: Where do we gather? Below it, an illustration of a four-storey glass building full of people at dusk, with a planted roof and a busy sidewalk.](file:economy-of-wisdom-compute-community-centre-page-2026-12-10.jpg)
+![Screenshot of the Economy of Wisdom Foundation's Compute Community Centre for the People page. Headline: Where do we gather? Below it, an illustration of a four-storey glass building full of people at dusk, with a planted roof and a busy sidewalk.](file:economy-of-wisdom-compute-community-centre-page-2026-12-10-clean.jpg)
 *The Compute Community Centre for the People, as proposed at [economyofwisdom.org](https://economyofwisdom.org/compute-community-centre/). The building is the Foundation's illustration. Nothing has been built or sited yet. Screenshot from December 10, 2026. © 2026 Economy of Wisdom Foundation, CC BY-NC-ND 4.0.*
 
 It's the Foundation's plan, not mine. BC + AI is proud to be a supporter, and I'm in as a collaborator. It's the most concrete version of this idea I've seen anywhere in BC.
