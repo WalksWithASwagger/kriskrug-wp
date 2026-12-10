@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage "A Library Card for the Data Centre" (community compute, 2026-12-10)
+"""Stage "Deal Us In" (community compute, 2026-12-10)
 as a WordPress post on kriskrug.co.
 
 Dry-run by default. --execute creates the DRAFT; --update refreshes the
@@ -51,7 +51,7 @@ PUBLISH = "--publish" in sys.argv[1:]
 OFFLINE = "--offline" in sys.argv[1:]
 WRITE = FLAGS.write or PUBLISH
 
-TITLE = "A Library Card for the Data Centre"
+TITLE = "Deal Us In"
 SLUG = "a-library-card-for-the-data-centre"
 CATEGORY_IDS = [category_id("responsible-ai-policy")]
 TAG_IDS = [
@@ -62,22 +62,23 @@ TAG_IDS = [
     1731,
 ]  # both-hands-full, data-centres, vancouver, sovereign-ai, ai-policy
 EXCERPT = (
-    "What should BC get back from an AI data centre? A share of the compute, with a "
-    "front door: a community compute centre in the building. Whoever goes first gets "
-    "the story."
+    "What should BC get back from an AI data centre? My starting number is 20% of the "
+    "compute, with a community compute centre in the building, open like a library. "
+    "Whoever goes first gets the story."
 )
 SEO_META = build_seo_meta(
-    "A Library Card for the Data Centre | Kris Krüg",
+    "Deal Us In: What BC Should Get Back From AI Data Centres | Kris Krüg",
     "Kris Krüg on what BC should get back from AI data centres: a share of the compute, "
     "and a community compute centre with a front door, open like a library.",
 )
 HERO = (
-    "a-library-card-for-the-data-centre-hero-v2.jpg",
-    "The words A library card for the data centre above a photo of Kris Krüg on stage "
-    "at a Vancouver AI meetup, facing a theatre full of raised hands.",
+    "deal-us-in-data-centre-hero.jpg",
+    "Collage with the words Deal Us In, built from a real photograph of Kris Krüg "
+    "speaking into a microphone and pointing up, with illustrated hands holding cards "
+    "that show a lightning bolt, a salmon, a key, a computer chip, a house and a fist.",
 )
 EXPECTED_IMAGES = 4
-EXPECTED_PULLQUOTES = 3
+EXPECTED_PULLQUOTES = 4
 MIME_BY_SUFFIX = {
     ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg",
