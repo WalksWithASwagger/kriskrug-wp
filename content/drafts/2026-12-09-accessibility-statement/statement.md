@@ -100,7 +100,7 @@ Testing so far is self-evaluation: automated scans on a handful of busy pages, p
 
 ## About this statement
 
-Last reviewed: December 9, 2026.
+Last reviewed: December 10, 2026.
 
 I'll update this page when the theme changes in a meaningful way, when an audit finishes, when someone reports a barrier, or when I clear something on the list above. If this page goes stale, that's a bug too. Tell me.
 
