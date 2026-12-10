@@ -113,12 +113,12 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
         cls.parser.feed(cls.payload)
 
     def test_complete_reverse_chronological_inventory(self):
-        self.assertEqual(11, len(re.findall(r'<(?:article|a) class="kk-press-feature[ "]', self.payload)))
+        self.assertEqual(13, len(re.findall(r'<(?:article|a) class="kk-press-feature[ "]', self.payload)))
         self.assertEqual(31, self.payload.count('<article class="kk-press-entry'))
         self.assertEqual(25, self.payload.count("<li><time"))
 
         dates = re.findall(r'datetime="(\d{4}-\d{2}-\d{2})"', self.payload)
-        self.assertEqual(67, len(dates))
+        self.assertEqual(69, len(dates))
         self.assertEqual(sorted(dates, reverse=True), dates)
 
     def test_hero_ledger_matches_actual_dated_entries(self):
