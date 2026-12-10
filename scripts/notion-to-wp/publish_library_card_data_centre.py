@@ -72,7 +72,7 @@ SEO_META = build_seo_meta(
     "and a community compute centre with a front door, open like a library.",
 )
 HERO = (
-    "a-library-card-for-the-data-centre-hero.jpg",
+    "a-library-card-for-the-data-centre-hero-v2.jpg",
     "The words A library card for the data centre above a photo of Kris Krüg on stage "
     "at a Vancouver AI meetup, facing a theatre full of raised hands.",
 )
