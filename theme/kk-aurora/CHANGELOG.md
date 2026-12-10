@@ -24,7 +24,8 @@ When you cut a new release, add a line here and follow
 **Deployed:** On main. Not deployed yet.
 Footer accessibility link (#48):
 - `parts/footer.html` adds `Accessibility` (`/accessibility/`) to the Utility column, between Privacy and Contact. The accessibility statement went live as page 11886 on 2026-12-10.
-- Release note: one template part only; no CSS, JS or PHP behaviour changed. After the swap, purge caches and read back the footer logged out.
+- `parts/journal-footer.html` (the writing footer on `/blog/`, single posts, search and the index) adds the same link at the end of its nav, after RSS, so every page type carries it.
+- Release note: two template parts only; no CSS, JS or PHP behaviour changed. After the swap, purge caches and read back the footer logged out.
 
 ## 1.7.6
 **Deployed:** LIVE via SFTP on 2026-12-05 at 16:19 America/Vancouver (23:19 UTC) after KK approved the release and typed his go in the project thread. 67 files were staged from `origin/main` 8c3570c and atomically swapped; the 1.7.5 rollback seat is `kk-aurora.bak-1796512733`. Public `style.css` reads 1.7.6 and `make check-live-parity` passes. The cache-busted `/blog/` returns the approved title; the canonical `/blog/` still served the cached 1.7.5 page right after the release because no cache purge ran. Homepage arrows render as → with no `?`, and `/blog/page/2/` and the latest post return 200. The pixel gate did not run.

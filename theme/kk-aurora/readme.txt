@@ -44,6 +44,7 @@ Deploy status for every version lives in `CHANGELOG.md`, the deploy ledger.
 
 = 1.7.7 =
 * footer: link the new `/accessibility/` statement (page 11886, live 2026-12-10) in the Utility column, between Privacy and Contact (#48).
+* journal-footer: add the same `/accessibility/` link at the end of the writing footer nav, so the blog, posts and search pages carry it too (#48).
 
 = 1.7.6 =
 * seo (#1404): the Writing posts page (`/blog/`, first page only) uses its approved `jetpack_seo_html_title` in `inc/seo-title.php`, as singular pages already did. Paged archives and a latest-posts front page keep the fallback title. `tests/seo-title-smoke.php` covers all three cases.
