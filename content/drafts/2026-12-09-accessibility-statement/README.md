@@ -5,10 +5,10 @@ The page copy for `https://kriskrug.co/accessibility/`, refreshed from the best 
 | | |
 |---|---|
 | Copy | `statement.md` (the source of truth for every word on the page) |
-| Payload | `payload.html`, one `wp:html` block, body only. The `# Accessibility` line becomes the WordPress title, so the body starts at H2. SHA-256 `16b924fcd7b9e1c2ce9b759cba4be6c48c86692e1ad930743fab1305d6e8090a` |
+| Payload | `payload.html`, one `wp:html` block, body only. The `# Accessibility` line becomes the WordPress title, so the body starts at H2. SHA-256 `f962d9a173aaa9e9b2a821ddd19768c4e1f69b53e7d0fe3b8465c903fd48a4a8` (December 10 date fix; the December 10 publish wrote `16b924fc...8090a`, which said December 9) |
 | Target | WordPress page, slug `accessibility`. Draft page 11886 may already hold that slug: reuse it, do not create a second page |
 | Issues | #48 (publish umbrella), #288 (draft), #46 (full audit). All closed in July without a page going live |
-| Status | Waiting for Kris's OK on the copy, then his explicit yes for the live write |
+| Status | **Live** since 2026-12-10 15:59:52 UTC as page 11886 (Kris: "publish"). Receipt and pre-write snapshot: [`backup/accessibility-11886-20261210T155935Z/`](../../../backup/accessibility-11886-20261210T155935Z/README.md) |
 
 ## Decisions (Kris: "Go with your recommendations", 2026-12-09)
 
@@ -42,5 +42,6 @@ Also: no Aurora version numbers in the public copy (they go stale), and an AI-as
 
 ## After it is live
 
+- Follow-up write (Kris: "cleanup and ship it", 2026-12-10): "Last reviewed" becomes December 10, 2026, and `page-meta.json` replaces the May excerpt and SEO description, which promised "accommodation requests" and a roadmap. The SEO title stays "Accessibility | Kris Krug".
 - A footer link to `/accessibility/` is a theme change (`theme/kk-aurora/parts/footer.html`, Track B) and needs its own PR and deploy approval.
 - A full audit (#46) is still the real fix behind "partially conformant".
