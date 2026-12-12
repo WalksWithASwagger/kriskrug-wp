@@ -2,6 +2,8 @@
 
 Every claim in `letter.md` and `subject-lines.md`, with the public page it comes from. All checked on **2026-11-12** with logged-out reads. No private sources, no Beehiiv account data and no subscriber data were used.
 
+**December 12 refresh.** The letter now covers all seventeen posts published from November 1 to December 10. The sections drafted on 2026-11-12 (Futureproof, social licence, QA, Canada Now) keep their November rows below. Everything new is in the [December 12 section](#december-12-refresh-new-posts-and-claims) at the end, checked with logged-out reads on 2026-12-12.
+
 ## The November posts
 
 The public REST query `https://kriskrug.co/wp-json/wp/v2/posts?after=2026-10-25T00:00:00` returned four posts (`X-WP-Total: 4`):
@@ -67,3 +69,47 @@ All seven returned HTTP 200 on 2026-11-12, logged out:
 - **November 25 Vancouver AI meetup** ([Luma: nov-vanai](https://luma.com/nov-vanai)): billed as Zoë Zaslow on where human judgement has to sit, Ashley Smith with "Would AI Find You?", and composer Carl Faia with Shelley's Dream from his Artificial Muse residency at SFU's Metacreation Lab. Wednesday, November 25, 6 to 10 PM, H.R. MacMillan Space Centre. A December send lands after it, and nobody knows yet what happened in the room, so it stays out.
 - **November 23 AMPA guest lecture** and **November 5 Prompt Victoria talk** (both on [kriskrug.co/events](https://kriskrug.co/events/)): past by any December send, and no post to point to.
 - **Ticket prices**: Film Club lists CA$20, free for verified BC + AI members; the December meetup is ticketed with no price in its description. Left to the RSVP pages.
+
+## December 12 refresh: new posts and claims
+
+The public REST query `https://kriskrug.co/wp-json/wp/v2/posts?after=2026-11-09T23:59:59&order=asc`, read logged out on 2026-12-12, returned thirteen posts. With the four November posts above, that makes seventeen since Futureproof closed on October 30 ("seventeen posts" in the letter). Scheduled posts aren't visible logged out.
+
+| ID | Date | Post | Letter section |
+|---|---|---|---|
+| 13018 | 2026-11-16 | [Swim Upstream: How AI Animation Actually Gets Made](https://kriskrug.co/2026/11/16/how-ai-animation-actually-gets-made/) | Making things |
+| 13026 | 2026-11-17 | [What Changes After 300](https://kriskrug.co/2026/11/17/bc-ai-year-one/) | Futureproof, then 300 |
+| 13028 | 2026-11-18 | [Let's build something we'd be proud to live beside.](https://kriskrug.co/2026/11/18/vancouver-ai-data-centres-public-benefit/) (City Hall, Motion 10) | Deal us in |
+| 13003 | 2026-11-19 | [I Made a Gorgeous Ghost](https://kriskrug.co/2026/11/19/gorgeous-ghost/) | Making things |
+| 13032 | 2026-11-20 | [What We Teach in the Responsible AI Professional Program](https://kriskrug.co/2026/11/20/what-we-teach-in-the-responsible-ai-professional-program/) | Teaching |
+| 13066 | 2026-11-23 | [Magazines Are Kind of Lucky](https://kriskrug.co/2026/11/23/ai-for-magazines-without-losing-the-plot/) | Teaching |
+| 13004 | 2026-11-24 | [Both Things Are True](https://kriskrug.co/2026/11/24/both-things-are-true/) | Teaching |
+| 13084 | 2026-11-24 | [BC Deleted Its AI Minister. I'll Take the Job.](https://kriskrug.co/2026/11/24/bc-deleted-its-ai-minister/) | The AI file has an owner |
+| 13099 | 2026-11-25 | [The AI File Has an Owner. Now It Needs a Date.](https://kriskrug.co/2026/11/25/bc-mandate-letters-ai-strategy/) | The AI file has an owner |
+| 13103 | 2026-11-26 | [The Data Centre Has a Street Address](https://kriskrug.co/2026/11/26/the-data-centre-has-a-street-address/) | Deal us in |
+| 13109 | 2026-11-30 | [Data Centre Protest Signs & Art](https://kriskrug.co/2026/11/30/data-centre-protest-gallery/) | Deal us in |
+| 12081 | 2026-12-03 | [The Cotton Underwear Problem](https://kriskrug.co/2026/12/03/cotton-underwear-paradox/) (rewritten December 8) | Deal us in |
+| 13753 | 2026-12-10 | [Deal Us In](https://kriskrug.co/2026/12/10/a-library-card-for-the-data-centre/) | Deal us in |
+
+| Letter section | Claim | Source |
+|---|---|---|
+| Opening | "the places where this work actually happens" | Paraphrase of the homepage's "the rooms where this work actually happens", reworded to keep "room" out of the opening. Restore the homepage wording if you prefer it. |
+| Deal us in | November 18 at City Council for Councillor Lucy Maloney's Motion 10; asked the City to count compute itself as a public benefit; GPU hours for students, researchers, nonprofits, founders and Indigenous-led projects; a library model | Deal Us In, paragraph 3; City Hall post excerpt (Motion 10: assessing AI data centres, protecting neighbours, studying public access to compute) |
+| Deal us in | SFU's Bridging the Political Divide dialogue; "I never really got angry this fall. I got snide."; permit, rezoning, grid connection; stand in front of it; register to speak at council; the fight is about agency | The Data Centre Has a Street Address: opening, section "I never got angry. I got snide.", section "The data centre has a street address", and its excerpt ("why the data centre fight is really about agency") |
+| Deal us in | Signs, banners, chalk from six demonstrations in Vancouver and Montréal | Gallery excerpt: "Cardboard placards, protest banners, sidewalk chalk and digital posters from six 2026 demonstrations in Vancouver and Montréal" |
+| Deal us in | The gotcha says I have to pick one; I won't | Cotton Underwear Problem excerpt |
+| Deal us in | December 10; starting number 20% of the compute; community compute centre in the building, open like a library; two proposals at 150 West Georgia and 111 East 5th; "Whoever goes first gets the story." | Deal Us In excerpt and section "Build the data centre, or build inside it" (the compute centre plan is the Foundation's, credited in the post; the letter doesn't claim it as Kris's) |
+| AI file | Minister of State for AI for sixteen months; new cabinet has none; applied November 24 (a Tuesday) | BC Deleted Its AI Minister, opening |
+| AI file | Mandate letters dropped a couple of hours later; Bruce Banman, Minister of Citizens' Services, got the AI strategy; AI shows up in one of 24 letters; no deadline; safeguards the platform promised fell out; next ninety days | The AI minister post's November 25 update; The AI File Has an Owner, its excerpt and sections "No date", "The safeguards fell out", "What I'd do in the next ninety days" |
+| Futureproof, then 300 | First birthday as a nonprofit; past 300 members; "I knew how to get people into a room. I had to learn how to get out of their way once they were there." | What Changes After 300, opening paragraphs (Kris's own line, quoted) |
+| Futureproof, then 300 | Surrey: what it cost to reach Vancouver; first regional chapter; Fraser Valley AI | Canada Now rows above; What Changes After 300, section "The best thing Surrey did was tell me what my room cost" |
+| Making things | 69.42 seconds; glam space opera; BC + AI Film Club Prompt Challenge; one locked song and a pile of AI footage; lightning bolt on dead television sets kept; expensive-looking shots thrown out | I Made a Gorgeous Ghost, excerpt and opening |
+| Making things | Helsinki filmmaker; "He wanted the mess. I've been waiting two years for somebody to want the mess."; context, taste and a long fussy toolchain; seven people to call | Swim Upstream, excerpt and opening |
+| Teaching | Four minutes into the LaSalle keynote; the theft, the power, and why I hold both | Both Things Are True excerpt |
+| Teaching | Sarah Downey, Martin Lopatka and Kris teach BC + AI's Responsible AI Professional program; bring an AI decision from your own workplace; four sessions; certificate | Responsible AI program post, opening and excerpt |
+| Teaching | An hour with Canada's magazine publishers; you kept everything you ever published; open the archive first; keep the judgment | Magazines Are Kind of Lucky excerpt |
+| December 16 | Wednesday, December 16, H.R. MacMillan Space Centre, 6 to 10 PM, Kris hosts, ticketed | [Luma: dec-vanai](https://luma.com/dec-vanai), read 2026-12-12 (98 going). Doors at 6 and program at 7 come from the November 12 read of the same page. |
+| Sign-off | "See you on the 16th" | Replaces "See you in the room" to keep "room" out of the close. Kris's own Luma sign-off is still there if he prefers it. |
+
+### Links in the refreshed letter
+
+Eighteen links. The thirteen post URLs above came straight from the REST response on 2026-12-12. The November post links, the Canada Now video and the Luma page are unchanged from the November 12 list, and the Luma page loaded on 2026-12-12. Film Club (`luma.com/finalframe`) is out, since December 10 has passed. Click every link in the Beehiiv test send.
