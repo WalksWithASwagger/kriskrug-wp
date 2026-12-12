@@ -1,5 +1,7 @@
 # The First 300: publish gate
 
+> **December 12, 2026: superseded.** A post at this package's slug, `bc-ai-year-one`, went live on November 17 as What Changes After 300 (post 13026). This package, with its placeholders, was not published as-is. Keep it for reference only; don't stage it.
+
 **Status: NOT READY.** Do not stage, schedule or publish from this package.
 
 This package stages #967, third in the editorial order of `docs/current-state/ROADMAP-2026-11-12.md`: the BC + AI year-one post, timed to the AGM, using only figures already public. The folder date is the day the package was built, not a post date.

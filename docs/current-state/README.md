@@ -27,6 +27,8 @@ December 4 audit, its live repairs and what still waits on Kris. Read the
 theme's `CHANGELOG.md` for the deploy ledger.
 The roadmap's [December 8 readback](ROADMAP-2026-11-12.md#december-8-readback) adds a public read of the site,
 the certificate (expires December 26 with no renewal logged yet) and the open queue.
+A December 12 recheck still found no renewal. The unsent
+[Pagely support draft](PAGELY-SUPPORT-DRAFT-2026-12-12.md) asks for the renewal and for the layer that serves robots.txt (#1371).
 Do not repeat completed page redesigns, #331's archive policy, the dependency
 security patches or the November 12 audit work listed in the roadmap.
 
