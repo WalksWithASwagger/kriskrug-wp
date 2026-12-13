@@ -74,4 +74,4 @@ Suggested block title: **Further down the rabbit hole** (or "If you want more th
 - [Futureproof Festival of AI, Oct 28-30, Vancouver](https://www.futureproof.website) - my room, my rules, my shameless plug. Tickets exist.
 - [Post 1: Headed East for ALL IN Montreal](https://kriskrug.co/2026/09/15/headed-east-for-all-in-montreal/) - yesterday's chapter, if you jumped in late.
 
-Notes for the writer: keep the annotations to one line; his post-1 pattern is a short annotated list, not a bibliography. Any link tied to a third-party quote still publishes only after that quote clears (HANDOFF.md rule 2-3).
+Notes for the writer: keep the annotations to one line; his post-1 pattern is a short annotated list, not a bibliography. Any link tied to a third-party quote still publishes only after that quote clears (per the clearance rules in the private handoff notes).
