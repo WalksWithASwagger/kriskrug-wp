@@ -79,8 +79,19 @@ try {
     await page.setViewportSize({width, height: 900});
     assert.ok(await page.locator('.kk-practice').evaluate(el => el.scrollWidth <= el.clientWidth + 1), 'Practice overflow at ' + width);
     await page.screenshot({path: evidence + '/width-' + width + '.png', fullPage: true});
-    const nav=page.locator('.aurora-primary-nav a').last(); await nav.focus();
-    assert.ok(await nav.evaluate(el=>el===document.activeElement && getComputedStyle(el).display!=='none'));
+    const isMobile = width <= 768;
+    const menu = page.locator('.aurora-mobile-nav summary');
+    const nav = page.getByRole('navigation', {name: 'Primary navigation', exact: true});
+    assert.equal(await menu.isVisible(), isMobile);
+    if (isMobile) await menu.press('Enter');
+    const contact = nav.getByRole('link', {name: 'Contact', exact: true});
+    assert.ok(await contact.isVisible());
+    await contact.focus();
+    assert.ok(await contact.evaluate(el => el === document.activeElement));
+    if (isMobile) {
+      await menu.press('Enter');
+      assert.equal(await nav.count(), 0);
+    }
   }
   await page.setViewportSize({width: 1280, height: 900});
   await page.evaluate(() => {document.documentElement.style.zoom='2';});
