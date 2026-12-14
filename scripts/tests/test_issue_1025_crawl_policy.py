@@ -72,7 +72,10 @@ class Issue1025CrawlPolicyTests(unittest.TestCase):
         ):
             self.assertIn(forbidden, robots["do_not_add"])
             self.assertNotIn(forbidden, self.robots)
-        self.assertIn("Sitemap: https://kriskrug.co/sitemap.xml", self.robots)
+        sitemap_lines = [
+            line for line in self.robots.splitlines() if line.startswith("Sitemap:")
+        ]
+        self.assertEqual(["Sitemap: https://kriskrug.co/wp-sitemap.xml"], sitemap_lines)
         self.assertIn("Do **not** add", self.doc)
         self.assertIn("Do not change `robots.txt`", self.apply)
         self.assertNotIn("robots_txt", self.snippet)

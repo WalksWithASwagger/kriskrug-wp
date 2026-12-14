@@ -1,14 +1,16 @@
 """CI-safe unit tests for the #274 sitemap follow-through helpers.
 
-Parser and GSC-blocker logic only. The live GET path in
-sitemap_followthrough.main() is not invoked here.
+HTTP responses are mocked. The live GET path in sitemap_followthrough.main()
+is not invoked here.
 """
 
 from __future__ import annotations
 
+import hashlib
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -135,6 +137,49 @@ class ParseTests(unittest.TestCase):
         ok, why = sft.retained_url_ok(page)
         self.assertFalse(ok)
         self.assertIn("noindex", why)
+
+
+class PublicChecksTests(unittest.TestCase):
+    def test_requires_direct_200_for_both_index_requests(self):
+        base = "https://kriskrug.co"
+        index = base + "/wp-sitemap.xml"
+        index_cb = index + "?cb=fixture"
+        destination = base + "/other-index.xml"
+
+        def fetch(url, *, follow=True):
+            status, location, body = 200, "", CHILD_XML
+            if url == base + "/robots.txt":
+                body = ROBOTS.replace("/sitemap.xml", "/wp-sitemap.xml")
+            elif url == base + "/sitemap.xml":
+                status, location, body = 301, index, ""
+            elif url == redirected_url and not follow:
+                status, location, body = 302, destination, ""
+            elif url in (index, index_cb):
+                body = INDEX_XML
+            return {
+                "status": status,
+                "location": location,
+                "headers": {},
+                "body": body,
+                "sha256": hashlib.sha256(body.encode()).hexdigest(),
+            }
+
+        with patch.object(sft, "fetch", side_effect=fetch), patch.multiple(
+            sft, LEFTOVER_PATHS=(), REPRESENTATIVE_PATHS=()
+        ):
+            for redirected_url in (None, index, index_cb):
+                with self.subTest(redirected_url=redirected_url):
+                    report = sft.run_public_checks(base, cache_bust="fixture", full_crawl=False, concurrency=1)
+                    if redirected_url is None:
+                        self.assertTrue(report["public_ok"], report["failures"])
+                        self.assertTrue(report["index"]["cache_busted_match"])
+                    else:
+                        self.assertFalse(report["public_ok"])
+                        self.assertIn(
+                            f"{redirected_url} expected direct HTTP 200, got 302 -> {destination}",
+                            report["failures"],
+                        )
+                        self.assertFalse(report["index"]["cache_busted_match"])
 
 
 class GscBlockerTests(unittest.TestCase):
