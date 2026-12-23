@@ -1,0 +1,43 @@
+{
+  "issue": 1437,
+  "status": "Draft WordPress excerpts for editorial review only",
+  "reviewed_on": "2026-12-15",
+  "observed_source": "Published WordPress REST rendered bodies matched to the public article HTML. Each edit replaces one existing update paragraph.",
+  "apply_preflight": "After approval, recheck both decisions and all linked pages. Fetch and save each raw body privately. Verify the post ID, slug, canonical, publication date, modified time and one exact paragraph match. Stop on drift. Preserve block markup and every other field. Never submit a rendered excerpt as the full body.",
+  "targets": [
+    {
+      "endpoint": "posts",
+      "id": 13084,
+      "slug": "bc-deleted-its-ai-minister",
+      "canonical": "https://kriskrug.co/2026/11/24/bc-deleted-its-ai-minister/",
+      "published_date": "2026-11-24T16:28:45",
+      "published_modified_gmt": "2026-11-25T19:12:55",
+      "field": "content",
+      "edits": [
+        {
+          "selector": "p.wp-block-paragraph",
+          "published_href": "https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_bruce_banman.pdf",
+          "published_text": "Update, November 25: The mandate letters dropped a couple of hours after this went up, and Bruce Banman got the AI strategy. So the file has an owner now, which I’ll happily take credit for. It just doesn’t have a deadline. Ninety days still sounds about right to me. Here’s what the letters say about AI.",
+          "replacement_html": "<p class=\"wp-block-paragraph\"><em><strong>What changed since this piece</strong> (November 25 update, checked December 15, 2026). The mandate letters dropped a couple of hours after this went up. On <a href=\"https://www2.gov.bc.ca/assets/gov/government/ministries-organizations/premier-cabinet-mlas/minister-letter/mandate_letter_bruce_banman.pdf#page=3\">page 3 of Bruce Banman’s November 24 letter</a>, the Premier asks him to write B.C.’s AI strategy. So the file has an owner now, which I’ll happily take credit for. That same page asks for timelines and gives no date for the strategy. Ninety days still sounds about right to me. <a href=\"https://kriskrug.co/2026/11/25/bc-mandate-letters-ai-strategy/\">Here’s what the letters say about AI</a>.</em></p>"
+        }
+      ]
+    },
+    {
+      "endpoint": "posts",
+      "id": 13028,
+      "slug": "vancouver-ai-data-centres-public-benefit",
+      "canonical": "https://kriskrug.co/2026/11/18/vancouver-ai-data-centres-public-benefit/",
+      "published_date": "2026-11-18T17:04:18",
+      "published_modified_gmt": "2026-11-30T14:43:57",
+      "field": "content",
+      "edits": [
+        {
+          "selector": "p",
+          "published_href": "https://council.vancouver.ca/20261118/documents/cfsc20261118min.pdf",
+          "published_text": "The City’s November 18 minutes record the committee’s unanimous vote on the amended motion and Council’s unanimous adoption that evening. The directions ask staff to study options for securing public benefit.",
+          "replacement_html": "<p><strong>What changed since this piece</strong> (checked December 15, 2026). The committee passed the amended motion unanimously on November 18. Vancouver City Council did the same that evening. <a href=\"https://council.vancouver.ca/20261118/documents/cfsc20261118min.pdf#page=23\">Clause F of the motion</a> asks staff to look at public benefits like fees or contributions. Public GPU hours were my ask. Council left that question open. According to <a href=\"https://vancouver.ca/files/cov/2026-12-09-fsc-memo-to-council-2027-proposed-budget-memo-1-status-of-2026.pdf#page=6\">section C of the City’s December 9 budget memo</a>, staff owe Council a report in 2027. Follow the proposals at <a href=\"https://bc-ai.ca/public-compute\">BC + AI’s Public Compute Project</a>.</p>"
+        }
+      ]
+    }
+  ]
+}
