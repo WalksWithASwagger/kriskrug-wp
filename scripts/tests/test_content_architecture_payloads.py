@@ -71,6 +71,25 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
                     r"^(?:\.work-editorial|body\.aurora-theme\.page-id-2672 #aurora-main)(?:\s|:|$)",
                 )
 
+    def test_about_offers_the_keynote_excerpt_and_a_text_alternative(self):
+        about = (PAYLOADS / "about.html").read_text(encoding="utf-8")
+        workshop = next(
+            article
+            for article in re.findall(r"<article>.*?</article>", about, re.DOTALL)
+            if "Keynotes &amp; workshops" in article
+        )
+        self.assertEqual(
+            re.findall(r'href="([^"]+)"', workshop),
+            [
+                "https://kriskrug.co/speaking/",
+                "https://www.youtube.com/watch?v=-c7mgY2aSgM&amp;t=245s",
+                "https://kriskrug.co/2026/11/24/both-things-are-true/",
+            ],
+        )
+        self.assertIn("4:05", workshop)
+        self.assertIn("LaSalle", workshop)
+        self.assertNotIn("<iframe", workshop)
+
     def test_speaking_preserves_direct_recordings_without_eager_player(self):
         html = (PAYLOADS / "speaking.html").read_text(encoding="utf-8")
         self.assertNotIn("<iframe", html)
