@@ -12,7 +12,7 @@
        Keep each named grid area paired with a matching template at every
        breakpoint. Resetting only the template creates implicit named tracks
        and moves the mobile brand and actions out of their intended row.
-       The legacy revive overrides shrink mobile links, so retain tap targets here.
+       Keep the mobile disclosure and its tap targets in the critical layout.
        Regenerate Boost critical CSS after every layout deploy. -->
   <style>
     .aurora-woven-marquee { height: 6px; overflow: hidden; }
@@ -20,18 +20,53 @@
     .aurora-primary-nav, .aurora-header-actions { align-items: center; display: flex; gap: clamp(0.6rem, 1.8vw, 1.2rem); min-width: 0; }
     .aurora-brand { grid-area: brand; }
     .aurora-header-actions { grid-area: actions; }
+    .aurora-mobile-nav { display: none; }
     .aurora-primary-nav { justify-content: center; flex-wrap: nowrap; grid-area: nav; }
     @media (max-width: 1200px) {
       .aurora-header-shell { grid-template-areas: "brand actions" "nav nav"; grid-template-columns: minmax(0, 1fr) auto; }
     }
     @media (max-width: 768px) {
-      .aurora-header-shell { gap: 0.55rem 0.75rem; grid-template-areas: "brand actions" "nav nav"; grid-template-columns: minmax(0, 1fr) auto; padding: 0.6rem 1rem 0.7rem; }
+      .aurora-header-shell { gap: 0.55rem 0.75rem; grid-template-areas: "brand actions" "menu menu"; grid-template-columns: minmax(0, 1fr) auto; padding: 0.6rem 1rem 0.7rem; }
       .aurora-brand-logo { height: 2.55rem; max-width: min(7.75rem, 36vw); }
-      .aurora-primary-nav { display: flex; gap: 0.4rem; grid-column: 1 / -1; justify-content: start; overflow-x: auto; padding: 0.05rem 0 0.15rem; scrollbar-width: none; width: 100%; }
-      body.aurora-theme .aurora-primary-nav { justify-content: start; }
-      @layer components {
-        body.aurora-theme .aurora-primary-nav a { font-size: 0.76rem !important; min-height: 44px !important; padding-inline: 0.58rem !important; }
+      .aurora-header-2026 .aurora-primary-nav { display: none; }
+      .aurora-mobile-nav { display: block; grid-area: menu; min-width: 0; padding-block: 0.05rem 0.15rem; }
+      .aurora-mobile-nav summary {
+        align-items: center;
+        border: 1px solid var(--aurora-line);
+        border-radius: 3px;
+        cursor: pointer;
+        display: flex;
+        font-size: 0.82rem;
+        font-weight: 700;
+        justify-content: space-between;
+        min-height: 44px;
+        padding: 0.45rem 0.75rem;
       }
+      .aurora-mobile-nav summary::-webkit-details-marker { display: none; }
+      .aurora-mobile-nav summary::after {
+        border: solid currentColor;
+        border-width: 0 2px 2px 0;
+        content: "";
+        height: 0.5rem;
+        margin-block-start: -0.25rem;
+        transform: rotate(45deg);
+        width: 0.5rem;
+      }
+      .aurora-mobile-nav[open] summary::after { margin-block-start: 0.25rem; transform: rotate(225deg); }
+      .aurora-mobile-nav nav {
+        display: grid;
+        gap: 0.15rem 0.5rem;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-block-start: 0.4rem;
+      }
+      .aurora-mobile-nav nav a {
+        align-items: center;
+        display: flex;
+        min-height: 44px;
+        overflow-wrap: anywhere;
+        padding: 0.45rem 0.75rem;
+      }
+      .aurora-mobile-nav :is(summary, a):focus-visible { outline: 2px solid var(--aurora-ink); outline-offset: 2px; }
     }
   </style>
   <div class="aurora-woven-marquee" aria-hidden="true">
@@ -59,6 +94,19 @@
       <a class="aurora-utility-link" href="/subscribe/">Newsletter</a>
       <a class="aurora-button aurora-button-primary aurora-header-cta" href="/generative-ai-services/">Work with me</a>
     </div>
+
+    <details class="aurora-mobile-nav">
+      <summary>Menu</summary>
+      <nav aria-label="Primary navigation">
+        <a href="/about/">About</a>
+        <a href="/work/">Work</a>
+        <a href="/speaking/">Speaking</a>
+        <a href="/generative-ai-services/">Services</a>
+        <a href="/photography/">Photography</a>
+        <a href="/blog/">Writing</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </details>
   </div>
 </header>
 <!-- /wp:html -->
