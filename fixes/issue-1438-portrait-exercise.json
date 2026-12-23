@@ -1,0 +1,22 @@
+{
+  "issue": 1438,
+  "status": "Editorial draft only",
+  "endpoint": "posts",
+  "id": 12870,
+  "slug": "claude-painted-my-portrait-ms-paint",
+  "canonical": "https://kriskrug.co/2026/09/27/claude-painted-my-portrait-ms-paint/",
+  "published_date": "2026-09-27T09:00:00",
+  "published_modified_gmt": "2026-09-27T18:09:24",
+  "field": "content",
+  "insert_after": {
+    "selector": "figure.wp-block-gallery + p",
+    "published_text": "So the video has a seam in it. It runs 834 honest frames, then dissolves straight into the finished portrait. Everything between those two states happened, and there is no footage of it."
+  },
+  "insert_html": "<!-- wp:paragraph -->\n<p><strong>Try the hat.</strong> Open <a href=\"https://jspaint.app/\">JSPaint</a> and brush in two little black caps side by side. Give each one six grey strokes. Line them up so they touch on the first hat. On the second, stagger the ends and let a few gaps show. Which one looks like wool? Write down the difference in one sentence. I made up the six-stroke rule for you. Claude got four sessions.</p>\n<!-- /wp:paragraph -->",
+  "after_publication": {
+    "companion_slug": "paint-wool-in-jspaint",
+    "link_text": "Try the full six-stroke exercise",
+    "placement": "Append the link to the new paragraph only after the public companion resolves at its own verified canonical URL. Leave this step out while the companion is a draft."
+  },
+  "preflight": "Recheck the original ID, slug, timestamp, canonical and a single matching paragraph in a fresh export. Save the raw body before any separately approved change. Preserve the gallery, video, credit, links, original date and all other fields. Stop on any drift. This insertion is a fragment, never a full post body."
+}
