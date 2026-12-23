@@ -1,8 +1,10 @@
 # Unsent Pagely support request: certificate renewal and robots.txt
 
-**Draft only. Nothing has been sent.** Kris sends it from the Pagely support
-portal (Atomic) if he approves. Add the account or app identifier there, not
-in Git. No attachment is needed.
+> **Superseded December 22, 2026. Do not send this draft.** The served
+> certificate now expires February 26, 2027 UTC. See the [current
+> readback](ROADMAP-2026-11-12.md#december-22-decisions). Keep the separate
+> robots.txt question with #1371 and #1385. The text below records the
+> December 12 evidence and original proposal.
 
 Why now: the only live kriskrug.co certificate expires on **Saturday,
 December 26 at 08:15 UTC** (1:15 AM that Saturday in Vancouver), and
