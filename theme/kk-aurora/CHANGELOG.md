@@ -20,6 +20,11 @@ When you cut a new release, add a line here and follow
 
 ---
 
+## 1.7.9
+**Deployed:** Pending. Home stage candidate for #1436, based on 1.7.8.
+
+- Start the LaSalle recording at 4:05 and link to the accompanying essay. Preserve both 1.7.8 booking links when reconciling the saved Front Page template at release.
+
 ## 1.7.8
 **Deployed:** Pending. Release candidate for #1435.
 

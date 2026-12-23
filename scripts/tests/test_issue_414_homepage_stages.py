@@ -8,7 +8,6 @@ FRONT_PAGE = ROOT / "theme/kk-aurora/templates/front-page.html"
 REVIVE = ROOT / "theme/kk-aurora/assets/css/revive-port.css"
 
 REQUIRED_HREFS = (
-    "https://www.youtube.com/watch?v=-c7mgY2aSgM",
     "https://www.youtube.com/watch?v=T5ANAthZewE",
     "https://www.punkrockai.com/",
     "https://www.youtube.com/watch?v=1OcC-0X6Nb8",
@@ -61,6 +60,22 @@ class Issue414HomepageStagesTests(unittest.TestCase):
             self.assertIn(f'href="{href}"', self.stages)
         for photo in APPROVED_PHOTOS:
             self.assertIn(photo, self.stages)
+
+    def test_lasalle_clip_and_reading_alternative(self):
+        feature = re.search(
+            r'<a class="aurora-stages-feature" href="https://www\.youtube\.com/watch\?v=-c7mgY2aSgM&amp;t=245s">(.*?)</a>',
+            self.stages,
+            re.S,
+        )
+        self.assertIsNotNone(feature)
+        self.assertIn("Both Hands Full", feature.group(1))
+        self.assertIn("Watch from 4:05", feature.group(1))
+        self.assertIn("Consent and AI training", feature.group(1))
+        self.assertIn(
+            'href="https://kriskrug.co/2026/11/24/both-things-are-true/">Read Both Things Are True</a>',
+            self.stages,
+        )
+        self.assertNotRegex(self.stages, r"<(?:iframe|video)\b")
 
     def test_no_prestige_wallpaper_or_uncleared_hotlinks(self):
         self.assertNotIn("aurora-proof-outlets", self.front)
