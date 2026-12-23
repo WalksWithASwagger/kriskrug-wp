@@ -42,6 +42,10 @@ Built for Full Site Editing with WCAG 2.1 AA accessibility.
 
 Deploy status for every version lives in `CHANGELOG.md`, the deploy ledger.
 
+= 1.7.8 =
+* The mobile Menu shows all seven links at widths up to 768 px. Both navigation layouts support the arrow keys, Home and End (#1435).
+* Both homepage “Book a keynote” links open the talk or workshop inquiry on Contact (#1435).
+
 = 1.7.7 =
 * footer: link the new `/accessibility/` statement (page 11886, live 2026-12-10) in the Utility column, between Privacy and Contact (#48).
 * journal-footer: add the same `/accessibility/` link at the end of the writing footer nav, so the blog, posts and search pages carry it too (#48).

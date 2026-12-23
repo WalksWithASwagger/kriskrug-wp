@@ -1,10 +1,10 @@
 # Current State of kriskrug.co
 
-Start with the [November 12 roadmap](ROADMAP-2026-11-12.md), then run
-`make doctor` and `make status-readonly`. It records Kris's direction for the
-quarter (paid keynotes first, a monthly KRÜG letter from December, Open Studio
-parked until April), the work delivered on November 12 and the decisions still
-waiting on him. The [November 11 roadmap](archive/ROADMAP-2026-11-11.md), the
+Start with the [December 22 decisions in the active roadmap](ROADMAP-2026-11-12.md#december-22-decisions),
+then run `make doctor` and `make status-readonly`. Paid external keynotes lead
+the quarter. The [dated checklist](ROADMAP-2026-11-12.md#dated-checklist)
+covers the monthly letter, organizer path, editorial reviews and measurement.
+Open Studio stays parked through March. The [November 11 roadmap](archive/ROADMAP-2026-11-11.md), the
 [maintenance report](reports/repo-maintenance-2026-11-11.md) and the
 [same-day follow-through](reports/morning-followthrough-2026-11-11.md) are the
 dated evidence behind it. The November 20 snapshot is the declared drift
@@ -25,10 +25,10 @@ went live on December 3 (#1400), and 1.7.6 went live on December 5. The
 [December 5 receipt](reports/site-audit-aurora-176-2026-12-05.md) records the
 December 4 audit, its live repairs and what still waits on Kris. Read the
 theme's `CHANGELOG.md` for the deploy ledger.
-The roadmap's [December 8 readback](ROADMAP-2026-11-12.md#december-8-readback) adds a public read of the site,
-the certificate (expires December 26 with no renewal logged yet) and the open queue.
-A December 12 recheck still found no renewal. The unsent
-[Pagely support draft](PAGELY-SUPPORT-DRAFT-2026-12-12.md) asks for the renewal and for the layer that serves robots.txt (#1371).
+The [December 22 readback](ROADMAP-2026-11-12.md#december-22-decisions)
+supersedes the old certificate warning. The served certificate expires on
+February 26, 2027 UTC. Keep the [December 12 support draft](PAGELY-SUPPORT-DRAFT-2026-12-12.md)
+unsent. The robots.txt question remains with #1371 and #1385.
 Do not repeat completed page redesigns, #331's archive policy, the dependency
 security patches or the November 12 audit work listed in the roadmap.
 
