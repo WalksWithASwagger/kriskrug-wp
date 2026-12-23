@@ -20,6 +20,23 @@ try {
   const journey = await context.newPage();
   await journey.route('https://www.googletagmanager.com/**', route=>route.fulfill({body:'',contentType:'application/javascript'}));
   await journey.goto(fixture.url+'/?page_id='+fixture.ids.control);
+  // Only the source page loads Aurora JS. The practice page allows its own script alone.
+  for (const width of [390, 1280]) {
+    await journey.setViewportSize({width, height: 900});
+    const nav = journey.getByRole('navigation', {name: 'Primary navigation', exact: true});
+    if (width <= 768) {
+      await journey.locator('.aurora-mobile-nav summary').press('Enter');
+      await journey.keyboard.press('Tab');
+    } else {
+      await journey.locator('.aurora-brand').press('Tab');
+    }
+    for (const [key, name] of [['ArrowLeft', 'Contact'], ['ArrowRight', 'About'], ['End', 'Contact'], ['Home', 'About']]) {
+      await journey.keyboard.press(key);
+      const link = nav.getByRole('link', {name, exact: true});
+      assert.ok(await link.evaluate(el => el === document.activeElement), 'Expected focus on ' + name + ' at ' + width);
+    }
+  }
+  report.checks.push('mobile and desktop navigation shortcuts');
   await journey.getByRole('link',{name:'Prepare my brief',exact:true}).click();
   await journey.waitForFunction(()=>document.querySelector('#kk-practice-0')?.disabled===false);
   assert.ok(await journey.locator('#kk-practice-0').isEnabled());
@@ -79,8 +96,23 @@ try {
     await page.setViewportSize({width, height: 900});
     assert.ok(await page.locator('.kk-practice').evaluate(el => el.scrollWidth <= el.clientWidth + 1), 'Practice overflow at ' + width);
     await page.screenshot({path: evidence + '/width-' + width + '.png', fullPage: true});
-    const nav=page.locator('.aurora-primary-nav a').last(); await nav.focus();
-    assert.ok(await nav.evaluate(el=>el===document.activeElement && getComputedStyle(el).display!=='none'));
+    const isMobile = width <= 768;
+    const menu = page.locator('.aurora-mobile-nav summary');
+    const nav = page.getByRole('navigation', {name: 'Primary navigation', exact: true});
+    assert.equal(await menu.isVisible(), isMobile);
+    assert.equal(await nav.count(), isMobile ? 0 : 1);
+    if (isMobile) {
+      await menu.press('Enter');
+      for (const name of ['About', 'Work', 'Speaking', 'Services', 'Photography', 'Writing', 'Contact']) {
+        await page.keyboard.press('Tab');
+        const link = nav.getByRole('link', {name, exact: true});
+        assert.ok(await link.evaluate(el => el === document.activeElement), 'Tab to ' + name + ' at ' + width);
+      }
+      await menu.press('Enter');
+      assert.equal(await nav.count(), 0);
+    } else {
+      assert.ok(await nav.getByRole('link', {name: 'Contact', exact: true}).isVisible());
+    }
   }
   await page.setViewportSize({width: 1280, height: 900});
   await page.evaluate(() => {document.documentElement.style.zoom='2';});

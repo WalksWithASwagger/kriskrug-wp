@@ -20,6 +20,12 @@ When you cut a new release, add a line here and follow
 
 ---
 
+## 1.7.8
+**Deployed:** Pending. Release candidate for #1435.
+
+- The main header uses a native Menu disclosure up to 768 px with 44 px minimum targets. Left and Right arrows, Home and End stay within the visible navigation.
+- Both homepage “Book a keynote” links point to `/contact/#talk-workshop-inquiry`. At release, snapshot the saved Front Page template and apply the same two link changes there. Verify both routes while logged out.
+
 ## 1.7.7
 **Deployed:** LIVE via SFTP on 2026-12-10 at 20:50 UTC after KK approved the release in the project thread. 67 files were staged from `origin/main` 82abfb8 and atomically swapped; the 1.7.6 rollback seat is `kk-aurora.bak-1796935779`. Public `style.css` reads 1.7.7 and `make check-live-parity` passes. Logged out with a cache buster, the homepage, `/blog/`, the latest post, `/accessibility/`, `/about/` and search all return 200 with the footer link. No cache purge ran, so right after the release the bare URLs of the latest post, `/accessibility/` and `/about/` still served the 1.7.6 footer. The pixel gate did not run.
 Footer accessibility link (#48):
