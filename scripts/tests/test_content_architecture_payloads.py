@@ -76,8 +76,32 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
         self.assertNotIn("<iframe", html)
         self.assertIn('href="https://www.youtube.com/watch?v=hYT-hsml_ds"', html)
         self.assertIn('href="https://www.youtube.com/watch?v=-c7mgY2aSgM&amp;t=11s"', html)
-        self.assertIn('href="/contact/#inquiries"', html)
         self.assertEqual(6, html.count('<article class="speaking-talk"'))
+
+    def test_speaking_booking_actions_open_the_talk_inquiry(self):
+        speaking = (PAYLOADS / "speaking.html").read_text(encoding="utf-8")
+        contact = (PAYLOADS / "contact.html").read_text(encoding="utf-8")
+        fragment = "talk-workshop-inquiry"
+        self.assertEqual(1, contact.count(f'<summary id="{fragment}">'))
+        self.assertIn("subject=Talk%20or%20workshop", contact)
+        self.assertIn("subject=Keynote+or+workshop+inquiry", speaking)
+
+        links = re.findall(r'<a\b[^>]*\bhref="(/contact/#[^"]+)"[^>]*>\s*([^<]+)', speaking)
+        direct = f"/contact/#{fragment}"
+        self.assertCountEqual(
+            [(href, label.strip()) for href, label in links],
+            [
+                (direct, "Send a booking inquiry"),
+                (direct, "Send a booking inquiry"),
+                (direct, "Send a booking inquiry"),
+                (direct, "Ask about Both Hands Full"),
+                (direct, "Ask about this talk"),
+                (direct, "Ask about this talk"),
+                (direct, "Ask about this talk"),
+                (direct, "Start a booking conversation"),
+                ("/contact/#inquiries", "More ways to get in touch"),
+            ],
+        )
 
     def test_payloads_are_body_only_and_public_safe(self):
         forbidden_fragments = (
