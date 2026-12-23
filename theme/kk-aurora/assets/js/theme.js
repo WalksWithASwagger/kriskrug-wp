@@ -11,10 +11,7 @@
   // PRIMARY NAV KEYBOARD
   // ============================================
 
-  function initPrimaryNavKeyboard() {
-    const nav = document.querySelector('.aurora-primary-nav');
-    if (!nav) return;
-
+  function initPrimaryNavKeyboard(nav) {
     const links = Array.from(nav.querySelectorAll('a[href]'));
     if (links.length < 2) return;
 
@@ -460,7 +457,7 @@
       event.currentTarget.open = false;
       event.currentTarget.querySelector('summary').focus();
     });
-    initPrimaryNavKeyboard();
+    document.querySelectorAll('.aurora-primary-nav, .aurora-mobile-nav nav').forEach(initPrimaryNavKeyboard);
     initExternalLinks();
     initCodeCopy();
     initHeaderScrollProgress();
