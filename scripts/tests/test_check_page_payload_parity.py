@@ -5,6 +5,7 @@ a GET. No network, no credentials, no .env files are read.
 """
 
 import ast
+import http.client
 import io
 import json
 import os
@@ -428,8 +429,61 @@ class DeployDryRunParityTests(ParityTestBase):
 
         url = "https://kriskrug.co/wp-content/uploads/2026/12/bio.pdf"
         with mock.patch.object(cad.urllib.request, "urlopen", pdf):
-            self.assertEqual([], cad.dead_pdf_links(f'<a href="{url}">Bio</a>'))
+            self.assertEqual([], cad.dead_pdf_links(f'<a href="{url}">Bio</a>', "https://kriskrug.co/about/"))
         self.assertEqual([url], requested)
+
+    def test_every_spelling_of_an_own_site_pdf_link_is_checked(self):
+        base = "https://kriskrug.co/files/bio"
+        spellings = {
+            f'<a href="{base}.pdf?v=2">': f"{base}.pdf?v=2",
+            f'<a href="{base}.pdf#page=2">': f"{base}.pdf",
+            f'<a href="{base}.PDF">': f"{base}.PDF",
+            f"<a href='{base}.pdf'>": f"{base}.pdf",
+            f'<A HREF = "{base}.pdf">': f"{base}.pdf",
+            '<a href="http://kriskrug.co/files/bio.pdf">': "http://kriskrug.co/files/bio.pdf",
+            '<a href="https://www.kriskrug.co/files/bio.pdf">': "https://www.kriskrug.co/files/bio.pdf",
+            '<a href="../files/bio.pdf">': f"{base}.pdf",
+            f'<iframe src="{base}.pdf"></iframe>': f"{base}.pdf",
+        }
+        for markup, url in spellings.items():
+            with self.subTest(markup=markup):
+                self.assertEqual([url], cad.own_pdf_urls(markup, "https://kriskrug.co/about/"))
+        other_site = '<a href="https://example.com/a.pdf#page=18">'
+        self.assertEqual([], cad.own_pdf_urls(other_site, "https://kriskrug.co/about/"))
+
+    def test_one_dead_pdf_among_several_is_reported(self):
+        good, dead = (f"https://kriskrug.co/{name}.pdf" for name in ("a", "b"))
+
+        def serve(req, timeout):
+            if req.full_url == dead:
+                raise http.client.BadStatusLine("")
+            return io.BytesIO(b"%PDF-1.7")
+
+        raw = f'<a href="{good}">A</a><a href="{dead}">B</a>'
+        with mock.patch.object(cad.urllib.request, "urlopen", serve):
+            self.assertEqual([dead], cad.dead_pdf_links(raw, "https://kriskrug.co/about/"))
+
+    def test_restore_runs_while_the_tracked_payload_is_not_ready(self):
+        map_path = self.write_map(
+            {"about": (100, "about", f'{PAYLOAD}<a href="PENDING-UPLOAD:bio.pdf">Bio</a>\n')}
+        )
+        (self.root / "page-100-about-before.json").write_text(
+            json.dumps(live_page(PAYLOAD)), encoding="utf-8"
+        )
+        wp = GetOnlyWP({100: live_page(PAYLOAD)})
+        posted = []
+        wp.post = lambda path, data: posted.append((path, data))
+        argv = [
+            "content_architecture_deploy.py", "--map", str(map_path),
+            "--restore", "--snapshot-dir", str(self.root), "--page", "about",
+        ]
+        with (
+            mock.patch.object(cad.WPClient, "from_env", return_value=wp),
+            mock.patch.object(sys, "argv", argv),
+            redirect_stdout(io.StringIO()),
+        ):
+            cad.main()
+        self.assertEqual([("pages/100", {"content": PAYLOAD})], posted)
 
     def test_deploy_refuses_issue_480_map_under_either_name(self):
         for name in ("page-map.json", "page-map.superseded.json"):

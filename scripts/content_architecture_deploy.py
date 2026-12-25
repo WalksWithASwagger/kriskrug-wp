@@ -5,13 +5,15 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import http.client
 import json
 import re
 import sys
 import urllib.request
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urldefrag, urljoin, urlsplit
 
 from common import DEFAULT_BASE_URL, REPO_ROOT, WPClient
 
@@ -24,6 +26,7 @@ SNAPSHOT_FIELDS = "id,slug,status,title,content,excerpt,meta,modified,link"
 RETIRED_CLASS_PREFIXES = ("kk-", "kkp-", "kkx-", "kk-services-", "kk-publications-")
 # Stands in for the URL of a file that is not in the media library yet.
 PENDING_UPLOAD = "PENDING-UPLOAD:"
+OWN_HOSTS = {"kriskrug.co", "www.kriskrug.co"}
 
 
 def repo_path(value: str) -> Path:
@@ -152,16 +155,35 @@ def verify_safe_raw(raw: str, markers: list[str], *, page_id: int | None = None)
     return failures
 
 
-def dead_pdf_links(raw: str) -> list[str]:
+class LinkCollector(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.links: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        self.links.extend(value for name, value in attrs if name in {"href", "src"} and value)
+
+
+def own_pdf_urls(raw: str, page_url: str) -> list[str]:
+    collector = LinkCollector()
+    collector.feed(raw)
+    urls = {urldefrag(urljoin(page_url, link.strip())).url for link in collector.links}
+    return sorted(
+        url
+        for url in urls
+        if urlsplit(url).hostname in OWN_HOSTS and urlsplit(url).path.lower().endswith(".pdf")
+    )
+
+
+def dead_pdf_links(raw: str, page_url: str) -> list[str]:
     """Own-site PDF links that do not serve a PDF to a logged-out visitor."""
     dead = []
-    for href in sorted(set(re.findall(rf'href="((?:{re.escape(DEFAULT_BASE_URL)})?/[^"]+\.pdf)"', raw))):
-        url = urljoin(DEFAULT_BASE_URL, href)
+    for url in own_pdf_urls(raw, page_url):
         req = urllib.request.Request(url, headers={"User-Agent": "kriskrug-content-architecture/1.0"})
         try:
             with urllib.request.urlopen(req, timeout=40) as resp:
                 is_pdf = resp.read(5) == b"%PDF-"
-        except OSError:
+        except (OSError, http.client.HTTPException, ValueError):
             is_pdf = False
         if not is_pdf:
             dead.append(url)
@@ -271,7 +293,7 @@ def main() -> None:
     for page_key, page in items:
         payload = read_payload(page, payload_dir)
         failures = verify_safe_raw(payload, page["markers"], page_id=page["id"])
-        dead = dead_pdf_links(payload)
+        dead = dead_pdf_links(payload, page["url"])
         if dead:
             failures.append(f"PDF links that do not serve a PDF: {dead}")
         if failures:
