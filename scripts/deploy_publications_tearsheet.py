@@ -22,6 +22,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import requests
 
+from common import UnstorableText, assert_storable
+
 
 PAGE_ID = 1895
 PAGE_SLUG = "publications"
@@ -155,7 +157,14 @@ def write_snapshot(page: dict, snapshot_dir: Path, label: str) -> tuple[Path, Pa
 def load_payload() -> str:
     if not PAYLOAD_PATH.exists():
         raise SystemExit(f"[ABORT] missing payload {PAYLOAD_PATH}")
-    return PAYLOAD_PATH.read_text(encoding="utf-8")
+    payload = PAYLOAD_PATH.read_text(encoding="utf-8")
+    if not payload.strip():
+        raise SystemExit(f"[ABORT] empty payload {PAYLOAD_PATH}")
+    try:
+        assert_storable(payload)
+    except UnstorableText as exc:
+        raise SystemExit(f"[ABORT] {exc}") from None
+    return payload
 
 
 def assert_local_media() -> None:
@@ -344,8 +353,36 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
+def restore_snapshot(args: argparse.Namespace) -> int:
+    if args.local_only:
+        raise SystemExit("[ABORT] --local-only checks the tracked payload, not a restore snapshot")
+    session, base_url = auth_session()
+    current = fetch_page(session, base_url)
+    current_raw = current["content"]["raw"]
+    snapshot = json.loads(args.restore.read_text(encoding="utf-8"))
+    if snapshot.get("id") != PAGE_ID:
+        raise SystemExit(f"[ABORT] restore snapshot is not page {PAGE_ID}")
+    desired = snapshot.get("content", {}).get("raw")
+    if not desired:
+        raise SystemExit("[ABORT] restore snapshot has no content.raw")
+    print(diff_text(current_raw, desired))
+    if not args.apply:
+        print("[DRY RUN] restore diff only; pass --apply to write")
+        return 0
+    write_snapshot(current, args.snapshot_dir, "before-restore")
+    update_content(session, base_url, desired)
+    readback = fetch_page(session, base_url)["content"]["raw"]
+    if sha256(readback) != sha256(desired):
+        raise SystemExit("[ABORT] restore readback hash mismatch")
+    print(f"[RESTORED] page={PAGE_ID} sha256={sha256(readback)}")
+    return 0
+
+
 def main() -> int:
     args = parse_args()
+    # A restore writes only the snapshot, so nothing about the tracked files may block it.
+    if args.restore:
+        return restore_snapshot(args)
     assert_local_media()
     payload = load_payload()
     if any(marker in payload for marker in FORBIDDEN_AFTER):
@@ -366,25 +403,6 @@ def main() -> int:
     session, base_url = auth_session()
     current = fetch_page(session, base_url)
     current_raw = current["content"]["raw"]
-
-    if args.restore:
-        snapshot = json.loads(args.restore.read_text(encoding="utf-8"))
-        if snapshot.get("id") != PAGE_ID:
-            raise SystemExit(f"[ABORT] restore snapshot is not page {PAGE_ID}")
-        desired = snapshot.get("content", {}).get("raw")
-        if not desired:
-            raise SystemExit("[ABORT] restore snapshot has no content.raw")
-        print(diff_text(current_raw, desired))
-        if not args.apply:
-            print("[DRY RUN] restore diff only; pass --apply to write")
-            return 0
-        write_snapshot(current, args.snapshot_dir, "before-restore")
-        update_content(session, base_url, desired)
-        readback = fetch_page(session, base_url)["content"]["raw"]
-        if sha256(readback) != sha256(desired):
-            raise SystemExit("[ABORT] restore readback hash mismatch")
-        print(f"[RESTORED] page={PAGE_ID} sha256={sha256(readback)}")
-        return 0
 
     media_map = load_media_map(args.media_map)
     desired = payload
