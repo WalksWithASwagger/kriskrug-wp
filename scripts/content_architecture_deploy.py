@@ -20,6 +20,8 @@ PAYLOAD_DIR = PACK_DIR / "wp-payloads"
 PAGE_MAP_PATH = PAYLOAD_DIR / "page-map.json"
 SUPERSEDED_PACK = PACK_DIR / "issue-480-retire-inline-css"
 SNAPSHOT_FIELDS = "id,slug,status,title,content,excerpt,meta,modified,link"
+SITE_UPLOADS = "https://kriskrug.co/wp-content/uploads/"
+CDN_UPLOADS = "https://s5102.pcdn.co/wp-content/uploads/"
 RETIRED_CLASS_PREFIXES = ("kk-", "kkp-", "kkx-", "kk-services-", "kk-publications-")
 
 
@@ -119,6 +121,11 @@ def verify_target(actual: dict[str, Any], expected: dict[str, Any]) -> None:
 
 def verify_markers(raw: str, markers: list[str]) -> list[str]:
     return [marker for marker in markers if marker not in raw]
+
+
+def verify_public_markers(public_html: str, markers: list[str]) -> list[str]:
+    # The host rewrites upload URLs to its CDN on public pages but not in content.raw.
+    return verify_markers(public_html.replace(CDN_UPLOADS, SITE_UPLOADS), markers)
 
 
 def retired_class_tokens(raw: str, *, page_id: int | None = None) -> list[str]:
@@ -284,7 +291,7 @@ def main() -> None:
 
         after = snapshot_page(wp, page_key, page, snapshot_dir, "after")
         after_html = (REPO_ROOT / after["html"]).read_text(encoding="utf-8")
-        public_missing = verify_markers(after_html, page["markers"])
+        public_missing = verify_public_markers(after_html, page["markers"])
         if public_missing:
             restore_page(wp, page_key, page, snapshot_dir)
             raise SystemExit(f"{page_key} public HTML missing markers after write; restored: {public_missing}")
