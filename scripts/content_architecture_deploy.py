@@ -11,8 +11,9 @@ import sys
 import urllib.request
 from pathlib import Path
 from typing import Any
+from urllib.parse import urljoin
 
-from common import REPO_ROOT, WPClient
+from common import DEFAULT_BASE_URL, REPO_ROOT, WPClient
 
 
 PACK_DIR = REPO_ROOT / "content/source-packs/content-architecture-2026"
@@ -21,6 +22,8 @@ PAGE_MAP_PATH = PAYLOAD_DIR / "page-map.json"
 SUPERSEDED_PACK = PACK_DIR / "issue-480-retire-inline-css"
 SNAPSHOT_FIELDS = "id,slug,status,title,content,excerpt,meta,modified,link"
 RETIRED_CLASS_PREFIXES = ("kk-", "kkp-", "kkx-", "kk-services-", "kk-publications-")
+# Stands in for the URL of a file that is not in the media library yet.
+PENDING_UPLOAD = "PENDING-UPLOAD:"
 
 
 def repo_path(value: str) -> Path:
@@ -143,7 +146,26 @@ def verify_safe_raw(raw: str, markers: list[str], *, page_id: int | None = None)
         failures.append(f"retired classes: {legacy}")
     if re.search(r"<h1\b", raw, flags=re.IGNORECASE):
         failures.append("body h1 detected")
+    pending = re.findall(rf"{PENDING_UPLOAD}[^\s\"'<]*", raw)
+    if pending:
+        failures.append(f"links to files not uploaded yet: {pending}")
     return failures
+
+
+def dead_pdf_links(raw: str) -> list[str]:
+    """Own-site PDF links that do not serve a PDF to a logged-out visitor."""
+    dead = []
+    for href in sorted(set(re.findall(rf'href="((?:{re.escape(DEFAULT_BASE_URL)})?/[^"]+\.pdf)"', raw))):
+        url = urljoin(DEFAULT_BASE_URL, href)
+        req = urllib.request.Request(url, headers={"User-Agent": "kriskrug-content-architecture/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as resp:
+                is_pdf = resp.read(5) == b"%PDF-"
+        except OSError:
+            is_pdf = False
+        if not is_pdf:
+            dead.append(url)
+    return dead
 
 
 def snapshot_page(
@@ -244,19 +266,28 @@ def main() -> None:
             restore_page(wp, page_key, page, snapshot_dir)
         return
 
+    # Check every selected payload first, so one that is not ready stops a multi-page run before any write.
+    payloads: dict[str, str] = {}
+    for page_key, page in items:
+        payload = read_payload(page, payload_dir)
+        failures = verify_safe_raw(payload, page["markers"], page_id=page["id"])
+        dead = dead_pdf_links(payload)
+        if dead:
+            failures.append(f"PDF links that do not serve a PDF: {dead}")
+        if failures:
+            raise SystemExit(f"{page_key} payload unsafe: {'; '.join(failures)}")
+        payloads[page_key] = payload
+
     records: list[dict[str, str]] = []
     report: dict[str, Any] = {"snapshot_dir": str(snapshot_dir.relative_to(REPO_ROOT)), "pages": []}
 
     for page_key, page in items:
-        payload = read_payload(page, payload_dir)
+        payload = payloads[page_key]
         current = wp.get(
             f"pages/{page['id']}",
             params={"context": "edit", "_fields": SNAPSHOT_FIELDS},
         )
         verify_target(current, page)
-        payload_failures = verify_safe_raw(payload, page["markers"], page_id=page["id"])
-        if payload_failures:
-            raise SystemExit(f"{page_key} payload unsafe: {'; '.join(payload_failures)}")
 
         print(f"target ok: {page_key} id={page['id']} slug={page['slug']} payload={page['payload']}")
         parity = parity_verdict(current["content"]["raw"], payload)

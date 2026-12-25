@@ -48,7 +48,11 @@
       "showpiece-page",
       "How I got here",
       "Galiano",
-      "about-ecosystem"
+      "about-ecosystem",
+      "id=\"professional-bio-cv\"",
+      "Download bio (PDF)",
+      "Download executive CV (PDF)",
+      "id=\"portraits\""
     ]
   },
   "speaking": {
@@ -89,7 +93,8 @@
       "Watch Kris in a real conversation",
       "Approved downloads",
       "Brand at a glance",
-      "Book Kris for media"
+      "Book Kris for media",
+      "/about/#professional-bio-cv"
     ]
   },
   "testimonials": {

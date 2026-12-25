@@ -381,6 +381,56 @@ class DeployDryRunParityTests(ParityTestBase):
             out.index("parity: about"), out.index("[dry-run] planned pages=1")
         )
 
+    def test_unready_pdf_link_stops_the_run_before_any_wordpress_call(self):
+        path = "/wp-content/uploads/2026/12/bio.pdf"
+        url = f"https://kriskrug.co{path}"
+
+        def not_found(_req, timeout):
+            raise self.http_error(404, "Not Found")
+
+        def html_page(_req, timeout):
+            return io.BytesIO(b"<!doctype html>")
+
+        cases = (
+            ("PENDING-UPLOAD:bio.pdf", None, "not uploaded yet: ['PENDING-UPLOAD:bio.pdf']"),
+            (url, not_found, f"do not serve a PDF: ['{url}']"),
+            (path, not_found, f"do not serve a PDF: ['{url}']"),
+            (url, html_page, f"do not serve a PDF: ['{url}']"),
+        )
+        for href, urlopen, reported in cases:
+            for extra in ([], ["--execute"]):
+                with self.subTest(href=href, urlopen=urlopen, extra=extra):
+                    map_path = self.write_map(
+                        {
+                            "work": (200, "work", PAYLOAD.replace("about", "work")),
+                            "about": (100, "about", f'{PAYLOAD}<a href="{href}">Bio</a>\n'),
+                        }
+                    )
+                    wp = GetOnlyWP()
+                    argv = ["content_architecture_deploy.py", "--map", str(map_path), *extra]
+                    with (
+                        mock.patch.object(cad.WPClient, "from_env", return_value=wp),
+                        mock.patch.object(cad.urllib.request, "urlopen", urlopen),
+                        mock.patch.object(sys, "argv", argv),
+                        self.assertRaises(SystemExit) as stopped,
+                    ):
+                        cad.main()
+                    self.assertIn("about payload unsafe", str(stopped.exception))
+                    self.assertIn(reported, str(stopped.exception))
+                    self.assertEqual([], wp.gets)
+
+    def test_link_that_serves_a_pdf_is_accepted(self):
+        requested = []
+
+        def pdf(req, timeout):
+            requested.append(req.full_url)
+            return io.BytesIO(b"%PDF-1.7")
+
+        url = "https://kriskrug.co/wp-content/uploads/2026/12/bio.pdf"
+        with mock.patch.object(cad.urllib.request, "urlopen", pdf):
+            self.assertEqual([], cad.dead_pdf_links(f'<a href="{url}">Bio</a>'))
+        self.assertEqual([url], requested)
+
     def test_deploy_refuses_issue_480_map_under_either_name(self):
         for name in ("page-map.json", "page-map.superseded.json"):
             for extra in ([], ["--execute"], ["--restore", "--snapshot-dir", "x"]):
