@@ -191,13 +191,36 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
                 with self.assertRaisesRegex(SystemExit, r"U\+1EDF"):
                     deploy.load_payload()
 
-    def test_restore_does_not_depend_on_the_tracked_payload(self):
+    def test_empty_payload_stops_an_apply_before_any_wordpress_call(self):
+        with tempfile.TemporaryDirectory() as folder:
+            payload = Path(folder) / "publications.html"
+            payload.write_text("\n", encoding="utf-8")
+            with (
+                mock.patch.object(deploy, "PAYLOAD_PATH", payload),
+                mock.patch.object(deploy, "auth_session") as auth_session,
+                mock.patch.object(sys, "argv", ["deploy", "--apply"]),
+                self.assertRaisesRegex(SystemExit, "empty payload"),
+            ):
+                deploy.main()
+        auth_session.assert_not_called()
+
+    def test_restore_refuses_local_only(self):
+        with (
+            mock.patch.object(deploy, "auth_session") as auth_session,
+            mock.patch.object(sys, "argv", ["deploy", "--restore", "x.json", "--local-only"]),
+            self.assertRaisesRegex(SystemExit, "not a restore snapshot"),
+        ):
+            deploy.main()
+        auth_session.assert_not_called()
+
+    def test_restore_does_not_depend_on_the_tracked_files(self):
         page = {"id": deploy.PAGE_ID, "content": {"raw": "<p>before</p>"}}
         with tempfile.TemporaryDirectory() as folder:
             snapshot = Path(folder) / "snapshot.json"
             snapshot.write_text(json.dumps(page), encoding="utf-8")
             with (
                 mock.patch.object(deploy, "load_payload", side_effect=SystemExit("bad payload")),
+                mock.patch.object(deploy, "assert_local_media", side_effect=SystemExit("no media")),
                 mock.patch.object(deploy, "auth_session", return_value=(None, "")),
                 mock.patch.object(deploy, "fetch_page", return_value=page),
                 mock.patch.object(sys, "argv", ["deploy", "--restore", str(snapshot)]),
