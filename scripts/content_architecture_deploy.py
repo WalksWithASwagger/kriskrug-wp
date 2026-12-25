@@ -167,12 +167,16 @@ class LinkCollector(HTMLParser):
 def own_pdf_urls(raw: str, page_url: str) -> list[str]:
     collector = LinkCollector()
     collector.feed(raw)
-    urls = {urldefrag(urljoin(page_url, link.strip())).url for link in collector.links}
-    return sorted(
-        url
-        for url in urls
-        if urlsplit(url).hostname in OWN_HOSTS and urlsplit(url).path.lower().endswith(".pdf")
-    )
+    urls = set()
+    for link in collector.links:
+        try:
+            url = urldefrag(urljoin(page_url, link.strip())).url
+            parts = urlsplit(url)
+        except ValueError as exc:
+            raise SystemExit(f"{page_url} payload has a malformed link {link!r}: {exc}") from None
+        if parts.hostname in OWN_HOSTS and parts.path.lower().endswith(".pdf"):
+            urls.add(url)
+    return sorted(urls)
 
 
 def dead_pdf_links(raw: str, page_url: str) -> list[str]:

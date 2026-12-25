@@ -452,16 +452,20 @@ class DeployDryRunParityTests(ParityTestBase):
         self.assertEqual([], cad.own_pdf_urls(other_site, "https://kriskrug.co/about/"))
 
     def test_one_dead_pdf_among_several_is_reported(self):
-        good, dead = (f"https://kriskrug.co/{name}.pdf" for name in ("a", "b"))
+        good, dead, last = (f"https://kriskrug.co/{name}.pdf" for name in ("a", "b", "c"))
 
         def serve(req, timeout):
             if req.full_url == dead:
                 raise http.client.BadStatusLine("")
             return io.BytesIO(b"%PDF-1.7")
 
-        raw = f'<a href="{good}">A</a><a href="{dead}">B</a>'
+        raw = "".join(f'<a href="{url}">PDF</a>' for url in (good, dead, last))
         with mock.patch.object(cad.urllib.request, "urlopen", serve):
             self.assertEqual([dead], cad.dead_pdf_links(raw, "https://kriskrug.co/about/"))
+
+    def test_malformed_link_is_reported_with_its_page(self):
+        with self.assertRaisesRegex(SystemExit, r"kriskrug\.co/about/ .*https://\[example\]/page"):
+            cad.own_pdf_urls('<a href="https://[example]/page">', "https://kriskrug.co/about/")
 
     def test_restore_runs_while_the_tracked_payload_is_not_ready(self):
         map_path = self.write_map(
