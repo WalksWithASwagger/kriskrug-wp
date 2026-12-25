@@ -1,9 +1,11 @@
 import html
+import io
 import json
 import re
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from html.parser import HTMLParser
 from pathlib import Path
 from unittest import mock
@@ -188,6 +190,20 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
             with mock.patch.object(deploy, "PAYLOAD_PATH", payload):
                 with self.assertRaisesRegex(SystemExit, r"U\+1EDF"):
                     deploy.load_payload()
+
+    def test_restore_does_not_depend_on_the_tracked_payload(self):
+        page = {"id": deploy.PAGE_ID, "content": {"raw": "<p>before</p>"}}
+        with tempfile.TemporaryDirectory() as folder:
+            snapshot = Path(folder) / "snapshot.json"
+            snapshot.write_text(json.dumps(page), encoding="utf-8")
+            with (
+                mock.patch.object(deploy, "load_payload", side_effect=SystemExit("bad payload")),
+                mock.patch.object(deploy, "auth_session", return_value=(None, "")),
+                mock.patch.object(deploy, "fetch_page", return_value=page),
+                mock.patch.object(sys, "argv", ["deploy", "--restore", str(snapshot)]),
+                redirect_stdout(io.StringIO()),
+            ):
+                self.assertEqual(0, deploy.main())
 
     def test_images_have_dimensions_and_alt_text(self):
         published_urls = load_manifest(PRESS_MEDIA_MANIFEST_JSON)["published_urls"]

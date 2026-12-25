@@ -354,7 +354,8 @@ def parse_args() -> argparse.Namespace:
 def main() -> int:
     args = parse_args()
     assert_local_media()
-    payload = load_payload()
+    # A restore writes only the snapshot, so a bad tracked payload must not block it.
+    payload = "" if args.restore else load_payload()
     if any(marker in payload for marker in FORBIDDEN_AFTER):
         raise SystemExit("[ABORT] payload still contains forbidden dark-skin markers")
 
