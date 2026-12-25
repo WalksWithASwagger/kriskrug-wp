@@ -15,7 +15,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urldefrag, urljoin, urlsplit
 
-from common import DEFAULT_BASE_URL, REPO_ROOT, WPClient
+from common import REPO_ROOT, WPClient
 
 
 PACK_DIR = REPO_ROOT / "content/source-packs/content-architecture-2026"
