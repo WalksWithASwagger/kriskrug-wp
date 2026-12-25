@@ -6,6 +6,16 @@ Navigation for everything in this repo. Entries are grouped by what they're for,
 
 ---
 
+## 🟢 Principles
+
+| File | What it covers |
+|---|---|
+| [`PRODUCT.md`](PRODUCT.md) | Who the site is for, what it refuses to do, and how to settle a trade-off |
+| [`DESIGN.md`](DESIGN.md) | Where the theme's real values live, and the design and accessibility principles |
+| [`SECURITY.md`](SECURITY.md) | How to report a problem, the threat model, and rules for agents |
+
+---
+
 ## 🟢 Current State And Dated Evidence
 
 Start with the [November 12 roadmap](current-state/ROADMAP-2026-11-12.md), the declared baseline and a fresh `make status-readonly` run. The [maintenance report](current-state/reports/repo-maintenance-2026-11-11.md) records this reset. Use `make morning-truth` only for an ignored local copy.
