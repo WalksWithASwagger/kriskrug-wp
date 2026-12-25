@@ -22,6 +22,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import requests
 
+from common import UnstorableText, assert_storable
+
 
 PAGE_ID = 1895
 PAGE_SLUG = "publications"
@@ -155,7 +157,12 @@ def write_snapshot(page: dict, snapshot_dir: Path, label: str) -> tuple[Path, Pa
 def load_payload() -> str:
     if not PAYLOAD_PATH.exists():
         raise SystemExit(f"[ABORT] missing payload {PAYLOAD_PATH}")
-    return PAYLOAD_PATH.read_text(encoding="utf-8")
+    payload = PAYLOAD_PATH.read_text(encoding="utf-8")
+    try:
+        assert_storable(payload)
+    except UnstorableText as exc:
+        raise SystemExit(f"[ABORT] {exc}") from None
+    return payload
 
 
 def assert_local_media() -> None:

@@ -1,9 +1,12 @@
+import html
 import json
 import re
 import sys
+import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
+from unittest import mock
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -36,6 +39,7 @@ PRESS_IMAGE_NAME_V2_RE = re.compile(
 )
 
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
+import deploy_publications_tearsheet as deploy  # noqa: E402
 from capture_press_media import load_manifest  # noqa: E402
 
 PUBLISH_GATE_PATH = (
@@ -164,7 +168,7 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
 
     def test_markup_and_voice_guards(self):
         self.assertNotRegex(self.payload, r"<h1\b")
-        self.assertNotIn("—", self.payload)
+        self.assertNotIn("—", html.unescape(self.payload))
         self.assertRegex(self.payload, r"@media\s*\(max-width:\s*620px\)")
         self.assertRegex(self.payload, r"@media\s*\(prefers-reduced-motion:\s*reduce\)")
         self.assertIn("Space Grotesk", self.payload)
@@ -172,6 +176,18 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
         self.assertIn("--aurora-paper", self.payload)
         self.assertIn("--aurora-ink", self.payload)
         self.assertIn("--aurora-signal", self.payload)
+
+    def test_deploy_accepts_the_tracked_payload(self):
+        self.assertEqual(self.payload, deploy.load_payload())
+        self.assertIn("Quốc Gia Khởi Nghiệp SS", html.unescape(self.payload))
+
+    def test_deploy_refuses_text_the_database_stores_as_question_marks(self):
+        with tempfile.TemporaryDirectory() as folder:
+            payload = Path(folder) / "publications.html"
+            payload.write_text("<h3>Khởi</h3>", encoding="utf-8")
+            with mock.patch.object(deploy, "PAYLOAD_PATH", payload):
+                with self.assertRaisesRegex(SystemExit, r"U\+1EDF"):
+                    deploy.load_payload()
 
     def test_images_have_dimensions_and_alt_text(self):
         published_urls = load_manifest(PRESS_MEDIA_MANIFEST_JSON)["published_urls"]
