@@ -1,9 +1,14 @@
+import html
+import io
 import json
 import re
 import sys
+import tempfile
 import unittest
+from contextlib import redirect_stdout
 from html.parser import HTMLParser
 from pathlib import Path
+from unittest import mock
 
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -36,6 +41,7 @@ PRESS_IMAGE_NAME_V2_RE = re.compile(
 )
 
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
+import deploy_publications_tearsheet as deploy  # noqa: E402
 from capture_press_media import load_manifest  # noqa: E402
 
 PUBLISH_GATE_PATH = (
@@ -113,12 +119,12 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
         cls.parser.feed(cls.payload)
 
     def test_complete_reverse_chronological_inventory(self):
-        self.assertEqual(29, len(re.findall(r'<(?:article|a) class="kk-press-feature[ "]', self.payload)))
+        self.assertEqual(32, len(re.findall(r'<(?:article|a) class="kk-press-feature[ "]', self.payload)))
         self.assertEqual(31, self.payload.count('<article class="kk-press-entry'))
         self.assertEqual(25, self.payload.count("<li><time"))
 
         dates = re.findall(r'datetime="(\d{4}-\d{2}-\d{2})"', self.payload)
-        self.assertEqual(85, len(dates))
+        self.assertEqual(88, len(dates))
         self.assertEqual(sorted(dates, reverse=True), dates)
 
     def test_hero_ledger_matches_actual_dated_entries(self):
@@ -164,7 +170,7 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
 
     def test_markup_and_voice_guards(self):
         self.assertNotRegex(self.payload, r"<h1\b")
-        self.assertNotIn("—", self.payload)
+        self.assertNotIn("—", html.unescape(self.payload))
         self.assertRegex(self.payload, r"@media\s*\(max-width:\s*620px\)")
         self.assertRegex(self.payload, r"@media\s*\(prefers-reduced-motion:\s*reduce\)")
         self.assertIn("Space Grotesk", self.payload)
@@ -172,6 +178,55 @@ class PublicationsEditorialPayloadTest(unittest.TestCase):
         self.assertIn("--aurora-paper", self.payload)
         self.assertIn("--aurora-ink", self.payload)
         self.assertIn("--aurora-signal", self.payload)
+
+    def test_deploy_accepts_the_tracked_payload(self):
+        self.assertEqual(self.payload, deploy.load_payload())
+        self.assertIn("Quốc Gia Khởi Nghiệp SS", html.unescape(self.payload))
+
+    def test_deploy_refuses_text_the_database_stores_as_question_marks(self):
+        with tempfile.TemporaryDirectory() as folder:
+            payload = Path(folder) / "publications.html"
+            payload.write_text("<h3>Khởi</h3>", encoding="utf-8")
+            with mock.patch.object(deploy, "PAYLOAD_PATH", payload):
+                with self.assertRaisesRegex(SystemExit, r"U\+1EDF"):
+                    deploy.load_payload()
+
+    def test_empty_payload_stops_an_apply_before_any_wordpress_call(self):
+        with tempfile.TemporaryDirectory() as folder:
+            payload = Path(folder) / "publications.html"
+            payload.write_text("\n", encoding="utf-8")
+            with (
+                mock.patch.object(deploy, "PAYLOAD_PATH", payload),
+                mock.patch.object(deploy, "auth_session") as auth_session,
+                mock.patch.object(sys, "argv", ["deploy", "--apply"]),
+                self.assertRaisesRegex(SystemExit, "empty payload"),
+            ):
+                deploy.main()
+        auth_session.assert_not_called()
+
+    def test_restore_refuses_local_only(self):
+        with (
+            mock.patch.object(deploy, "auth_session") as auth_session,
+            mock.patch.object(sys, "argv", ["deploy", "--restore", "x.json", "--local-only"]),
+            self.assertRaisesRegex(SystemExit, "not a restore snapshot"),
+        ):
+            deploy.main()
+        auth_session.assert_not_called()
+
+    def test_restore_does_not_depend_on_the_tracked_files(self):
+        page = {"id": deploy.PAGE_ID, "content": {"raw": "<p>before</p>"}}
+        with tempfile.TemporaryDirectory() as folder:
+            snapshot = Path(folder) / "snapshot.json"
+            snapshot.write_text(json.dumps(page), encoding="utf-8")
+            with (
+                mock.patch.object(deploy, "load_payload", side_effect=SystemExit("bad payload")),
+                mock.patch.object(deploy, "assert_local_media", side_effect=SystemExit("no media")),
+                mock.patch.object(deploy, "auth_session", return_value=(None, "")),
+                mock.patch.object(deploy, "fetch_page", return_value=page),
+                mock.patch.object(sys, "argv", ["deploy", "--restore", str(snapshot)]),
+                redirect_stdout(io.StringIO()),
+            ):
+                self.assertEqual(0, deploy.main())
 
     def test_images_have_dimensions_and_alt_text(self):
         published_urls = load_manifest(PRESS_MEDIA_MANIFEST_JSON)["published_urls"]
