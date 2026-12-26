@@ -32,6 +32,10 @@ unsent. The robots.txt question remains with #1371 and #1385.
 Do not repeat completed page redesigns, #331's archive policy, the dependency
 security patches or the November 12 audit work listed in the roadmap.
 
+Before any live step on the changes merged by December 26, use the
+[January 2027 release sheet](RELEASE-SHEET-2027-01.md). It gives one safe order and a line for
+Kris's yes on each step. It does not approve anything.
+
 ## Earlier release evidence
 
 These receipts explain shipped changes; their counts and automation status are
