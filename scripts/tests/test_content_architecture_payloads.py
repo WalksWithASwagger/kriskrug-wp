@@ -150,6 +150,43 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
         self.assertIn('href="https://www.youtube.com/watch?v=-c7mgY2aSgM&amp;t=11s"', html)
         self.assertEqual(6, html.count('<article class="speaking-talk"'))
 
+    def test_speaking_recent_appearances_are_dated_text_links(self):
+        html = (PAYLOADS / "speaking.html").read_text(encoding="utf-8")
+        appearances = re.findall(
+            r'<article class="speaking-november-proof">.*?</article>', html, re.DOTALL
+        )
+        self.assertEqual(
+            [
+                (
+                    re.search(r'<p class="speaking-label">([^<]+)</p>', article).group(1),
+                    *re.findall(r'href="([^"]+)"', article),
+                )
+                for article in appearances
+            ],
+            [
+                (
+                    "Prompt Victoria · November 5, 2026",
+                    "https://promptvictoria.ca/session/field-notes-from-the-rooms-where-ai-gets-real/",
+                ),
+                (
+                    "Alberta Magazine Publishers Association · November 23, 2026",
+                    "https://kriskrug.co/2026/11/23/ai-for-magazines-without-losing-the-plot/",
+                ),
+                (
+                    "Vancouver AI · November 25, 2026",
+                    "https://bc-ai.ca/events/2026-11-25-vancouver-ai-community-meetup#i-spent-the-afternoon-at-city-hall",
+                ),
+                (
+                    "Vancouver AI · December 16, 2026",
+                    "https://bc-ai.ca/events/2026-12-16-vancouver-ai-community-meetup",
+                ),
+            ],
+        )
+        for article in appearances:
+            self.assertNotRegex(article, r"<(?:img|video|iframe|figure)\b")
+        for article in appearances[2:]:
+            self.assertIn("I hosted", article)
+
     def test_speaking_booking_actions_open_the_talk_inquiry(self):
         speaking = (PAYLOADS / "speaking.html").read_text(encoding="utf-8")
         contact = (PAYLOADS / "contact.html").read_text(encoding="utf-8")
