@@ -68,15 +68,24 @@ function get_page_by_path($path) {{
     return $home_page;
 }}
 
+function get_option($name) {{
+    global $front_page_id;
+    return $name === 'show_on_front' ? 'page' : $front_page_id;
+}}
+
 function absint($value) {{
     return abs((int) $value);
 }}
 
 $home_page = new WP_Post(2315, 'publish');
+$front_page_id = 100;
 require {snippet_path};
 
 $sitemap_pages = kk_1131_exclude_home_from_page_sitemap(array('post__not_in' => array(9)), 'page');
 $sitemap_posts = kk_1131_exclude_home_from_page_sitemap(array('post__not_in' => array()), 'post');
+$front_page_id = 2315;
+$sitemap_front = kk_1131_exclude_home_from_page_sitemap(array('post__not_in' => array(9)), 'page');
+$front_page_id = 100;
 $draft_home = new WP_Post(2315, 'draft');
 $home_page = $draft_home;
 $draft_result = kk_1131_exclude_home_from_page_sitemap(array(), 'page');
@@ -85,6 +94,7 @@ echo json_encode(
     array(
         'sitemap_page_excludes_home' => $sitemap_pages['post__not_in'],
         'sitemap_posts_untouched' => $sitemap_posts['post__not_in'],
+        'front_page_stays_in_sitemap' => $sitemap_front['post__not_in'],
         'draft_home_stays_in_sitemap' => $draft_result,
     ),
     JSON_THROW_ON_ERROR
@@ -129,6 +139,7 @@ echo json_encode(
         self.assertEqual([9, 2315], self.behavior["sitemap_page_excludes_home"])
         self.assertEqual([], self.behavior["sitemap_posts_untouched"])
         self.assertEqual([], self.behavior["draft_home_stays_in_sitemap"])
+        self.assertEqual([9], self.behavior["front_page_stays_in_sitemap"])
         self.assertIn("wp_sitemaps_posts_query_args", self.snippet)
         self.assertIn("kk_1131_exclude_home_from_page_sitemap", self.snippet)
         self.assertIn("2315", self.snippet)
