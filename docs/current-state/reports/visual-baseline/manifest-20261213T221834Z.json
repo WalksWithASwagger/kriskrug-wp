@@ -1,0 +1,1544 @@
+{
+  "schema": "kk-visual-baseline/1",
+  "run_id": "20261213T221834Z",
+  "issue": 473,
+  "created_at": "2026-12-13T22:21:44+00:00",
+  "base_url": "https://kriskrug.co",
+  "artifact_dir": "docs/current-state/reports/visual-baseline/20261213T221834Z",
+  "artifacts_committed": false,
+  "tools": {
+    "node": "/opt/homebrew/opt/node@24/bin/node",
+    "node_version": "v24.22.1",
+    "playwright": "1.65.2",
+    "chromium_exec": "~/Library/Caches/ms-playwright/chromium-1255/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing",
+    "browsers_path": "~/Library/Caches/ms-playwright"
+  },
+  "settings": {
+    "device_scale": 2,
+    "reduced_motion": "reduce",
+    "color_scheme": "light",
+    "forced_colors": "none",
+    "timezone": "America/Vancouver",
+    "settle_ms": 900,
+    "cache_bust": true,
+    "strip_srcset": true,
+    "mask_color": "#FF00FF",
+    "allow_hosts": [
+      "kriskrug.co",
+      "s5102.pcdn.co",
+      "i0.wp.com",
+      "i1.wp.com",
+      "i2.wp.com"
+    ],
+    "full_page": true
+  },
+  "tolerance": {
+    "pixel_threshold": 0.2,
+    "pass_pct": 0.1,
+    "warn_pct": 1.0,
+    "height_delta_pct": 2.0
+  },
+  "masks": {
+    "marquee": [
+      ".aurora-woven-marquee",
+      ".aurora-woven-marquee-track",
+      ".kkm",
+      ".kkm-board",
+      "[class*='marquee']"
+    ],
+    "dates": [
+      "time",
+      ".wp-block-post-date",
+      ".aurora-article-date",
+      ".aurora-masthead-date",
+      "[class*='now-showing']",
+      "[class*='entry-date']",
+      "[class*='posted-on']"
+    ],
+    "beehiiv": [
+      "iframe[src*='beehiiv']",
+      "[class*='beehiiv']",
+      "[id*='beehiiv']",
+      "[data-beehiiv]"
+    ]
+  },
+  "reveals": [
+    {
+      "selector": ".is-aurora-lux-reveal",
+      "add_class": "is-revealed"
+    },
+    {
+      "selector": ".aurora-fade-up",
+      "add_class": "is-visible"
+    },
+    {
+      "selector": ".aurora-scale-in",
+      "add_class": "is-visible"
+    },
+    {
+      "selector": ".aurora-hero-text",
+      "add_class": "is-visible"
+    }
+  ],
+  "routes": [
+    {
+      "id": "home",
+      "path": "/",
+      "template": "front-page.html",
+      "expect_status": 200
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "template": "page.html",
+      "expect_status": 200
+    },
+    {
+      "id": "services",
+      "path": "/generative-ai-services/",
+      "template": "page.html",
+      "expect_status": 200,
+      "note": "canonical target of /services/ (301)"
+    },
+    {
+      "id": "speaking",
+      "path": "/speaking/",
+      "template": "page.html",
+      "expect_status": 200
+    },
+    {
+      "id": "work",
+      "path": "/work/",
+      "template": "page.html",
+      "expect_status": 200
+    },
+    {
+      "id": "photography",
+      "path": "/photography/",
+      "template": "page.html",
+      "expect_status": 200
+    },
+    {
+      "id": "blog",
+      "path": "/blog/",
+      "template": "index.html",
+      "expect_status": 200
+    },
+    {
+      "id": "contact",
+      "path": "/contact/",
+      "template": "page.html",
+      "expect_status": 200
+    },
+    {
+      "id": "single-post",
+      "path": "/2026/07/18/i-am-nomad-ai-film/",
+      "template": "single.html",
+      "expect_status": 200
+    },
+    {
+      "id": "not-found",
+      "path": "/definitely-not-a-page-404-probe/",
+      "template": "404.html",
+      "expect_status": 404
+    },
+    {
+      "id": "category-archive",
+      "path": "/category/vancouver-ai-ecosystem/",
+      "template": "archive.html",
+      "expect_status": 200,
+      "note": "stands in for the marquee board post; /marquee/ is 404 on live"
+    }
+  ],
+  "route_preflight": [
+    {
+      "id": "home",
+      "path": "/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "services",
+      "path": "/generative-ai-services/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "speaking",
+      "path": "/speaking/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "work",
+      "path": "/work/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "photography",
+      "path": "/photography/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "blog",
+      "path": "/blog/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "contact",
+      "path": "/contact/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "single-post",
+      "path": "/2026/07/18/i-am-nomad-ai-film/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "id": "not-found",
+      "path": "/definitely-not-a-page-404-probe/",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "id": "category-archive",
+      "path": "/category/vancouver-ai-ecosystem/",
+      "status": 200,
+      "expected": 200
+    }
+  ],
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2
+    },
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2
+    }
+  ],
+  "fetch_stats": {
+    "fetched": 241,
+    "cached": 623,
+    "blocked": 25,
+    "failed": 0
+  },
+  "captures": [
+    {
+      "id": "home",
+      "path": "/",
+      "template": "front-page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 19,
+        "painted": 19
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 9,
+        "beehiiv": 0
+      },
+      "scroll_height": 16552,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Kris Kr\u00fcg | AI Keynote Speaker & Creative Technologist",
+      "file": "home-mobile.png",
+      "ok": true,
+      "sha256": "fb97d8de4f5e7ce2154512a1715ac8659ac7cad008229fae589eb86698ef1bcb",
+      "bytes": 8293720,
+      "png_width": 750,
+      "png_height": 33104,
+      "rel_path": "20261213T221834Z/png/home-mobile.png"
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "template": "page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 10,
+        "painted": 10
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 7310,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "About Kris Kr\u00fcg | AI Speaker, Creative Technologist & Community Builder",
+      "file": "about-mobile.png",
+      "ok": true,
+      "sha256": "0c5b8519348725dd1274288610f090c804adabff2b6688c4ca2b0b934df965c7",
+      "bytes": 4147766,
+      "png_width": 750,
+      "png_height": 14620,
+      "rel_path": "20261213T221834Z/png/about-mobile.png"
+    },
+    {
+      "id": "services",
+      "path": "/generative-ai-services/",
+      "template": "page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 2,
+        "painted": 2
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 5952,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Generative AI Creative Services & Strategy | Kris Kr\u00fcg",
+      "file": "services-mobile.png",
+      "ok": true,
+      "sha256": "9c388076a3d48e2ce0d3a67d46668fa0d4f6ca5ee80e9d8a2323dcbf26b26c66",
+      "bytes": 2187056,
+      "png_width": 750,
+      "png_height": 11904,
+      "rel_path": "20261213T221834Z/png/services-mobile.png"
+    },
+    {
+      "id": "speaking",
+      "path": "/speaking/",
+      "template": "page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 3,
+        "painted": 3
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 12523,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "AI Keynote Speaker in Vancouver | Kris Kr\u00fcg",
+      "file": "speaking-mobile.png",
+      "ok": true,
+      "sha256": "b38c02f8c0b15c515e31ecd8148da5c7df878530fefa693fc568dbd06c124388",
+      "bytes": 2490741,
+      "png_width": 750,
+      "png_height": 25046,
+      "rel_path": "20261213T221834Z/png/speaking-mobile.png"
+    },
+    {
+      "id": "work",
+      "path": "/work/",
+      "template": "page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 4,
+        "painted": 4
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 7535,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Work: BC + AI, Futureproof and the Labs | Kris Kr\u00fcg",
+      "file": "work-mobile.png",
+      "ok": true,
+      "sha256": "7bcef40403b1d0fd9a50437ff1db6450a1999ede6b1e710991b2bfc903b88325",
+      "bytes": 2864501,
+      "png_width": 750,
+      "png_height": 15070,
+      "rel_path": "20261213T221834Z/png/work-mobile.png"
+    },
+    {
+      "id": "photography",
+      "path": "/photography/",
+      "template": "page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 18,
+        "painted": 17
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 8249,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Photography | Kris Kr\u00fcg",
+      "file": "photography-mobile.png",
+      "ok": true,
+      "sha256": "544457d7e8e569d3d33e98cd8f9e853a3801220a74765b95977dbef2bc877c82",
+      "bytes": 4708873,
+      "png_width": 750,
+      "png_height": 16498,
+      "rel_path": "20261213T221834Z/png/photography-mobile.png"
+    },
+    {
+      "id": "blog",
+      "path": "/blog/",
+      "template": "index.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 20,
+        "painted": 20
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 38,
+        "beehiiv": 0
+      },
+      "scroll_height": 5775,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Writing on AI, Creativity and Community | Kris Kr\u00fcg",
+      "file": "blog-mobile.png",
+      "ok": true,
+      "sha256": "7470c5d0cbf6d0388fd2f3ff92757ae568858f3d248297d61820d27f99385dfb",
+      "bytes": 2310701,
+      "png_width": 750,
+      "png_height": 11550,
+      "rel_path": "20261213T221834Z/png/blog-mobile.png"
+    },
+    {
+      "id": "contact",
+      "path": "/contact/",
+      "template": "page.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 2,
+        "painted": 2
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 4220,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Book a Keynote or Get in Touch | Kris Kr\u00fcg",
+      "file": "contact-mobile.png",
+      "ok": true,
+      "sha256": "241723343579377997246e4470a55ef26deb5ca8f7fb91faadb4e61271ae5e46",
+      "bytes": 1161757,
+      "png_width": 750,
+      "png_height": 8440,
+      "rel_path": "20261213T221834Z/png/contact-mobile.png"
+    },
+    {
+      "id": "single-post",
+      "path": "/2026/07/18/i-am-nomad-ai-film/",
+      "template": "single.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 12,
+        "painted": 12
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 8,
+        "beehiiv": 0
+      },
+      "scroll_height": 17466,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "I AM NOMAD: Nine Cuts, One Melting Whale, and a Very Patient AI Editor | Kris Kr\u00fcg",
+      "file": "single-post-mobile.png",
+      "ok": true,
+      "sha256": "076b47cfa8873ba2ad1e5a6c6c32d2e6f272f87c3657172b3b5f4db807fa2bc8",
+      "bytes": 8020696,
+      "png_width": 750,
+      "png_height": 34932,
+      "rel_path": "20261213T221834Z/png/single-post-mobile.png"
+    },
+    {
+      "id": "not-found",
+      "path": "/definitely-not-a-page-404-probe/",
+      "template": "404.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 404,
+      "images": {
+        "total": 1,
+        "painted": 1
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 3762,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Page not found | Kris Kr\u00fcg",
+      "file": "not-found-mobile.png",
+      "ok": true,
+      "sha256": "ce1b3036309e08b7eb403a3b35d742724997b034b1881d90e98919d8dfb5bf9f",
+      "bytes": 1231207,
+      "png_width": 750,
+      "png_height": 7524,
+      "rel_path": "20261213T221834Z/png/not-found-mobile.png"
+    },
+    {
+      "id": "category-archive",
+      "path": "/category/vancouver-ai-ecosystem/",
+      "template": "archive.html",
+      "viewport": "mobile",
+      "width": 375,
+      "height": 812,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 19,
+        "painted": 19
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 38,
+        "beehiiv": 0
+      },
+      "scroll_height": 5933,
+      "scroll_width": 375,
+      "deferred_css_pending": 0,
+      "doc_title": "Vancouver AI Ecosystem | Kris Kr\u00fcg",
+      "file": "category-archive-mobile.png",
+      "ok": true,
+      "sha256": "fed9415613947e0ff26eb7388a7ca1a827727d90ab9116dd6c2856bd45516679",
+      "bytes": 2339368,
+      "png_width": 750,
+      "png_height": 11866,
+      "rel_path": "20261213T221834Z/png/category-archive-mobile.png"
+    },
+    {
+      "id": "home",
+      "path": "/",
+      "template": "front-page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 19,
+        "painted": 19
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 9,
+        "beehiiv": 0
+      },
+      "scroll_height": 10658,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Kris Kr\u00fcg | AI Keynote Speaker & Creative Technologist",
+      "file": "home-tablet.png",
+      "ok": true,
+      "sha256": "27862e0039b3bd2c967596c83e93c2ed00adf97d54523c08ba4517b602f3950a",
+      "bytes": 10280291,
+      "png_width": 1536,
+      "png_height": 21316,
+      "rel_path": "20261213T221834Z/png/home-tablet.png"
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "template": "page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 10,
+        "painted": 10
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 5080,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "About Kris Kr\u00fcg | AI Speaker, Creative Technologist & Community Builder",
+      "file": "about-tablet.png",
+      "ok": true,
+      "sha256": "1dc011f12add1c115dc336fe32b129daf5fc1c2e609aec68458a65bf5495abab",
+      "bytes": 5326229,
+      "png_width": 1536,
+      "png_height": 10160,
+      "rel_path": "20261213T221834Z/png/about-tablet.png"
+    },
+    {
+      "id": "services",
+      "path": "/generative-ai-services/",
+      "template": "page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 2,
+        "painted": 2
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 4139,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Generative AI Creative Services & Strategy | Kris Kr\u00fcg",
+      "file": "services-tablet.png",
+      "ok": true,
+      "sha256": "4755855a39786cdb17ad3c7db321817ececc559cbc35df9cf4ffac34d082f758",
+      "bytes": 3615649,
+      "png_width": 1536,
+      "png_height": 8278,
+      "rel_path": "20261213T221834Z/png/services-tablet.png"
+    },
+    {
+      "id": "speaking",
+      "path": "/speaking/",
+      "template": "page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 3,
+        "painted": 3
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 8956,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "AI Keynote Speaker in Vancouver | Kris Kr\u00fcg",
+      "file": "speaking-tablet.png",
+      "ok": true,
+      "sha256": "fff41260c7b1b7ff3b622ac2bda7d3e5dc4fad582851ed5168874911cad9a24a",
+      "bytes": 4196276,
+      "png_width": 1536,
+      "png_height": 17912,
+      "rel_path": "20261213T221834Z/png/speaking-tablet.png"
+    },
+    {
+      "id": "work",
+      "path": "/work/",
+      "template": "page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 4,
+        "painted": 4
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 5039,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Work: BC + AI, Futureproof and the Labs | Kris Kr\u00fcg",
+      "file": "work-tablet.png",
+      "ok": true,
+      "sha256": "f28736fac473ab45de4eeca3063e8bf8840d26f3c5a81b3a70a1d038466335fb",
+      "bytes": 3591796,
+      "png_width": 1536,
+      "png_height": 10078,
+      "rel_path": "20261213T221834Z/png/work-tablet.png"
+    },
+    {
+      "id": "photography",
+      "path": "/photography/",
+      "template": "page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 18,
+        "painted": 17
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 7564,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Photography | Kris Kr\u00fcg",
+      "file": "photography-tablet.png",
+      "ok": true,
+      "sha256": "c2f8ba011deed12066b34189be1262953ba226326f1395508844fd63034414e2",
+      "bytes": 9961907,
+      "png_width": 1536,
+      "png_height": 15128,
+      "rel_path": "20261213T221834Z/png/photography-tablet.png"
+    },
+    {
+      "id": "blog",
+      "path": "/blog/",
+      "template": "index.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 20,
+        "painted": 20
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 38,
+        "beehiiv": 0
+      },
+      "scroll_height": 4853,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Writing on AI, Creativity and Community | Kris Kr\u00fcg",
+      "file": "blog-tablet.png",
+      "ok": true,
+      "sha256": "5394abf5c445eadefbeb91605069c9eea80bd5c12adf5fb680a27deeb75ca21f",
+      "bytes": 4170338,
+      "png_width": 1536,
+      "png_height": 9706,
+      "rel_path": "20261213T221834Z/png/blog-tablet.png"
+    },
+    {
+      "id": "contact",
+      "path": "/contact/",
+      "template": "page.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 2,
+        "painted": 2
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 3559,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Book a Keynote or Get in Touch | Kris Kr\u00fcg",
+      "file": "contact-tablet.png",
+      "ok": true,
+      "sha256": "8fc51adc96b758c6338ec000dc9e692f7472ddcc6a6570512afc140ab455dee3",
+      "bytes": 2329374,
+      "png_width": 1536,
+      "png_height": 7118,
+      "rel_path": "20261213T221834Z/png/contact-tablet.png"
+    },
+    {
+      "id": "single-post",
+      "path": "/2026/07/18/i-am-nomad-ai-film/",
+      "template": "single.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 12,
+        "painted": 12
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 8,
+        "beehiiv": 0
+      },
+      "scroll_height": 15505,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "I AM NOMAD: Nine Cuts, One Melting Whale, and a Very Patient AI Editor | Kris Kr\u00fcg",
+      "file": "single-post-tablet.png",
+      "ok": true,
+      "sha256": "9df4eb4270584fc29e364ce2c9a0e2127fd1cd15cbb443178d71c53a0b600578",
+      "bytes": 17424531,
+      "png_width": 1536,
+      "png_height": 31010,
+      "rel_path": "20261213T221834Z/png/single-post-tablet.png"
+    },
+    {
+      "id": "not-found",
+      "path": "/definitely-not-a-page-404-probe/",
+      "template": "404.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 404,
+      "images": {
+        "total": 1,
+        "painted": 1
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 2769,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Page not found | Kris Kr\u00fcg",
+      "file": "not-found-tablet.png",
+      "ok": true,
+      "sha256": "16b2e0ed52b6a5db6b0ec2ee5dc9740ac49680dda8735b7724dfd1275bf0d052",
+      "bytes": 2641453,
+      "png_width": 1536,
+      "png_height": 5538,
+      "rel_path": "20261213T221834Z/png/not-found-tablet.png"
+    },
+    {
+      "id": "category-archive",
+      "path": "/category/vancouver-ai-ecosystem/",
+      "template": "archive.html",
+      "viewport": "tablet",
+      "width": 768,
+      "height": 1024,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 19,
+        "painted": 19
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 38,
+        "beehiiv": 0
+      },
+      "scroll_height": 4814,
+      "scroll_width": 768,
+      "deferred_css_pending": 0,
+      "doc_title": "Vancouver AI Ecosystem | Kris Kr\u00fcg",
+      "file": "category-archive-tablet.png",
+      "ok": true,
+      "sha256": "08a949f47c5425c1a7a2300e372696d0c64e57c6eae3a1ffd31ad06d394587fa",
+      "bytes": 4074806,
+      "png_width": 1536,
+      "png_height": 9628,
+      "rel_path": "20261213T221834Z/png/category-archive-tablet.png"
+    },
+    {
+      "id": "home",
+      "path": "/",
+      "template": "front-page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 19,
+        "painted": 19
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 9,
+        "beehiiv": 0
+      },
+      "scroll_height": 10325,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Kris Kr\u00fcg | AI Keynote Speaker & Creative Technologist",
+      "file": "home-desktop.png",
+      "ok": true,
+      "sha256": "d6f580023a2de93b6bdff49dba1cd5f0cb4b8bfde3b9e12cd67cba232c3774b7",
+      "bytes": 15817517,
+      "png_width": 2880,
+      "png_height": 20650,
+      "rel_path": "20261213T221834Z/png/home-desktop.png"
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "template": "page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 10,
+        "painted": 10
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 5619,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "About Kris Kr\u00fcg | AI Speaker, Creative Technologist & Community Builder",
+      "file": "about-desktop.png",
+      "ok": true,
+      "sha256": "48351792bd92f2f1c901ef34b612c6524703ddac1b9825a51a22b3a1cf9ec56b",
+      "bytes": 12107584,
+      "png_width": 2880,
+      "png_height": 11238,
+      "rel_path": "20261213T221834Z/png/about-desktop.png"
+    },
+    {
+      "id": "services",
+      "path": "/generative-ai-services/",
+      "template": "page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 2,
+        "painted": 2
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 4158,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Generative AI Creative Services & Strategy | Kris Kr\u00fcg",
+      "file": "services-desktop.png",
+      "ok": true,
+      "sha256": "ade5f432650462625e80adfd3d376cec70f33a4a639911bea415cae4dea45065",
+      "bytes": 5580224,
+      "png_width": 2880,
+      "png_height": 8316,
+      "rel_path": "20261213T221834Z/png/services-desktop.png"
+    },
+    {
+      "id": "speaking",
+      "path": "/speaking/",
+      "template": "page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 3,
+        "painted": 3
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 8523,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "AI Keynote Speaker in Vancouver | Kris Kr\u00fcg",
+      "file": "speaking-desktop.png",
+      "ok": true,
+      "sha256": "b5d1440ce5eb08384e906792c85d4445fdbf65fe35261238ff5302256c43e580",
+      "bytes": 5583150,
+      "png_width": 2880,
+      "png_height": 17046,
+      "rel_path": "20261213T221834Z/png/speaking-desktop.png"
+    },
+    {
+      "id": "work",
+      "path": "/work/",
+      "template": "page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 4,
+        "painted": 4
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 4842,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Work: BC + AI, Futureproof and the Labs | Kris Kr\u00fcg",
+      "file": "work-desktop.png",
+      "ok": true,
+      "sha256": "b106a7bd910466d18421543d2786f2ad2d5fe7264574504fa315db496416fdcc",
+      "bytes": 6568693,
+      "png_width": 2880,
+      "png_height": 9684,
+      "rel_path": "20261213T221834Z/png/work-desktop.png"
+    },
+    {
+      "id": "photography",
+      "path": "/photography/",
+      "template": "page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 18,
+        "painted": 17
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 7425,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Photography | Kris Kr\u00fcg",
+      "file": "photography-desktop.png",
+      "ok": true,
+      "sha256": "992df31fd8109f84e5cbea13aa6b8dad85d784a5014b74378efd963369e918c6",
+      "bytes": 14168443,
+      "png_width": 2880,
+      "png_height": 14850,
+      "rel_path": "20261213T221834Z/png/photography-desktop.png"
+    },
+    {
+      "id": "blog",
+      "path": "/blog/",
+      "template": "index.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 20,
+        "painted": 20
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 38,
+        "beehiiv": 0
+      },
+      "scroll_height": 4374,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Writing on AI, Creativity and Community | Kris Kr\u00fcg",
+      "file": "blog-desktop.png",
+      "ok": true,
+      "sha256": "5ec66a04e46d0967a13a6fbb282b8f0595b0f80d3e2d3d2166614ac28eb58244",
+      "bytes": 4240453,
+      "png_width": 2880,
+      "png_height": 8748,
+      "rel_path": "20261213T221834Z/png/blog-desktop.png"
+    },
+    {
+      "id": "contact",
+      "path": "/contact/",
+      "template": "page.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 2,
+        "painted": 2
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 2890,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Book a Keynote or Get in Touch | Kris Kr\u00fcg",
+      "file": "contact-desktop.png",
+      "ok": true,
+      "sha256": "06276c89ad1217e10ee35d0a2e7f41a55fbf96408e1a374eb99586a4424b67d4",
+      "bytes": 3671795,
+      "png_width": 2880,
+      "png_height": 5780,
+      "rel_path": "20261213T221834Z/png/contact-desktop.png"
+    },
+    {
+      "id": "single-post",
+      "path": "/2026/07/18/i-am-nomad-ai-film/",
+      "template": "single.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 12,
+        "painted": 12
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 8,
+        "beehiiv": 0
+      },
+      "scroll_height": 15355,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "I AM NOMAD: Nine Cuts, One Melting Whale, and a Very Patient AI Editor | Kris Kr\u00fcg",
+      "file": "single-post-desktop.png",
+      "ok": true,
+      "sha256": "928ae73d251ca48b41a018139c937ab530d4b8a324ed140f574e3e476a3e8d60",
+      "bytes": 18344183,
+      "png_width": 2880,
+      "png_height": 30710,
+      "rel_path": "20261213T221834Z/png/single-post-desktop.png"
+    },
+    {
+      "id": "not-found",
+      "path": "/definitely-not-a-page-404-probe/",
+      "template": "404.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 404,
+      "images": {
+        "total": 1,
+        "painted": 1
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 4,
+        "dates": 0,
+        "beehiiv": 0
+      },
+      "scroll_height": 2620,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Page not found | Kris Kr\u00fcg",
+      "file": "not-found-desktop.png",
+      "ok": true,
+      "sha256": "95610f23a75af2b9637b604617e3999df859965a1ac5ac92ebc7c5ddcaf87038",
+      "bytes": 3946839,
+      "png_width": 2880,
+      "png_height": 5240,
+      "rel_path": "20261213T221834Z/png/not-found-desktop.png"
+    },
+    {
+      "id": "category-archive",
+      "path": "/category/vancouver-ai-ecosystem/",
+      "template": "archive.html",
+      "viewport": "desktop",
+      "width": 1440,
+      "height": 900,
+      "scale": 2,
+      "http_status": 200,
+      "images": {
+        "total": 19,
+        "painted": 19
+      },
+      "reveal_matches": {
+        ".is-aurora-lux-reveal": 0,
+        ".aurora-fade-up": 0,
+        ".aurora-scale-in": 0,
+        ".aurora-hero-text": 0
+      },
+      "mask_matches": {
+        "marquee": 0,
+        "dates": 38,
+        "beehiiv": 0
+      },
+      "scroll_height": 4280,
+      "scroll_width": 1440,
+      "deferred_css_pending": 0,
+      "doc_title": "Vancouver AI Ecosystem | Kris Kr\u00fcg",
+      "file": "category-archive-desktop.png",
+      "ok": true,
+      "sha256": "7d89245b8297d322b7d0150db76a4e866631bb8361b01195e609605440412fdc",
+      "bytes": 4132552,
+      "png_width": 2880,
+      "png_height": 8560,
+      "rel_path": "20261213T221834Z/png/category-archive-desktop.png"
+    }
+  ],
+  "kind": "baseline",
+  "css_identity": {
+    "files": [
+      {
+        "file": "style.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/style.css",
+        "live_status": 200,
+        "live_md5": "f9edad01f5b19390c556fc08a426066d",
+        "live_bytes": 72865,
+        "repo_md5": "f9edad01f5b19390c556fc08a426066d",
+        "repo_bytes": 72865,
+        "identical": true
+      },
+      {
+        "file": "assets/css/02-tokens.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/02-tokens.css",
+        "live_status": 200,
+        "live_md5": "fb96a2c329156a1e8d76cbc3ceaffac8",
+        "live_bytes": 1508,
+        "repo_md5": "fb96a2c329156a1e8d76cbc3ceaffac8",
+        "repo_bytes": 1508,
+        "identical": true
+      },
+      {
+        "file": "assets/css/animations.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/animations.css",
+        "live_status": 200,
+        "live_md5": "2ad16452b3bd27634c886b74f1c72218",
+        "live_bytes": 2056,
+        "repo_md5": "2ad16452b3bd27634c886b74f1c72218",
+        "repo_bytes": 2056,
+        "identical": true
+      },
+      {
+        "file": "assets/css/bleeding-edge.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/bleeding-edge.css",
+        "live_status": 200,
+        "live_md5": "895dcae0e6efb859dff44723e8e7f027",
+        "live_bytes": 10265,
+        "repo_md5": "895dcae0e6efb859dff44723e8e7f027",
+        "repo_bytes": 10265,
+        "identical": true
+      },
+      {
+        "file": "assets/css/editor.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/editor.css",
+        "live_status": 200,
+        "live_md5": "4b0cb7208888492ff361e8b0ff3863aa",
+        "live_bytes": 5343,
+        "repo_md5": "4b0cb7208888492ff361e8b0ff3863aa",
+        "repo_bytes": 5343,
+        "identical": true
+      },
+      {
+        "file": "assets/css/09-late.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/09-late.css",
+        "live_status": 200,
+        "live_md5": "64080a6789f99b711affa5f534c2aef9",
+        "live_bytes": 1300,
+        "repo_md5": "64080a6789f99b711affa5f534c2aef9",
+        "repo_bytes": 1300,
+        "identical": true
+      },
+      {
+        "file": "assets/css/journal.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/journal.css",
+        "live_status": 200,
+        "live_md5": "541ee8761ea32d2512f6e39799067296",
+        "live_bytes": 22096,
+        "repo_md5": "541ee8761ea32d2512f6e39799067296",
+        "repo_bytes": 22096,
+        "identical": true
+      },
+      {
+        "file": "assets/css/revive-port.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/revive-port.css",
+        "live_status": 200,
+        "live_md5": "be48dc0a07de5c198ef91fc17e6aed4b",
+        "live_bytes": 44067,
+        "repo_md5": "be48dc0a07de5c198ef91fc17e6aed4b",
+        "repo_bytes": 44067,
+        "identical": true
+      },
+      {
+        "file": "assets/css/typography-refined.css",
+        "live_url": "https://kriskrug.co/wp-content/themes/kk-aurora/assets/css/typography-refined.css",
+        "live_status": 200,
+        "live_md5": "2dfeab83238dfd9dfce5b42c6888a515",
+        "live_bytes": 15136,
+        "repo_md5": "2dfeab83238dfd9dfce5b42c6888a515",
+        "repo_bytes": 15136,
+        "identical": true
+      }
+    ],
+    "all_identical": true,
+    "live_theme_version": "1.7.7",
+    "repo_theme_version": "1.7.7"
+  },
+  "boost": {
+    "source": "https://kriskrug.co/",
+    "home_status": 200,
+    "css_bundle_url": "https://s5102.pcdn.co/wp-content/boost-cache/static/821abaf90f.min.css",
+    "css_bundle_hash": "821abaf90f",
+    "css_bundle_md5": "3b740cfa4835cb18e46afa7921237474",
+    "css_bundle_bytes": 112425,
+    "js_bundle_hash": null
+  }
+}

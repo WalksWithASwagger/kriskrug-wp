@@ -50,7 +50,7 @@
 
 ## 3. Contact forms — #128 (triage + routing) & #174 (verify monitored routing)
 
-> **Headline correction for KK:** the contact form is **NOT broken.** The 2026-06-14 live test plus Gmail evidence (`CONTACT-FORM-DELIVERABILITY-FIX-2026-06-14.md`) confirmed real leads arrive at `feelmoreplants@gmail.com` and Alex has been replying (Tyler Funk, Tayyaba Mansoor, Steve Cahill, etc.). The earlier "545 unread submissions" alarm was **retracted** — those are stored copies of mail you already received. So this is mostly hygiene + policy, not a fire.
+> **Headline correction for KK:** the contact form is **NOT broken.** The 2026-06-14 live test plus Gmail evidence (the June 14 deliverability note, removed from this public repo on 2026-12-13) confirmed real leads arrive at `feelmoreplants@gmail.com` and Alex has been replying. The earlier "545 unread submissions" alarm was **retracted** — those are stored copies of mail you already received. So this is mostly hygiene + policy, not a fire.
 
 - **Blocker:** Three residual items, none of them engineering: (a) **durable routing proof** wants one sterile external (non-KK) test submission + an inbox-not-spam readback — needs you to OK a test and ideally a Gmail filter; (b) **spam rescue** — ~104–110 Jetpack notifications may be sitting in Gmail spam (SPF/DKIM alignment); (c) **historical-triage / newsletter policy** — replying to or exporting any past submitter touches private lead PII, and CASL means no bulk-add without opt-in. Repo + issues are public, so all PII work stays in Gmail/Jetpack CSV, never in-repo.
 - **KK input needed:**

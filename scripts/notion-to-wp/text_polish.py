@@ -94,25 +94,30 @@ _COMPILED = [(re.compile(p, re.IGNORECASE), url, title) for (p, url, title) in L
 # _SKIP_COMMENTS: Gutenberg block-comment delimiters (including JSON attrs inside <!-- -->).
 #   Masking prevents injecting into e.g. <!-- wp:quote {"citation":"OpenAI employee"} -->.
 # _SKIP_TAGS: existing <a> + block-level wrappers that must not gain nested/extra links.
+# _ANY_TAG: every other tag, so a phrase in an attribute (<img alt="Vancouver AI">) is
+#   never linked. Quoted values may contain ">".
 _SKIP_COMMENTS = re.compile(r"<!--.*?-->", re.DOTALL)
 _SKIP_TAGS = re.compile(
     r"<(a|h[1-6]|figcaption|cite|code|pre|script|style)\b[^>]*>.*?</\1>",
     re.IGNORECASE | re.DOTALL,
 )
+_ANY_TAG = re.compile(r"""</?[a-zA-Z](?:"[^"]*"|'[^']*'|[^'"<>])*>""")
 
 
 def auto_link_first_occurrence(html: str, self_url: str | None = None) -> tuple[str, list[dict]]:
     """Hyperlink the first occurrence of each LINK_MAP term that isn't already a
-    link, inside a Gutenberg block comment, or inside a heading/figcaption/cite.
+    link, inside a Gutenberg block comment, inside a tag's attributes (alt text),
+    or inside a heading/figcaption/cite.
     Returns (new_html, applied) where applied is a list of dicts describing each
     substitution (for the publish log).
 
     self_url: optional URL of the post being polished. If a LINK_MAP entry's url
     equals self_url, that term is skipped (don't self-link a post to itself).
 
-    Masking strategy (two-pass, mask → sub → re-mask → restore):
+    Masking strategy (mask → sub → re-mask → restore):
     1. Mask HTML comments first (protects Gutenberg block-comment JSON attributes).
-    2. Mask skip-zone tags (<a>, headings, etc.) so patterns can't reach inside them.
+    2. Mask skip-zone tags (<a>, headings, etc.) so patterns can't reach inside them,
+       then every remaining tag so patterns can't reach its attributes.
     3. After each successful injection, re-mask newly created <a> tags so subsequent
        patterns cannot produce nested anchors (e.g. 'Vancouver AI' matching inside
        an already-injected 'Vancouver AI community' anchor)."""
@@ -127,6 +132,7 @@ def auto_link_first_occurrence(html: str, self_url: str | None = None) -> tuple[
 
     masked = _SKIP_COMMENTS.sub(mask, html)
     masked = _SKIP_TAGS.sub(mask, masked)
+    masked = _ANY_TAG.sub(mask, masked)
 
     applied: list[dict] = []
     for regex, url, title in _COMPILED:

@@ -1,0 +1,123 @@
+{
+ "id": 11886,
+ "date": "2026-12-10T07:59:52",
+ "date_gmt": "2026-12-10T15:59:52",
+ "guid": {
+  "rendered": "https://kriskrug.co/?page_id=11886",
+  "raw": "https://kriskrug.co/?page_id=11886"
+ },
+ "modified": "2026-12-10T12:49:19",
+ "modified_gmt": "2026-12-10T20:49:19",
+ "password": "",
+ "slug": "accessibility",
+ "status": "publish",
+ "type": "page",
+ "link": "https://kriskrug.co/accessibility/",
+ "title": {
+  "raw": "Accessibility",
+  "rendered": "Accessibility"
+ },
+ "content": {
+  "raw": "<!-- wp:html -->\n<!-- accessibility-2026:page -->\n<p class=\"aurora-page-lead\">I want this site to work for you. You should be able to read it, move through it with whatever tools you use, and get what you came for.</p>\n<p>This page says where kriskrug.co stands today, what I know is still rough, how to tell me when you hit a barrier, and what I'm fixing next.</p>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"what-this-covers\">What this covers</h2>\n  <p>This statement covers kriskrug.co: the blog archive, project pages, photography and everything else on this domain.</p>\n  <p>It doesn't cover other sites I link to or help run, like BC + AI, Vancouver AI or Futureproof. Those have their own addresses and their own accessibility work.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"where-the-site-stands\">Where the site stands</h2>\n  <p>kriskrug.co is partially conformant with WCAG 2.1 Level AA. Partially conformant means some parts of the site don't fully meet the standard yet. Nobody has done an independent accessibility audit, so read this as my own honest assessment, not a certification.</p>\n  <p>I'd rather tell you that straight than stick a compliance badge on unfinished work.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"whats-working-better\">What's working better</h2>\n  <p>Theme updates through 2026 fixed several basics:</p>\n  <ul>\n    <li>A \"Skip to content\" link at the top of each page jumps straight to the main content.</li>\n    <li>Colour contrast on the main text and backgrounds was reworked, so more of the site is comfortable to read than it was early in the year.</li>\n    <li>The main navigation, buttons and common links show a visible focus style when you move through them with a keyboard.</li>\n    <li>New posts get clearer headings and real image descriptions, which much of the older archive still lacks.</li>\n  </ul>\n  <p>That's progress on the basics, not a whole-site pass.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"known-problems\">Known problems</h2>\n  <p>These are current, and they're mine to fix. If one is blocking you, tell me and I'll help you get around it.</p>\n  <p><strong>Some images have no description.</strong> Mostly older archive photos. This site has been publishing since 2003, across several eras of WordPress. If an image matters to you and has no description, send me the page link and I'll describe it.</p>\n  <p><strong>Keyboard focus is inconsistent in places.</strong> On some sections it isn't obvious which control you're on.</p>\n  <p><strong>Phones, tablets and zoom haven't had a full check.</strong> The layout is built to reflow, but I haven't tested every page for keyboard reach, zoom and overflow on small screens. If something overlaps, gets cut off or can't be reached on your device, tell me what you were using.</p>\n  <p><strong>Older posts vary a lot.</strong> Two decades of archive means uneven headings, formatting and embedded media. Some older videos have no captions or transcript. If you need one, ask. If it exists I'll send it, and if it doesn't I'll tell you.</p>\n  <p><strong>Third-party embeds.</strong> Video players, social embeds and the newsletter signup come from other services, and I don't control how they're built. Anything important on this site should also be on the page as plain text.</p>\n  <p><strong>No full audit yet.</strong> Automated checks and spot checks have covered a sample of busy pages, not every page. Nobody has done professional screen reader testing or testing with disabled people on this site.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"tell-me-when-somethings-broken\">Tell me when something's broken</h2>\n  <p>Please do. Reports from real people are the best signal I have.</p>\n  <p>Use the <a href=\"https://kriskrug.co/contact/\">contact page</a> and put \"Accessibility\" in the subject line. If you can, include:</p>\n  <ul>\n    <li>the page link</li>\n    <li>what you were trying to do</li>\n    <li>what got in the way</li>\n    <li>your browser, device or assistive technology, only if you're comfortable sharing it</li>\n  </ul>\n  <p>You don't owe me a technical bug report. \"The text on this page is hard to read\" is useful.</p>\n  <p>I read every accessibility report.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"if-you-need-another-format\">If you need another format</h2>\n  <p>If something here doesn't work for you, ask me directly. I'll make a reasonable effort to get it to you another way: plain text, an image description, a transcript if one exists, or the answer in an email. That offer stands whether or not the page itself is fixed yet.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"if-it-doesnt-get-fixed\">If it doesn't get fixed</h2>\n  <p>If you report a barrier and I don't resolve it, write again and say so. I'll treat the follow-up as a priority.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"what-im-working-on-next\">What I'm working on next</h2>\n  <p>Roughly in this order:</p>\n  <ol>\n    <li>Keep contrast, the skip link and keyboard focus healthy as the theme changes.</li>\n    <li>A fuller keyboard and focus pass across the main page templates and the busiest pages.</li>\n    <li>A proper check of phones, tablets and zoom.</li>\n    <li>Descriptions for new images first, then for the archive photos people still visit.</li>\n    <li>A full accessibility audit of public pages, not only a sample.</li>\n  </ol>\n  <p>No deadlines on that list. I'd rather do the work than promise dates I might miss.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"how-the-site-is-built-and-tested\">How the site is built and tested</h2>\n  <ul>\n    <li>WordPress, with Aurora, a theme I maintain.</li>\n    <li>Plain HTML structure (headings, lists, links, images) wherever I can.</li>\n    <li>Reference standard: WCAG 2.1 Level AA.</li>\n  </ul>\n  <p>Testing so far is self-evaluation: automated scans on a handful of busy pages, plus manual spot checks. That isn't an independent audit, and it doesn't replace testing by people who use assistive technology every day. Both should happen. Neither has yet.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"about-this-statement\">About this statement</h2>\n  <p>Last reviewed: December 10, 2026.</p>\n  <p>I'll update this page when the theme changes in a meaningful way, when an audit finishes, when someone reports a barrier, or when I clear something on the list above. If this page goes stale, that's a bug too. Tell me.</p>\n  <p>AI helped draft this statement and check it against the live site. I reviewed it, and I'm accountable for it.</p>\n</section>\n<!-- /wp:html -->\n",
+  "rendered": "\n<!-- accessibility-2026:page -->\n<p class=\"aurora-page-lead\">I want this site to work for you. You should be able to read it, move through it with whatever tools you use, and get what you came for.</p>\n<p>This page says where kriskrug.co stands today, what I know is still rough, how to tell me when you hit a barrier, and what I&#8217;m fixing next.</p>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"what-this-covers\">What this covers</h2>\n  <p>This statement covers kriskrug.co: the blog archive, project pages, photography and everything else on this domain.</p>\n  <p>It doesn&#8217;t cover other sites I link to or help run, like BC + AI, Vancouver AI or Futureproof. Those have their own addresses and their own accessibility work.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"where-the-site-stands\">Where the site stands</h2>\n  <p>kriskrug.co is partially conformant with WCAG 2.1 Level AA. Partially conformant means some parts of the site don&#8217;t fully meet the standard yet. Nobody has done an independent accessibility audit, so read this as my own honest assessment, not a certification.</p>\n  <p>I&#8217;d rather tell you that straight than stick a compliance badge on unfinished work.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"whats-working-better\">What&#8217;s working better</h2>\n  <p>Theme updates through 2026 fixed several basics:</p>\n  <ul>\n    <li>A &#8220;Skip to content&#8221; link at the top of each page jumps straight to the main content.</li>\n    <li>Colour contrast on the main text and backgrounds was reworked, so more of the site is comfortable to read than it was early in the year.</li>\n    <li>The main navigation, buttons and common links show a visible focus style when you move through them with a keyboard.</li>\n    <li>New posts get clearer headings and real image descriptions, which much of the older archive still lacks.</li>\n  </ul>\n  <p>That&#8217;s progress on the basics, not a whole-site pass.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"known-problems\">Known problems</h2>\n  <p>These are current, and they&#8217;re mine to fix. If one is blocking you, tell me and I&#8217;ll help you get around it.</p>\n  <p><strong>Some images have no description.</strong> Mostly older archive photos. This site has been publishing since 2003, across several eras of WordPress. If an image matters to you and has no description, send me the page link and I&#8217;ll describe it.</p>\n  <p><strong>Keyboard focus is inconsistent in places.</strong> On some sections it isn&#8217;t obvious which control you&#8217;re on.</p>\n  <p><strong>Phones, tablets and zoom haven&#8217;t had a full check.</strong> The layout is built to reflow, but I haven&#8217;t tested every page for keyboard reach, zoom and overflow on small screens. If something overlaps, gets cut off or can&#8217;t be reached on your device, tell me what you were using.</p>\n  <p><strong>Older posts vary a lot.</strong> Two decades of archive means uneven headings, formatting and embedded media. Some older videos have no captions or transcript. If you need one, ask. If it exists I&#8217;ll send it, and if it doesn&#8217;t I&#8217;ll tell you.</p>\n  <p><strong>Third-party embeds.</strong> Video players, social embeds and the newsletter signup come from other services, and I don&#8217;t control how they&#8217;re built. Anything important on this site should also be on the page as plain text.</p>\n  <p><strong>No full audit yet.</strong> Automated checks and spot checks have covered a sample of busy pages, not every page. Nobody has done professional screen reader testing or testing with disabled people on this site.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"tell-me-when-somethings-broken\">Tell me when something&#8217;s broken</h2>\n  <p>Please do. Reports from real people are the best signal I have.</p>\n  <p>Use the <a href=\"https://kriskrug.co/contact/\">contact page</a> and put &#8220;Accessibility&#8221; in the subject line. If you can, include:</p>\n  <ul>\n    <li>the page link</li>\n    <li>what you were trying to do</li>\n    <li>what got in the way</li>\n    <li>your browser, device or assistive technology, only if you&#8217;re comfortable sharing it</li>\n  </ul>\n  <p>You don&#8217;t owe me a technical bug report. &#8220;The text on this page is hard to read&#8221; is useful.</p>\n  <p>I read every accessibility report.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"if-you-need-another-format\">If you need another format</h2>\n  <p>If something here doesn&#8217;t work for you, ask me directly. I&#8217;ll make a reasonable effort to get it to you another way: plain text, an image description, a transcript if one exists, or the answer in an email. That offer stands whether or not the page itself is fixed yet.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"if-it-doesnt-get-fixed\">If it doesn&#8217;t get fixed</h2>\n  <p>If you report a barrier and I don&#8217;t resolve it, write again and say so. I&#8217;ll treat the follow-up as a priority.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"what-im-working-on-next\">What I&#8217;m working on next</h2>\n  <p>Roughly in this order:</p>\n  <ol>\n    <li>Keep contrast, the skip link and keyboard focus healthy as the theme changes.</li>\n    <li>A fuller keyboard and focus pass across the main page templates and the busiest pages.</li>\n    <li>A proper check of phones, tablets and zoom.</li>\n    <li>Descriptions for new images first, then for the archive photos people still visit.</li>\n    <li>A full accessibility audit of public pages, not only a sample.</li>\n  </ol>\n  <p>No deadlines on that list. I&#8217;d rather do the work than promise dates I might miss.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"how-the-site-is-built-and-tested\">How the site is built and tested</h2>\n  <ul>\n    <li>WordPress, with Aurora, a theme I maintain.</li>\n    <li>Plain HTML structure (headings, lists, links, images) wherever I can.</li>\n    <li>Reference standard: WCAG 2.1 Level AA.</li>\n  </ul>\n  <p>Testing so far is self-evaluation: automated scans on a handful of busy pages, plus manual spot checks. That isn&#8217;t an independent audit, and it doesn&#8217;t replace testing by people who use assistive technology every day. Both should happen. Neither has yet.</p>\n</section>\n<section class=\"aurora-proof-section\">\n  <h2 id=\"about-this-statement\">About this statement</h2>\n  <p>Last reviewed: December 10, 2026.</p>\n  <p>I&#8217;ll update this page when the theme changes in a meaningful way, when an audit finishes, when someone reports a barrier, or when I clear something on the list above. If this page goes stale, that&#8217;s a bug too. Tell me.</p>\n  <p>AI helped draft this statement and check it against the live site. I reviewed it, and I&#8217;m accountable for it.</p>\n</section>\n\n",
+  "protected": false,
+  "block_version": 1
+ },
+ "excerpt": {
+  "raw": "How accessible kriskrug.co is today, the problems I know about, how to report a barrier, and what I'm fixing next.",
+  "rendered": "<p>How accessible kriskrug.co is today, the problems I know about, how to report a barrier, and what I&#8217;m fixing next.</p>\n",
+  "protected": false
+ },
+ "author": 1,
+ "featured_media": 0,
+ "parent": 0,
+ "menu_order": 0,
+ "comment_status": "closed",
+ "ping_status": "closed",
+ "template": "",
+ "meta": {
+  "jetpack_seo_html_title": "Accessibility | Kris Krug",
+  "advanced_seo_description": "How accessible kriskrug.co is today, the problems I know about, how to report a barrier, and what I'm fixing next.",
+  "footnotes": ""
+ },
+ "permalink_template": "https://kriskrug.co/%pagename%/",
+ "generated_slug": "accessibility",
+ "class_list": [
+  "post-11886",
+  "page",
+  "type-page",
+  "status-publish",
+  "hentry"
+ ],
+ "_links": {
+  "self": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/pages/11886",
+    "targetHints": {
+     "allow": [
+      "GET",
+      "POST",
+      "PUT",
+      "PATCH",
+      "DELETE"
+     ]
+    }
+   }
+  ],
+  "collection": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/pages"
+   }
+  ],
+  "about": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/types/page"
+   }
+  ],
+  "author": [
+   {
+    "embeddable": true,
+    "href": "https://kriskrug.co/wp-json/wp/v2/users/1"
+   }
+  ],
+  "replies": [
+   {
+    "embeddable": true,
+    "href": "https://kriskrug.co/wp-json/wp/v2/comments?post=11886"
+   }
+  ],
+  "version-history": [
+   {
+    "count": 0,
+    "href": "https://kriskrug.co/wp-json/wp/v2/pages/11886/revisions"
+   }
+  ],
+  "wp:attachment": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/media?parent=11886"
+   }
+  ],
+  "wp:action-publish": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/pages/11886"
+   }
+  ],
+  "wp:action-unfiltered-html": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/pages/11886"
+   }
+  ],
+  "wp:action-assign-author": [
+   {
+    "href": "https://kriskrug.co/wp-json/wp/v2/pages/11886"
+   }
+  ],
+  "curies": [
+   {
+    "name": "wp",
+    "href": "https://api.w.org/{rel}",
+    "templated": true
+   }
+  ]
+ }
+}

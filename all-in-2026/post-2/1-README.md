@@ -2,10 +2,9 @@
 
 **Published September 16:** [ALL IN Montréal: a robot walks up to a mirror](https://kriskrug.co/2026/09/16/all-in-montreal-robot-mirror/). Canonical copy: [post.md](post.md); Gutenberg body: [post.html](post.html); [publication evidence and source notes](EDITORIAL-NOTES.md). KK cleared all interviews, excluding Jeff’s private financials, and authorized publication. The historical staging notes below retain earlier holds that are now superseded. The final article incorporates the evening recording and batches 6–7, with six inline photos and an eight-photo captioned gallery.
 
-Material for Kris's second ALL IN 2026 post (Sep 15 evening -> Sep 16 ~2:45 PM ET). **Nothing here is published.** Start with **`HANDOFF.md`** — the complete working package (asset index, tape analyses + quotes with clearance flags, verified facts + sources, protest storyline, open names, voice notes, loose structure). Full per-photo captions and per-tape analyses live in issue #1023 (documentation/index for this directory).
+Material for Kris's second ALL IN 2026 post (Sep 15 evening -> Sep 16 ~2:45 PM ET). **Nothing here is published.** The working handoff package (tape analyses, quotes with clearance flags, open names) was removed from this public repo on 2026-12-13; it lives in KK's private notes. Full per-photo captions and per-tape analyses live in issue #1023 (documentation/index for this directory).
 
 ## Layout
-- `HANDOFF.md` - the whole package distilled for writing the post cold. READ THIS FIRST.
 - `LINK-PACK.md` - annotated internal/external hyperlinks + paste-ready 'Further down the rabbit hole' block for the bottom of the post.
 - (Article DRAFT on hold per Kris - a draft may exist elsewhere; nothing committed.)
 - `photos/batch-1/P01-P20` - Sep 15 evening, ProjEx social (GaZette Bistro|Bar, Westin). EXIF 18:57-19:5x ET.
@@ -25,12 +24,12 @@ Material for Kris's second ALL IN 2026 post (Sep 15 evening -> Sep 16 ~2:45 PM E
 ## Tapes (analysis in #1023; raw transcripts deliberately NOT committed - public repo, third-party clearance rule)
 - Sep 14 flight/arrival: "Vancouver Arts Scene" (seatmate = Milton Lim, resolved), "Fragmented Travel".
 - Sep 15: "Media Monitoring" (ops), "Systematizing Media Coverage" (his editorial marching orders), transcript 1 (ProjEx evening 18:05-19:47, via share link).
-- Sep 16 chain: t6 08:11-09:02 (ops dictation) -> t8 09:02-09:35 (sparse) -> **t7 09:35-11:03 (THE TAPE: Angelica Lim interview ~09:59-10:20 + Solomon/Bengio ceremony ~10:29-10:45)** -> t9 11:08-11:28 (logistics, swag nugget) -> t11 11:56-13:13 (Jeff Ward lunch - GATED, see HANDOFF rule 3) -> t10 13:13-14:27 (Ward goodbye + dictations + Hanna Demoz/Amii meeting) -> **t12 16:36-18:39 (the 2h protest tape: march field notes, SPVM PA, "both hands full" spine, reception conversations; via his share link)**.
+- Sep 16 chain: t6 08:11-09:02 (ops dictation) -> t8 09:02-09:35 (sparse) -> **t7 09:35-11:03 (THE TAPE: Angelica Lim interview ~09:59-10:20 + Solomon/Bengio ceremony ~10:29-10:45)** -> t9 11:08-11:28 (logistics, swag nugget) -> t11 11:56-13:13 (Jeff Ward lunch - gated on his clearance) -> t10 13:13-14:27 (Ward goodbye + dictations + Hanna Demoz/Amii meeting) -> **t12 16:36-18:39 (the 2h protest tape: march field notes, SPVM PA, "both hands full" spine, reception conversations; via his share link)**.
 
 ## Confirmed for the post
 - Seatmate on the Sep 14 flight = Milton Lim (already public in post 1). His tape quotes still need clearance.
 - People: David Gratton (Norbot), Julie Bui + Arjun Kadaleevanam (ProjEx hosts), Cordata Intelligence (civic AI), Hanna Demoz (Amii), Jeff Ward (Animikii), Dr. Angelica Lim (SFU).
-- Verified facts + source links: HANDOFF.md section 5 (Cohere+Aleph Alpha merger, LawZero C$300M, Mila-DFKI, Amii $13M, protest coverage).
+- Verified facts + source links: in the private handoff notes (Cohere+Aleph Alpha merger, LawZero C$300M, Mila-DFKI, Amii $13M, protest coverage).
 
 ## Still open (as of Sep 16, ~7:35 PM ET)
 - Third-party clearances: Angelica Lim (quotes + P68-P70 photos), Jeff Ward (rule 3), Hanna Demoz, Milton Lim + other flight-day voices.

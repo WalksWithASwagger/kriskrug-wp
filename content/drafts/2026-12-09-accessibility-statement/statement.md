@@ -2,7 +2,9 @@
 title: "Accessibility"
 slug: accessibility
 post_type: page
-status: awaiting-kk-ok
+status: published
+wp_page_id: 11886
+published_utc: '2026-12-10T15:59:52Z'
 draft_date: '2026-12-09'
 derived_from: content/drafts/archive/2026-07-26-accessibility-statement/statement.md
 issues: [48, 288, 46]
@@ -98,7 +100,7 @@ Testing so far is self-evaluation: automated scans on a handful of busy pages, p
 
 ## About this statement
 
-Last reviewed: December 9, 2026.
+Last reviewed: December 10, 2026.
 
 I'll update this page when the theme changes in a meaningful way, when an audit finishes, when someone reports a barrier, or when I clear something on the list above. If this page goes stale, that's a bug too. Tell me.
 
