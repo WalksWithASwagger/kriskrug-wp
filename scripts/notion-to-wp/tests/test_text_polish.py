@@ -55,6 +55,20 @@ class TextPolishTests(unittest.TestCase):
             )
         )
 
+    def test_auto_link_leaves_image_alt_text_alone(self):
+        image = '<img src="a.jpg" alt="Crowd > 200 at Vancouver AI" class="wp-image-1"/>'
+        html, applied = text_polish.auto_link_first_occurrence(image)
+        self.assertEqual(html, image)
+        self.assertEqual(applied, [])
+
+        # The first mention in the prose still gets the link.
+        html, applied = text_polish.auto_link_first_occurrence(
+            f"<figure>{image}</figure><p>We met at Vancouver AI.</p>"
+        )
+        self.assertIn(image, html)
+        self.assertIn('<p>We met at <a href="https://kriskrug.co/vancouver-ai/"', html)
+        self.assertEqual(len(applied), 1)
+
     def test_link_map_titles_have_no_em_dashes(self):
         for _pattern, _url, title in text_polish.LINK_MAP:
             if title:
