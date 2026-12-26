@@ -10,7 +10,11 @@ PACK = ROOT / "content/source-packs/content-architecture-2026"
 PAYLOADS = PACK / "wp-payloads"
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from content_architecture_deploy import retired_class_tokens  # noqa: E402
+from content_architecture_deploy import (  # noqa: E402
+    PENDING_UPLOAD,
+    retired_class_tokens,
+    verify_safe_raw,
+)
 
 
 class ContentArchitecturePayloadTests(unittest.TestCase):
@@ -70,6 +74,55 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
                     selector.strip(),
                     r"^(?:\.work-editorial|body\.aurora-theme\.page-id-2672 #aurora-main)(?:\s|:|$)",
                 )
+
+    def test_about_offers_the_approved_bio_and_downloads_below_the_introduction(self):
+        about = (PAYLOADS / "about.html").read_text(encoding="utf-8")
+        profile = ROOT / "content/professional-profile"
+        approved = re.search(
+            r"^> (.+)$", (profile / "README.md").read_text(encoding="utf-8"), re.MULTILINE
+        ).group(1)
+        sections = re.findall(
+            r'<section\b[^>]*\bid="professional-bio-cv"[^>]*>.*?</section>', about, re.DOTALL
+        )
+        self.assertEqual(1, len(sections))
+        self.assertEqual(1, about.count('id="professional-bio-cv"'))
+        bio = sections[0]
+        self.assertIn("Professional bio &amp; CV</h2>", bio)
+        self.assertEqual([approved], re.findall(r"<p>(.*?)</p>", bio, re.DOTALL))
+        order = [about.index(part) for part in ('id="about-title"', bio, 'id="about-work"')]
+        self.assertEqual(sorted(order), order)
+
+        links = re.findall(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>([^<]+)</a>', bio)
+        self.assertEqual(
+            ["Download bio (PDF)", "Download executive CV (PDF)"],
+            [label for _href, label in links],
+        )
+        files = ("Kris_Krug_Professional_Bio_Public.pdf", "Kris_Krug_Executive_CV_Public.pdf")
+        uploads = r"https://kriskrug\.co/wp-content/uploads/\d{4}/\d{2}/"
+        for (href, _label), filename in zip(links, files):
+            self.assertTrue((profile / filename).is_file(), filename)
+            self.assertRegex(href, rf"^(?:{PENDING_UPLOAD}|{uploads}){re.escape(filename)}$")
+        self.assertEqual(
+            any(href.startswith(PENDING_UPLOAD) for href, _label in links),
+            any("not uploaded" in failure for failure in verify_safe_raw(about, [])),
+        )
+
+    def test_about_keeps_the_live_portraits_section(self):
+        about = (PAYLOADS / "about.html").read_text(encoding="utf-8")
+        portraits = re.findall(r'<section id="portraits".*?</section>', about, re.DOTALL)
+        self.assertEqual(1, len(portraits))
+        self.assertEqual(
+            ["13105", "13107", "13104", "13108", "13106"],
+            re.findall(r'class="wp-image-(\d+)"', portraits[0]),
+        )
+        self.assertEqual(5, len(re.findall(r'<img\b[^>]*\balt="Kris Krüg [^"]+"', portraits[0])))
+
+    def test_media_kit_links_once_to_the_about_bio_section(self):
+        about = (PAYLOADS / "about.html").read_text(encoding="utf-8")
+        media_kit = (PAYLOADS / "podcast-guesting-page-epk.html").read_text(encoding="utf-8")
+        fragments = re.findall(r'href="/about/#([^"]+)"', media_kit)
+        self.assertEqual(["professional-bio-cv"], fragments)
+        self.assertIn(f'id="{fragments[0]}"', about)
 
     def test_about_offers_the_keynote_excerpt_and_a_text_alternative(self):
         about = (PAYLOADS / "about.html").read_text(encoding="utf-8")
@@ -190,6 +243,8 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
         "photography.html": 12013,
         "services.html": 2666,
     }
+    # Portraits was added on the live page with its own stylesheet, scoped by section ID.
+    SECTION_STYLE_SCOPES = {"about.html": ("#portraits",)}
 
     def test_inline_styles_are_scoped_to_their_wordpress_pages(self):
         page_ids = {
@@ -201,24 +256,28 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
             self.assertEqual(page_id, page_ids[path])
             html = path.read_text(encoding="utf-8")
             styles = re.findall(r"<style>(.*?)</style>", html, re.DOTALL)
-            self.assertEqual(1, len(styles), filename)
+            scopes = (
+                f"body.aurora-theme.page-id-{page_id} #aurora-main",
+                *self.SECTION_STYLE_SCOPES.get(filename, ()),
+            )
+            self.assertEqual(len(scopes), len(styles), filename)
             self.assertNotIn("/wp-content/uploads/showpiece-review/", html)
-            css = re.sub(r"/\*.*?\*/", "", styles[0], flags=re.DOTALL)
-            if filename == "photography.html":
-                css = re.sub(
-                    r"@keyframes photo-enter\s*\{\s*from\s*\{[^{}]+\}\s*to\s*\{[^{}]+\}\s*\}",
-                    "",
-                    css,
-                )
-            self.assertNotIn("@import", css)
-            selectors = re.findall(r"(?:^|(?<=[{}]))\s*([^{}]+?)\s*\{", css)
-            self.assertTrue(selectors, filename)
-            scope = f"body.aurora-theme.page-id-{page_id} #aurora-main"
-            for selector_list in selectors:
-                if selector_list.startswith("@media "):
-                    continue
-                for selector in re.split(r",\s*(?![^()]*\))", selector_list):
-                    self.assertRegex(selector.strip(), rf"^{re.escape(scope)}(?:[\s.:]|$)", filename)
+            for scope, style in zip(scopes, styles):
+                css = re.sub(r"/\*.*?\*/", "", style, flags=re.DOTALL)
+                if filename == "photography.html":
+                    css = re.sub(
+                        r"@keyframes photo-enter\s*\{\s*from\s*\{[^{}]+\}\s*to\s*\{[^{}]+\}\s*\}",
+                        "",
+                        css,
+                    )
+                self.assertNotIn("@import", css)
+                selectors = re.findall(r"(?:^|(?<=[{}]))\s*([^{}]+?)\s*\{", css)
+                self.assertTrue(selectors, filename)
+                for selector_list in selectors:
+                    if selector_list.startswith("@media "):
+                        continue
+                    for selector in re.split(r",\s*(?![^()]*\))", selector_list):
+                        self.assertRegex(selector.strip(), rf"^{re.escape(scope)}(?:[\s.:]|$)", filename)
 
     def test_contact_preserves_existing_email_path(self):
         html = (PAYLOADS / "contact.html").read_text(encoding="utf-8")

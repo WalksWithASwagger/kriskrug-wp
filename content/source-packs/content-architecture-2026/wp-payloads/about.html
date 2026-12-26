@@ -177,6 +177,9 @@ body.aurora-theme.page-id-1208 #aurora-main .about-page .about-actions {
   gap: .45rem 1.3rem;
   margin-top: 1.5rem;
 }
+body.aurora-theme.page-id-1208 #aurora-main .about-page #professional-bio-cv .about-actions {
+  row-gap: .75rem;
+}
 body.aurora-theme.page-id-1208 #aurora-main .about-page .about-text-link {
   align-content: center;
   color: inherit;
@@ -469,6 +472,18 @@ body.aurora-theme.page-id-1208 #aurora-main .about-page :focus-visible {
 <figcaption><a href="https://kriskrug.co/wp-content/uploads/2023/07/krug-1.jpg">Portrait from my archive</a></figcaption>
 </figure>
 </section>
+<section aria-labelledby="professional-bio-cv-title" class="wrap about-story" id="professional-bio-cv">
+<header class="about-story-intro">
+<h2 id="professional-bio-cv-title">Professional bio &amp; CV</h2>
+<div>
+<p>Kris Krüg is the founder and Executive Director of the BC + AI Ecosystem Association and founder and curator of Futureproof Festival. A technology executive, entrepreneur and educator with more than 30 years in digital innovation, he works on AI safety, ethical technology and digital literacy.</p>
+<div class="about-actions">
+<a class="button" href="PENDING-UPLOAD:Kris_Krug_Professional_Bio_Public.pdf">Download bio (PDF)</a>
+<a class="button secondary" href="PENDING-UPLOAD:Kris_Krug_Executive_CV_Public.pdf">Download executive CV (PDF)</a>
+</div>
+</div>
+</header>
+</section>
 <section aria-labelledby="about-work-title" class="about-current" id="about-work">
 <div class="wrap about-current-inner">
 <h2 id="about-work-title">What I’m working on</h2>
@@ -573,6 +588,45 @@ body.aurora-theme.page-id-1208 #aurora-main .about-page :focus-visible {
 </figure>
 </div>
 </details>
+</div>
+</section>
+<style>
+#portraits { padding-block: clamp(2rem, 5vw, 4.5rem); }
+#portraits h2 { margin: 0 0 .35em; }
+#portraits .portrait-note { margin: 0 0 1.5rem; }
+#portraits .portrait-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(.8rem, 2.2vw, 1.5rem); }
+#portraits figure { grid-column: span 2; margin: 0; min-width: 0; }
+#portraits figure.portrait-wide { grid-column: span 3; }
+#portraits figure a { display: block; }
+#portraits figure img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: .5rem; }
+#portraits figure.portrait-wide img { aspect-ratio: 3 / 2; }
+#portraits figcaption { margin-top: .55rem; font-size: .9rem; }
+@media (max-width: 620px) { #portraits .portrait-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } #portraits figure { grid-column: span 1; } #portraits figure.portrait-wide { grid-column: span 2; } }
+</style>
+<section id="portraits" class="wrap" aria-labelledby="portraits-title">
+<h2 id="portraits-title">Portraits</h2>
+<p class="portrait-note">Open any photo for the full-size file.</p>
+<div class="portrait-grid">
+<figure>
+<a href="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-innovatewest-portrait.png"><img src="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-innovatewest-portrait.png" class="wp-image-13105" alt="Kris Krüg in a black cap against a dark teal backdrop" width="1080" height="1080" loading="lazy" decoding="async"/></a>
+<figcaption>INNOVATEwest portrait</figcaption>
+</figure>
+<figure>
+<a href="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-pink-studio-portrait.jpg"><img src="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-pink-studio-portrait.jpg" class="wp-image-13107" alt="Kris Krüg in a patterned jacket, resting his hand against his cheek against a pink backdrop" width="1218" height="1826" loading="lazy" decoding="async" style="object-position: center 24%"/></a>
+<figcaption>Pink backdrop</figcaption>
+</figure>
+<figure>
+<a href="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-colour-spiral-portrait.png"><img src="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-colour-spiral-portrait.png" class="wp-image-13104" alt="Kris Krüg in a light grey suit in front of a magenta and green spiral" width="1500" height="1500" loading="lazy" decoding="async"/></a>
+<figcaption>BC + AI portrait</figcaption>
+</figure>
+<figure class="portrait-wide">
+<a href="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-workshop-peter-holst.jpg"><img src="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-workshop-peter-holst.jpg" class="wp-image-13108" alt="Kris Krüg standing in a workshop with tall windows" width="1360" height="907" loading="lazy" decoding="async"/></a>
+<figcaption>In the workshop · Photo by Peter Holst</figcaption>
+</figure>
+<figure class="portrait-wide">
+<a href="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-neon-studio-portrait.png"><img src="https://kriskrug.co/wp-content/uploads/2026/11/kris-krug-neon-studio-portrait.png" class="wp-image-13106" alt="Kris Krüg standing in a dark jacket between rows of vertical lights" width="1024" height="628" loading="lazy" decoding="async"/></a>
+<figcaption>Neon studio portrait</figcaption>
+</figure>
 </div>
 </section>
 <section aria-labelledby="about-contact-title" class="wrap about-invitation">
