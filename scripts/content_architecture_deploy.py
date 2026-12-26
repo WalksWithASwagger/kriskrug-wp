@@ -287,19 +287,24 @@ def main() -> None:
                 params={"context": "edit", "_fields": SNAPSHOT_FIELDS},
             )
             verify_target(readback, page)
-            raw = readback.get("content", {}).get("raw", "")
-            raw_failures = verify_safe_raw(raw, page["markers"], page_id=page["id"])
-            if raw_failures:
-                raise RuntimeError(f"readback unsafe: {'; '.join(raw_failures)}")
+            saved = parity_verdict(readback["content"]["raw"], payload)
+            if saved["verdict"] != "match":
+                raise RuntimeError(f"saved content differs from the payload: {describe_verdict(saved)}")
 
             after = snapshot_page(wp, page_key, page, snapshot_dir, "after")
             after_html = (REPO_ROOT / after["html"]).read_text(encoding="utf-8")
             public_missing = verify_public_markers(after_html, page["markers"])
             if public_missing:
                 raise RuntimeError(f"public HTML missing markers: {public_missing}")
-        except Exception as exc:
+        except (Exception, KeyboardInterrupt) as exc:
+            print(
+                f"{page_key} check failed after write: {exc!r}\n"
+                "restoring the old version; if that fails too, the new one may still be live, so rerun with:\n"
+                f"--restore --map {map_path} --snapshot-dir {snapshot_dir} --page {page_key}",
+                file=sys.stderr,
+            )
             restore_page(wp, page_key, page, snapshot_dir)
-            raise SystemExit(f"{page_key} check failed after write; restored: {exc}") from exc
+            raise SystemExit(f"{page_key} check failed after write; restored: {exc!r}") from exc
         records.append(after)
         report["pages"].append(
             {
