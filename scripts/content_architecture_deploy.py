@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -51,7 +52,9 @@ def safe_name(value: str) -> str:
 
 
 def fetch_public_html(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "kriskrug-content-architecture/1.0"})
+    # The host caches each address, so a plain request can return the page from before the write.
+    uncached = f"{url}?deploycheck={time.time_ns()}"
+    req = urllib.request.Request(uncached, headers={"User-Agent": "kriskrug-content-architecture/1.0"})
     with urllib.request.urlopen(req, timeout=40) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
@@ -278,23 +281,25 @@ def main() -> None:
         records.append(before)
 
         wp.post(f"pages/{page['id']}", {"content": payload})
-        readback = wp.get(
-            f"pages/{page['id']}",
-            params={"context": "edit", "_fields": SNAPSHOT_FIELDS},
-        )
-        verify_target(readback, page)
-        raw = readback.get("content", {}).get("raw", "")
-        raw_failures = verify_safe_raw(raw, page["markers"], page_id=page["id"])
-        if raw_failures:
-            restore_page(wp, page_key, page, snapshot_dir)
-            raise SystemExit(f"{page_key} readback unsafe after write; restored: {'; '.join(raw_failures)}")
+        try:
+            readback = wp.get(
+                f"pages/{page['id']}",
+                params={"context": "edit", "_fields": SNAPSHOT_FIELDS},
+            )
+            verify_target(readback, page)
+            raw = readback.get("content", {}).get("raw", "")
+            raw_failures = verify_safe_raw(raw, page["markers"], page_id=page["id"])
+            if raw_failures:
+                raise RuntimeError(f"readback unsafe: {'; '.join(raw_failures)}")
 
-        after = snapshot_page(wp, page_key, page, snapshot_dir, "after")
-        after_html = (REPO_ROOT / after["html"]).read_text(encoding="utf-8")
-        public_missing = verify_public_markers(after_html, page["markers"])
-        if public_missing:
+            after = snapshot_page(wp, page_key, page, snapshot_dir, "after")
+            after_html = (REPO_ROOT / after["html"]).read_text(encoding="utf-8")
+            public_missing = verify_public_markers(after_html, page["markers"])
+            if public_missing:
+                raise RuntimeError(f"public HTML missing markers: {public_missing}")
+        except Exception as exc:
             restore_page(wp, page_key, page, snapshot_dir)
-            raise SystemExit(f"{page_key} public HTML missing markers after write; restored: {public_missing}")
+            raise SystemExit(f"{page_key} check failed after write; restored: {exc}") from exc
         records.append(after)
         report["pages"].append(
             {

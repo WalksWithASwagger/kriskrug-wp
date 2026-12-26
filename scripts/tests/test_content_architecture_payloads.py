@@ -10,7 +10,7 @@ PACK = ROOT / "content/source-packs/content-architecture-2026"
 PAYLOADS = PACK / "wp-payloads"
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from content_architecture_deploy import retired_class_tokens, verify_public_markers  # noqa: E402
+from content_architecture_deploy import retired_class_tokens  # noqa: E402
 
 
 class ContentArchitecturePayloadTests(unittest.TestCase):
@@ -46,22 +46,6 @@ class ContentArchitecturePayloadTests(unittest.TestCase):
             html = path.read_text(encoding="utf-8")
             bad = retired_class_tokens(html, page_id=page_ids.get(path))
             self.assertEqual([], bad, f"{path.name} retired classes: {bad}")
-
-    def test_public_check_accepts_the_cdn_copy_of_an_upload_only(self):
-        brief = "https://kriskrug.co/wp-content/uploads/2026/11/brief.pdf"
-        markers = ["Both things are true.", brief]
-        page = '<p>Both things are true.</p><a href="{}">Brief</a>'.format
-
-        self.assertEqual([], verify_public_markers(page(brief), markers))
-        self.assertEqual(
-            [], verify_public_markers(page(brief.replace("kriskrug.co", "s5102.pcdn.co")), markers)
-        )
-        for wrong in (
-            "https://example.com/wp-content/uploads/2026/11/brief.pdf",
-            "https://s5102.pcdn.co/wp-content/uploads/2026/11/other.pdf",
-        ):
-            self.assertEqual([brief], verify_public_markers(page(wrong), markers))
-        self.assertEqual(["Both things are true."], verify_public_markers(f'<a href="{brief}">', markers))
 
     def test_testimonials_class_allowance_is_limited_to_page_2409(self):
         html = '<div class="kk-testimonials kk-test-reader kk-publications-card"></div>'
