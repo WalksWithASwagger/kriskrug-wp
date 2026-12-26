@@ -8,6 +8,7 @@ import hashlib
 import json
 import re
 import sys
+import time
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -20,6 +21,8 @@ PAYLOAD_DIR = PACK_DIR / "wp-payloads"
 PAGE_MAP_PATH = PAYLOAD_DIR / "page-map.json"
 SUPERSEDED_PACK = PACK_DIR / "issue-480-retire-inline-css"
 SNAPSHOT_FIELDS = "id,slug,status,title,content,excerpt,meta,modified,link"
+SITE_UPLOADS = "https://kriskrug.co/wp-content/uploads/"
+CDN_UPLOADS = "https://s5102.pcdn.co/wp-content/uploads/"
 RETIRED_CLASS_PREFIXES = ("kk-", "kkp-", "kkx-", "kk-services-", "kk-publications-")
 
 
@@ -49,7 +52,9 @@ def safe_name(value: str) -> str:
 
 
 def fetch_public_html(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": "kriskrug-content-architecture/1.0"})
+    # The host caches each address, so a plain request can return the page from before the write.
+    uncached = f"{url}?deploycheck={time.time_ns()}"
+    req = urllib.request.Request(uncached, headers={"User-Agent": "kriskrug-content-architecture/1.0"})
     with urllib.request.urlopen(req, timeout=40) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
@@ -119,6 +124,11 @@ def verify_target(actual: dict[str, Any], expected: dict[str, Any]) -> None:
 
 def verify_markers(raw: str, markers: list[str]) -> list[str]:
     return [marker for marker in markers if marker not in raw]
+
+
+def verify_public_markers(public_html: str, markers: list[str]) -> list[str]:
+    # The host rewrites upload URLs to its CDN on public pages but not in content.raw.
+    return verify_markers(public_html.replace(CDN_UPLOADS, SITE_UPLOADS), markers)
 
 
 def retired_class_tokens(raw: str, *, page_id: int | None = None) -> list[str]:
@@ -271,23 +281,30 @@ def main() -> None:
         records.append(before)
 
         wp.post(f"pages/{page['id']}", {"content": payload})
-        readback = wp.get(
-            f"pages/{page['id']}",
-            params={"context": "edit", "_fields": SNAPSHOT_FIELDS},
-        )
-        verify_target(readback, page)
-        raw = readback.get("content", {}).get("raw", "")
-        raw_failures = verify_safe_raw(raw, page["markers"], page_id=page["id"])
-        if raw_failures:
-            restore_page(wp, page_key, page, snapshot_dir)
-            raise SystemExit(f"{page_key} readback unsafe after write; restored: {'; '.join(raw_failures)}")
+        try:
+            readback = wp.get(
+                f"pages/{page['id']}",
+                params={"context": "edit", "_fields": SNAPSHOT_FIELDS},
+            )
+            verify_target(readback, page)
+            saved = parity_verdict(readback["content"]["raw"], payload)
+            if saved["verdict"] != "match":
+                raise RuntimeError(f"saved content differs from the payload: {describe_verdict(saved)}")
 
-        after = snapshot_page(wp, page_key, page, snapshot_dir, "after")
-        after_html = (REPO_ROOT / after["html"]).read_text(encoding="utf-8")
-        public_missing = verify_markers(after_html, page["markers"])
-        if public_missing:
+            after = snapshot_page(wp, page_key, page, snapshot_dir, "after")
+            after_html = (REPO_ROOT / after["html"]).read_text(encoding="utf-8")
+            public_missing = verify_public_markers(after_html, page["markers"])
+            if public_missing:
+                raise RuntimeError(f"public HTML missing markers: {public_missing}")
+        except (Exception, KeyboardInterrupt) as exc:
+            print(
+                f"{page_key} check failed after write: {exc!r}\n"
+                "restoring the old version; if that fails too, the new one may still be live, so rerun with:\n"
+                f"--restore --map {map_path} --snapshot-dir {snapshot_dir} --page {page_key}",
+                file=sys.stderr,
+            )
             restore_page(wp, page_key, page, snapshot_dir)
-            raise SystemExit(f"{page_key} public HTML missing markers after write; restored: {public_missing}")
+            raise SystemExit(f"{page_key} check failed after write; restored: {exc!r}") from exc
         records.append(after)
         report["pages"].append(
             {
