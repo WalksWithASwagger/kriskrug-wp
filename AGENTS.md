@@ -16,6 +16,8 @@ The operations + content hub for [kriskrug.co](https://kriskrug.co/) — a Pagel
 6. [`docs/current-state/INCIDENT-2026-05-15-overwritten-post.md`](docs/current-state/INCIDENT-2026-05-15-overwritten-post.md) — standing publisher safety rules
 7. [`docs/current-state/AGENT-RUNTIME-REFERENCE.md`](docs/current-state/AGENT-RUNTIME-REFERENCE.md) and [`.env.schema`](.env.schema) — runtime and secret-handling reference
 
+Then read the principles for the work in hand: [`docs/PRODUCT.md`](docs/PRODUCT.md) before changing what the site says or offers, [`docs/DESIGN.md`](docs/DESIGN.md) before changing how it looks, and [`docs/SECURITY.md`](docs/SECURITY.md) before touching live writes, PHP, keys or anything about a real person.
+
 Older May–June plans live under [`docs/current-state/archive/`](docs/current-state/archive/) (#549). The July [master plan](docs/current-state/MASTER-PLAN-2026-07-30.md) records completed hygiene work. Bannered predecessors are historical; use the November roadmap and fresh GitHub state for the queue.
 
 ## Two lanes — pick one per commit

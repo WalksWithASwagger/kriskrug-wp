@@ -24,9 +24,20 @@ Upload both public PDFs to WordPress media and add two links using the returned 
 
 Use `professional-bio-cv` as the section anchor. Add a link to `/about/#professional-bio-cv` from the existing media kit at https://kriskrug.co/podcast-guesting-page-epk/.
 
-The December 7 public REST read identified About page **1208**, slug **about**, last modified **2026-11-28T09:59:28**. The requested download section was absent. The page has been redesigned since the November preparation. Its current introduction uses `wrap about-hero`, followed by `about-current`. Fetch its authenticated `content.raw` immediately before editing and snapshot it for rollback. Insert into the current source. The old November full-page preview is superseded.
+## Prepared payloads
 
-The media kit is page **3609**, slug **podcast-guesting-page-epk**. Verify both slug and ID before writing. Fetch its current raw source and preserve unrelated content. Check whether either change has already landed before applying it.
+The section and the media kit link are in the tracked page payloads.
+
+| Page | Payload in `content/source-packs/content-architecture-2026/wp-payloads/` | Deployer key |
+|---|---|---|
+| About, ID **1208**, slug **about** | `about.html` | `about` |
+| Media kit, ID **3609**, slug **podcast-guesting-page-epk** | `podcast-guesting-page-epk.html` | `podcast_epk` |
+
+The PDF URLs do not exist until the files are uploaded, so the two About buttons currently hold `PENDING-UPLOAD:` and the file name. After the upload, replace each whole `href` value with the URL WordPress returns. `scripts/content_architecture_deploy.py` stops before any WordPress request while a `PENDING-UPLOAD:` link remains, or when a kriskrug.co PDF link does not return a PDF. This applies to dry runs too.
+
+Only the deployer has these checks. Do not paste the payload into WordPress by hand.
+
+The About payload matches the live page read on December 24 (SHA-256 `e3cdb810b91a66da254ed92868c119700f310dbbb83d5d25c778d1109a09a44d`), including Portraits, except for this section, the workshop links from #1451 and one space in the introduction heading. Read `content.raw` again right before writing. If its hash has changed, bring the live edit into the payload first.
 
 ## Authenticated publication
 
