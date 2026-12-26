@@ -42,6 +42,9 @@ Built for Full Site Editing with WCAG 2.1 AA accessibility.
 
 Deploy status for every version lives in `CHANGELOG.md`, the deploy ledger.
 
+= 1.7.9 =
+* Home: link to the LaSalle keynote at 4:05 and add the accompanying essay (#1436).
+
 = 1.7.8 =
 * The mobile Menu shows all seven links at widths up to 768 px. Both navigation layouts support the arrow keys, Home and End (#1435).
 * Both homepage “Book a keynote” links open the talk or workshop inquiry on Contact (#1435).
