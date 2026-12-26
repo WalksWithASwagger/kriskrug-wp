@@ -32,6 +32,7 @@ Start with the [November 12 roadmap](current-state/ROADMAP-2026-11-12.md), the d
 | [`current-state/TWO-TRACK-MODEL.md`](current-state/TWO-TRACK-MODEL.md) | Active Track A / Track B decision rule |
 | [`current-state/ACCESS_CHANNELS.md`](current-state/ACCESS_CHANNELS.md) | Varlock, REST, browser, GitHub, and SFTP access — dated channel inventory, re-verify before use |
 | [`current-state/BACKUP_PLAN.md`](current-state/BACKUP_PLAN.md) | The four pieces of a real WP backup and how to get them |
+| [`current-state/RELEASE-SHEET-2027-01.md`](current-state/RELEASE-SHEET-2027-01.md) | One ordered sheet for the kriskrug.co changes merged by December 26, 2026 but not recorded as live. Each step needs its own yes |
 | [`current-state/ROLLBACK_PLAYBOOK.md`](current-state/ROLLBACK_PLAYBOOK.md) | Order of operations if a prod change breaks |
 | [`current-state/AURORA-STYLESHEET-REBUILD-PLAN.md`](current-state/AURORA-STYLESHEET-REBUILD-PLAN.md) | Path A stylesheet rebuild plan of record (#423) |
 | [`current-state/SEO-INDEXING-RUNBOOK.md`](current-state/SEO-INDEXING-RUNBOOK.md) | Indexing/distribution checklist |
