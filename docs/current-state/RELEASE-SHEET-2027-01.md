@@ -4,7 +4,7 @@ This sheet covers the kriskrug.co changes that were merged by December 26, 2026 
 
 **A merge is not a yes.** [AGENTS.md](../../AGENTS.md#merge-lanes) says a merge never authorizes a deploy. Each step below needs its own yes from KK on the day, written on its line. This sheet approves nothing.
 
-It was written from the repository at commit `10b477e`. Nobody read the live site while writing it, so start with [Check first](#check-first). Then read [Where the sources disagree](#where-the-sources-disagree).
+It was written from the repository at commit `cf6ccfa`. Use a fresh clone: this repo's commit numbers changed on December 26, 2026, and the ones here are the new ones. Nobody read the live site while writing it, so start with [Check first](#check-first). Then read [Where the sources disagree](#where-the-sources-disagree).
 
 ## Check first
 
@@ -12,7 +12,7 @@ Nothing here writes to the site.
 
 ```bash
 git fetch origin main
-git log --oneline 10b477e..origin/main -- theme/kk-aurora content/source-packs content/drafts/2026-12-15-paint-wool-in-jspaint fixes/issue-1437-policy-records.json fixes/issue-1438-portrait-exercise.json
+git log --oneline cf6ccfa..origin/main -- theme/kk-aurora content/source-packs content/drafts/2026-12-15-paint-wool-in-jspaint fixes/issue-1437-policy-records.json fixes/issue-1438-portrait-exercise.json
 make doctor
 make check-live-parity
 make varlock-run CMD='make payload-parity'
@@ -82,7 +82,7 @@ Steps 3 and 4 can run while the checks for step 2 finish. The page changes come 
 ## Rules for every step
 
 - Run the commands from a clean, up-to-date checkout of `main` in the existing Mac workspace. Commands that need the WordPress sign-in are wrapped in `make varlock-run`.
-- The live fingerprints come from the pull requests. The `payload_sha256`, `after_sha256` and PDF values were worked out from the files at `10b477e`, so they change if those files change.
+- The live fingerprints come from the pull requests. The `payload_sha256`, `after_sha256` and PDF values were worked out from the files at `cf6ccfa`, so they change if those files change.
 - **The page tools do not stop when the live page has changed.** They print the difference and carry on. A person has to compare the fingerprint before adding `--execute` or `--apply`.
 - Keep every saved copy private. This repository is public, and Git does not ignore the JSON copies under `backup/`. Do not commit them.
 - If a write fails or times out, read the page before trying again. WordPress may have saved it.
@@ -222,10 +222,10 @@ From [#1435](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1435) (1.7.8)
 
   The run writes a manifest file. Take any personal folder path out of it before committing it.
 
-  Build the packages. Use `fae0314` as the rollback version if the footer row was already live, or `82abfb8` if it was not. Both are 1.7.7.
+  Build the packages. Use `5a5f9b8` as the rollback version if the footer row was already live, or `2c04343` if it was not. Both are 1.7.7.
 
   ```bash
-  make aurora-package LABEL=aurora-179 ROLLBACK_REF=<fae0314 or 82abfb8> COPY_PATH=1 OPEN_ADMIN=1
+  make aurora-package LABEL=aurora-179 ROLLBACK_REF=<5a5f9b8 or 2c04343> COPY_PATH=1 OPEN_ADMIN=1
   ```
 
   After KK's yes, use the channel KK named. For the zip, go to Appearance, Themes, Add New, Upload, and choose to replace the current theme. For SFTP, run:
@@ -238,7 +238,7 @@ From [#1435](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1435) (1.7.8)
   `probe` only looks. Its output lists server folders, so do not paste it on GitHub.
 
 - **Save first:** the rollback zip that the package command names, and the saved Front Page template from step 8. The SFTP command also keeps the old theme beside the new one and prints its name.
-- **Compare first:** the live version is 1.7.7. `git status --short -- theme/kk-aurora` prints nothing. `git log -1 --format=%h -- theme/kk-aurora` prints `2b19dce`. The SFTP command uploads whatever is in the checkout.
+- **Compare first:** the live version is 1.7.7. `git status --short -- theme/kk-aurora` prints nothing. `git log -1 --format=%h -- theme/kk-aurora` prints `cb84766`. The SFTP command uploads whatever is in the checkout.
 - **Stop if:** any of those differ, the package command does not report 1.7.9 and a 1.7.7 rollback, or step 8 cannot follow straight away.
 - **Check signed out:** `make check-live-parity` passes at 1.7.9. Then do step 8 before checking anything else.
 - **Undo:** undo step 8 at the same time. Upload the rollback zip the same way. After an SFTP release, the two theme folders can swap names back instead. The script has no command for that. **Unknown, find out first:** who makes that swap and how.
