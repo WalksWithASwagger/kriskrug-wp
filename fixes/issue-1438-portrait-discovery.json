@@ -1,0 +1,51 @@
+{
+  "status": "Editorial draft only",
+  "endpoint": "posts",
+  "field": "content",
+  "scope": "Fragments for the two published posts. Each anchor matches the beginning of one top-level block in the post body. Keep the existing Claude-to-Autolume link. The separate #1438 exercise is outside these edits.",
+  "posts": [
+    {
+      "id": 12870,
+      "slug": "claude-painted-my-portrait-ms-paint",
+      "canonical": "https://kriskrug.co/2026/09/27/claude-painted-my-portrait-ms-paint/",
+      "published_modified_gmt": "2026-09-27T18:09:24",
+      "edits": [
+        {
+          "operation": "replace_h2",
+          "anchor_text_starts_with": "It had to mix paint before it could paint",
+          "fragment": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">How did Claude mix skin tones in MS Paint?</h2>\n<!-- /wp:heading -->"
+        },
+        {
+          "operation": "replace_paragraph",
+          "anchor_text_starts_with": "MS Paint gives you twenty eight color slots",
+          "fragment": "<!-- wp:paragraph -->\n<p>Claude mixed five skin tones in JSPaint by typing RGB values into the Edit Colors dialog and saving each colour over one of the 28 palette slots.</p>\n<!-- /wp:paragraph -->"
+        },
+        {
+          "operation": "replace_paragraph",
+          "anchor_text_starts_with": "So the first real work was mixing.",
+          "fragment": "<!-- wp:paragraph -->\n<p>My beard got seven shades of auburn. Throw in two background glows and a near black for the cap and there goes more than half the palette.</p>\n<!-- /wp:paragraph -->"
+        }
+      ]
+    },
+    {
+      "id": 7631,
+      "slug": "autolume-post-photographic-cybernetic-portraiture",
+      "canonical": "https://kriskrug.co/2024/12/02/autolume-post-photographic-cybernetic-portraiture/",
+      "published_modified_gmt": "2026-06-29T04:30:58",
+      "edits": [
+        {
+          "operation": "replace_paragraph",
+          "anchor_text_starts_with": "Something remarkable is happening at the SFU Wosk Centre",
+          "fragment": "<!-- wp:paragraph -->\n<p>Autolume is a visual synthesizer from Simon Fraser University’s Metacreation Lab. For <em><a href=\"https://kriskrug.co/2024/06/18/the-cyborg-art-of-autolume-when-ai-meets-the-human-lens/\">Autolume: Post-Photographic Cybernetic Portraiture</a></em>, we trained a model on thousands of portraits I shot on film over 20 years. At SFU’s Wosk Centre for Dialogue, we took your picture and you got to watch your face change on a square screen as the model worked with it.</p>\n<!-- /wp:paragraph -->"
+        },
+        {
+          "operation": "insert_before_h3",
+          "anchor_text_starts_with": "Project Description",
+          "fragment": "<!-- wp:paragraph -->\n<p><strong>A second portrait experiment.</strong> What happens if you give the machine one photo and a paintbrush? In September 2026 I <a href=\"https://kriskrug.co/2026/09/27/claude-painted-my-portrait-ms-paint/\">asked Claude to paint my portrait in MS Paint</a>. The hard part turned out to be the shine on my black wool cap.</p>\n<!-- /wp:paragraph -->"
+        }
+      ]
+    }
+  ],
+  "preflight": "Before a separately approved publication, verify each ID, slug, canonical, timestamp and unique block match against a fresh editor export. Stop on drift or an existing return link. Save both originals for rollback. Preserve dates, credits, media, headings outside the selected section, metadata and all other blocks. Never send this file as a post body.",
+  "measurement": "Compare four full weeks before and after release by canonical URL. Check Search Console impressions, clicks and click-through rate alongside position. Track engaged assistant referrals separately. A single referral cannot establish an effect."
+}
