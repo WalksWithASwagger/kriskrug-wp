@@ -47,8 +47,12 @@ Usually safe to do live:
 
 ## C. Content rollback (a page or post is wrong)
 
-WP keeps post revisions by default. Per page:
-- wp-admin → edit the page → right sidebar → **Revisions** → restore the last good one.
+Do not assume a WordPress revision is available on kriskrug.co. The [December 5 audit receipt](reports/site-audit-aurora-176-2026-12-05.md) records that this installation retained no usable revisions for the affected pages and posts. The [January 2027 release sheet](RELEASE-SHEET-2027-01.md#rules-for-every-step) therefore requires a private copy before a write.
+
+- Before a separately approved content change, save an authenticated copy of the intended post or page (including the raw body and identity), and confirm the copy can be read. Keep it private and outside tracked Git history.
+- If a write fails, first read back the current page. Check the original ID and slug; stop if another editor has changed it since the write. Do not blindly replay a replacement body.
+- If rollback is needed, use the restore step for that exact change in the release sheet or the saved private copy, with KK's approval for the live write. Verify the original content, permalink and unrelated content afterward. Use a WordPress revision only if one actually exists and matches the known-good version.
+- If no verified copy or usable revision exists, stop and ask the site operator about a recovery snapshot rather than attempting to reconstruct a live post.
 
 If a page was deleted: wp-admin → Pages → **Trash** → restore.
 
