@@ -20,7 +20,73 @@ paths, and does not add descriptions beyond the PR title.
 
 ## [Unreleased]
 
-See [pull requests merged since December 9](https://github.com/WalksWithASwagger/kriskrug-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2026-12-09) for the current window.
+See [pull requests merged since January 1](https://github.com/WalksWithASwagger/kriskrug-wp/pulls?q=is%3Apr+is%3Amerged+merged%3A%3E%3D2027-01-01) for the current window.
+
+## [2026-12-09 to 2026-12-31]
+
+46 merged PRs. Merge dates are UTC. Content merges record repo payloads;
+whether a change is live depends on its own release receipt.
+
+### Content
+
+- Prepare canonical sitemap and home alias fix (#1385)
+- Move two draft working sets to private storage (#1461)
+- Prepare the About bio and CV section for release (#1455)
+- Add recent appearances to the Speaking payload (#1453)
+- Keep Publications headline letters intact and drop three em dashes (#1454)
+- Add board, Futureproof and photography clippings (#1452)
+- Let workshop organizers hear the LaSalle keynote from About (#1451)
+- Draft a six-stroke JSPaint exercise for the Claude portrait (#1440)
+- Add verified December Publications clippings (#1434)
+- Route Speaking booking links to the talk and workshop inquiry (#1448)
+- Remove private working notes from the public repo (#1430)
+- Add Vancouver byline, Futureproof clip and Energy Mix credit (#1429)
+- Docs+content: Pagely certificate draft, KRÜG issue one refresh, Dec 12 readback (#1428)
+- Add BC + AI bylines and four photo credits (#1418)
+- Retitle the data centre post to Deal Us In (#1422)
+- Date the accessibility page December 10 and replace its May meta (#1423)
+- A Library Card for the Data Centre (#1420)
+- Record the accessibility page publish (#1419)
+- Refresh the accessibility statement and archive the five old drafts (#1417)
+- Archive 18 spent July to October proposal packages (#1416)
+- Archive 29 shipped draft packages, 3 spent ones and the June batch files (#1415)
+
+### Theme
+
+- Cue the LaSalle keynote and offer the essay on Home (#1450)
+- Fix the mobile menu and link directly to keynote inquiries (#1435)
+- Link the RTX 3090 alongside the three Macs in both footers (#1433)
+- Lead both footers with support for community compute (#1432)
+- Link the MacBook’s Community Tokens badges in both Aurora footers (#1431)
+- Add the accessibility link to the writing footer too (Aurora 1.7.7) (#1424)
+- Link the accessibility statement in the footer (Aurora 1.7.7) (#1421)
+
+### Publisher and tooling
+
+- Stop auto-linking phrases inside image alt text (#1459)
+- Make the page deploy check verify its own write and restore on failure (#1460)
+
+### CI and tests
+
+- Bump the npm-minor-patch group with 2 updates (#1457)
+- Bump shivammathur/setup-php from 2.40.0 to 2.41.0 in the actions-minor-patch group (#1456)
+- Bump @playwright/test from 1.65.2 to 1.66.0 in the npm-minor-patch group (#1445)
+- Bump github/codeql-action/upload-sarif from 4.39.5 to 4.39.7 in the actions-minor-patch group (#1442)
+- Update ruff requirement from >=0.17.6 to >=0.17.8 (#1444)
+- Update pyyaml requirement from >=6.0.4 to >=6.0.5 in /scripts/notion-to-wp (#1443)
+- Update pyyaml requirement from >=6.0.4 to >=6.0.5 (#1441)
+- Bump the npm-minor-patch group with 2 updates (#1427)
+- Bump actions/setup-node from 7.1.0 to 7.2.0 in the actions-minor-patch group (#1426)
+
+### Docs and ops
+
+- Explain how the two AI portraits were made and connect the articles (#1464)
+- Correct content rollback guidance for the January release (#1465)
+- Add the January 2027 release sheet for merged but not live changes (#1463)
+- Add product, design and security principles (#1458)
+- Draft updates on B.C.’s AI mandate and Vancouver’s data centre motion (#1439)
+- Make the 2027 keynote path explicit in the existing roadmap and readout (#1449)
+- Receipts for the accessibility follow-up and the Aurora 1.7.7 deploy (#1425)
 
 ## [2026-11-20 to 2026-12-08]
 

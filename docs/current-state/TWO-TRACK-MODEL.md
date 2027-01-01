@@ -63,7 +63,7 @@ So we split them.
 | **Owner** | Architect-mode Claude sessions (separate context) |
 | **Touches** | `theme/kk-aurora/` (theme.json, templates, patterns, assets), FSE Site Editor on staging, theme settings on production at cutover |
 | **Never touches** | Post content, post media, taxonomies, schema snippets, the connector |
-| **Lives in** | `theme/`, `demo/`, [`docs/current-state/AURORA-MIGRATION-PLAN.md`](archive/AURORA-MIGRATION-PLAN.md) |
+| **Lives in** | `theme/`, `demo/`, [`docs/current-state/archive/AURORA-MIGRATION-PLAN.md`](archive/AURORA-MIGRATION-PLAN.md) |
 
 ### What Track B does
 

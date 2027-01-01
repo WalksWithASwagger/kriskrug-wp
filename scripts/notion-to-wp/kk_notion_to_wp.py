@@ -43,8 +43,8 @@ Usage:
                                       Override Notion Type → WP category routing
 
 Auth:
-    - Notion: NOTION_TOKEN from scripts/notion-to-wp/.env OR
-      scripts/notion-to-wp/.env, or KKAI_ENV_PATH / ~/Code/notion-local/.../.env (fallback).
+    - Notion: NOTION_TOKEN from scripts/notion-to-wp/.env, or KKAI_ENV_PATH /
+      ~/Code/notion-local/.../.env (fallback).
     - WP: WP_USER + WP_APP_PASSWORD from scripts/notion-to-wp/.env. Generate the
       app password at https://kriskrug.co/wp-admin/profile.php (see README).
 
