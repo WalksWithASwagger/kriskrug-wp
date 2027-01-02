@@ -1,10 +1,10 @@
 # Release sheet, January 2027
 
-This sheet covers the kriskrug.co changes that were merged by December 26, 2026 and were not recorded as live. It is for one person working through the steps with KK.
+This sheet covers the kriskrug.co changes awaiting a live check as of December 26, 2026. It also flags a later change to the same portrait post. It is for one person working through the steps with KK.
 
 **A merge is not a yes.** [AGENTS.md](../../AGENTS.md#merge-lanes) says a merge never authorizes a deploy. Each step below needs its own yes from KK on the day, written on its line. This sheet approves nothing.
 
-It was written from the repository at commit `cf6ccfa`. Use a fresh clone: this repo's commit numbers changed on December 26, 2026, and the ones here are the new ones. Nobody read the live site while writing it, so start with [Check first](#check-first). Then read [Where the sources disagree](#where-the-sources-disagree).
+The original baseline is commit `cf6ccfa`, after the December 26 history change. Start with [Check first](#check-first) on a current checkout. Then read [Where the sources disagree](#where-the-sources-disagree).
 
 ## Check first
 
@@ -12,13 +12,13 @@ Nothing here writes to the site.
 
 ```bash
 git fetch origin main
-git log --oneline cf6ccfa..origin/main -- theme/kk-aurora content/source-packs content/drafts/2026-12-15-paint-wool-in-jspaint fixes/issue-1437-policy-records.json fixes/issue-1438-portrait-exercise.json
+git log --oneline cf6ccfa..origin/main -- theme/kk-aurora content/source-packs content/drafts/2026-12-15-paint-wool-in-jspaint fixes/issue-1437-policy-records.json fixes/issue-1438-portrait-exercise.json fixes/issue-1438-portrait-discovery.json
 make doctor
 make check-live-parity
 make varlock-run CMD='make payload-parity'
 ```
 
-The second line should print nothing. If it lists a commit, read that commit before using this sheet. `make payload-parity` ends with an error when any page differs. That is expected here. Read its rows for `about`, `podcast_epk` and `speaking`.
+Expect `659c34ea` ([#1464](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1464)) on the second line. Read each commit it lists before using this sheet. For `make payload-parity`, check the summary and the rows for `about`, `podcast_epk` and `speaking`. Both `DRIFT` and `ERROR` can make the command fail. Compare the fingerprints below on `DRIFT`. Stop on `ERROR`, a missing row or an incomplete run.
 
 A fingerprint is the first 12 characters of a SHA-256. The page tools print the one for the live page after `live_sha256=`.
 
@@ -33,7 +33,7 @@ A fingerprint is the first 12 characters of a SHA-256. The page tools print the 
 | Footer row (disagreement 3 below) | The Home footer has no "We support community compute" | The row is there. Note it, because step 7 needs to know. |
 | AI minister post | It still says "It just doesn't have a deadline." | It starts with "What changed since this piece" |
 | Data centre post | It still says "study options for securing public benefit" | It has a paragraph starting "What changed since this piece" |
-| Exercise post | `https://kriskrug.co/wp-json/wp/v2/posts?slug=paint-wool-in-jspaint` returns `[]` | It returns a post |
+| Exercise post | No public result for `paint-wool-in-jspaint`. Check all statuses in step 11. | The intended exercise is public at its verified canonical URL. Stop on any other match. |
 | Portrait post | It has no "Try the hat" paragraph | The paragraph is there |
 
 ### Check again first
@@ -56,9 +56,10 @@ Settle these before the first live step.
 2. **Speaking carries two changes.** The file holds the eight booking links from [#1448](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1448) and the three recent talks from [#1453](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1453). They go out together.
 3. **The theme also carries a footer change.** Pull requests [#1431](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1431), [#1432](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1432) and [#1433](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1433) added a "We support community compute" row to both footers after 1.7.7. The [theme ledger](../../theme/kk-aurora/CHANGELOG.md) does not mention it. #1431 says KK approved a footer-only release, and the repo has no record that it happened. If the row is not live yet, step 7 puts it live.
 4. **Publications carries more than two pull requests.** The file also holds clippings from #1356, #1395, #1401, #1409, #1418, #1429 and #1434. The repo has no record of any of them going live. Step 4 releases whatever is still missing.
-5. **There is no page history to fall back on.** The [rollback playbook](ROLLBACK_PLAYBOOK.md) says WordPress keeps old versions. The [December receipt](reports/site-audit-aurora-176-2026-12-05.md) says this site keeps none. The copy saved in each step is the only way back.
-6. **The exercise dry run does not check the slug.** Its help text says it does. The code skips that check until the real run. Check the slug by hand, as described in step 11.
+5. **Do not count on a revision.** The [December receipt](reports/site-audit-aurora-176-2026-12-05.md) found no usable revisions for the affected content. Follow the [rollback playbook](ROLLBACK_PLAYBOOK.md). Save and verify a private copy of the stored content before changing it. A live restore needs KK's approval.
+6. **The exercise dry run is offline.** Check the slug by hand as described in step 11. The command checks WordPress only on `--execute`, which can create media, terms and a draft.
 7. **The two policy updates say "checked December 15, 2026".** The [roadmap](ROADMAP-2026-11-12.md#editorial-order-one-source-package-at-a-time) puts the recheck in the week of January 4. KK decides whether the printed date should change. That would need a small pull request first.
+8. **Two proposals touch post 12870.** The [exercise](../../fixes/issue-1438-portrait-exercise.json) and the [portrait edits from #1464](../../fixes/issue-1438-portrait-discovery.json) both start at `modified_gmt` `2026-09-27T18:09:24`. Whichever goes live first changes that timestamp. Stop before the second, compare a fresh editor export with the approved changes and refresh the remaining proposal for review. Never apply either file as a whole post. The separate portrait edits, including Autolume post 7631, need their own approval outside this sheet.
 
 ## The steps
 
@@ -74,8 +75,8 @@ Settle these before the first live step.
 | 8 | Saved Front Page template | Sitting one, straight after 7 | Only together with 7 |
 | 9 | Update on the AI minister post | Week of January 4, after the recheck | Yes |
 | 10 | Update on the data centre post | Week of January 4, after the recheck | Yes |
-| 11 | New MS Paint exercise post | **Week of January 25, not the first sitting** | Only if 12 is skipped too |
-| 12 | Link to the exercise from the portrait post | Straight after 11 | Yes |
+| 11 | New MS Paint exercise post | **Week of January 25, not the first sitting** | If already public, verify its identity and canonical URL before 12 |
+| 12 | Link to the exercise from the portrait post | After 11 is verified public and the portrait is rechecked | Yes |
 
 Steps 3 and 4 can run while the checks for step 2 finish. The page changes come before the theme so that the before and after pictures show only the theme and Home. `AGENTS.md` keeps content and theme work in separate sessions, so an agent starts steps 7 and 8 in a fresh one. It can be the same day.
 
@@ -321,14 +322,14 @@ From [#1440](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1440). The [r
 - **Do this:** the first line checks the package. The second creates a WordPress draft and never publishes. KK reads the draft and publishes it by hand.
 
   ```bash
-  varlock run --inject vars -- scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/2026-12-15-paint-wool-in-jspaint/post.md --dry-run
+  scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/2026-12-15-paint-wool-in-jspaint/post.md --dry-run
   varlock run --inject vars -- scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/2026-12-15-paint-wool-in-jspaint/post.md --execute
   ```
 
 - **Save first:** nothing on the site is replaced. The second line also creates any category or tag that does not exist yet.
-- **Compare first:** the slug is free. Look it up signed out at `https://kriskrug.co/wp-json/wp/v2/posts?slug=paint-wool-in-jspaint` and the same address with `pages`. Then search the signed-in post and page lists for it, including drafts and trash.
-- **Stop if:** anything already uses the slug, or KK wants a featured image. The package has none.
-- **Check signed out:** the post opens at its final address, and all its links work. Write the address here: ______________________
+- **Compare first:** the dry run returns `"slug_check": "skipped_offline"`. Look up `https://kriskrug.co/wp-json/wp/v2/posts?slug=paint-wool-in-jspaint` and the same address with `pages` signed out. Then verify the exact slug against all signed-in post and page statuses, including drafts and trash.
+- **Stop before creating a draft if:** either lookup is incomplete, anything already uses the slug, or KK wants a featured image. The package has none. If a draft already exists, verify it with KK before proceeding.
+- **Check signed out:** verify the published post's identity, slug and canonical URL. Check its links, including the return link to the portrait. Write the canonical URL here: ______________________
 - **Undo:** if step 12 is live, undo it first. Then switch the post back to draft.
 - **The clock:** the roadmap says WordPress shows times an hour early since November. Publish by hand and do not schedule.
 
@@ -344,8 +345,8 @@ From [#1440](https://github.com/WalksWithASwagger/kriskrug-wp/pull/1440). It wai
 - **Do this:** insert one paragraph. This prints it: `jq -r .insert_html fixes/issue-1438-portrait-exercise.json`. At its end, add the words "Try the full six-stroke exercise", linked to the address from step 11. No command in this repo makes this change. **Unknown, find out first:** which tool will write it. The WordPress screen is the post editor in code view.
 - **Save first:** the whole stored post, privately.
 - **Compare first:** `https://kriskrug.co/wp-json/wp/v2/posts/12870?_fields=id,slug,date,modified_gmt,link` shows slug `claude-painted-my-portrait-ms-paint` and `modified_gmt` `2026-09-27T18:09:24`. The paragraph that starts "So the video has a seam in it" appears once. The new one goes straight after it.
-- **Stop if:** either differs, or step 11 is not public.
-- **Check signed out:** the address and date are the same, the gallery and the video still work, and the links go both ways.
+- **Stop if:** the identity, timestamp or paragraph differs, "Try the hat" already appears, or step 11 lacks a verified public canonical URL. Check for the separate #1464 edits above. Compare the stored body with the saved copy immediately before writing.
+- **Check signed out:** the address, date, credits, gallery, video and existing Autolume link are intact. The links between portrait and exercise work in both directions.
 - **Undo:** put the saved post back, if nobody else has edited it since.
 
 KK's yes: ______________________  Date and time: ______________________

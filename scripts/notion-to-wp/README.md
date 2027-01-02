@@ -77,15 +77,19 @@ varlock run --inject vars -- python scripts/notion-to-wp/kk_notion_to_wp.py --di
 
 Use `create_local_wp_draft.py` when the reviewed package already exists under
 `content/drafts/...` and `post.html` is the canonical Gutenberg body. This
-path does not fetch Notion, defaults to dry-run, refuses post/page slug
-collisions, uploads package images with alt text, rewrites local image paths to
-WP media URLs, and creates only a WordPress `draft` when `--execute` is passed.
+path skips the Notion fetch. The default dry run checks the package offline.
+`"slug_check": "skipped_offline"` leaves slug availability unknown. Check both
+posts and pages, including drafts and trash, before requesting approval.
+
+Only `--execute` checks WordPress for post and page slug collisions. If the
+check passes, the command uploads package images with alt text, rewrites local
+image paths to WP media URLs, and creates a WordPress `draft`.
 If a retry happens after media upload, it reuses media IDs already recorded in
 `publish.log`.
 
 ```bash
-# Validate slug availability and payload shape; no WordPress writes.
-varlock run --inject vars -- scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/<date-slug>/post.md
+# Check the local package offline. Slug availability stays unknown.
+scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/<date-slug>/post.md
 
 # Explicit create-only WP draft run.
 varlock run --inject vars -- scripts/notion-to-wp/.venv/bin/python scripts/notion-to-wp/create_local_wp_draft.py content/drafts/<date-slug>/post.md --execute
