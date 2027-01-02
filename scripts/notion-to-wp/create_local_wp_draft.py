@@ -443,7 +443,7 @@ def main() -> int:
     mode.add_argument(
         "--dry-run",
         action="store_true",
-        help="Validate slug availability and payload shape without WordPress writes (default).",
+        help="Validate the local package offline (default). Skips the WordPress slug check.",
     )
     mode.add_argument(
         "--execute",
